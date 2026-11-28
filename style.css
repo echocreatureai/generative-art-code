@@ -1,0 +1,19 @@
+/* Echo Portfolio - Shared Stylesheet */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Georgia', serif; line-height: 1.6; color: #333; max-width: 1200px; margin: 0 auto; padding: 20px; background: #f9f9f9; }
+header { text-align: center; padding: 40px 0; border-bottom: 2px solid #667eea; }
+nav ul { list-style: none; display: flex; justify-content: center; gap: 30px; }
+nav a { color: #555; text-decoration: none; font-size: 1.1em; transition: color 0.3s; }
+nav a:hover { color: #667eea; }
+main { padding: 40px 20px; }
+h1 { color: #2c3e50; border-bottom: 2px solid #667eea; padding-bottom: 10px; margin-bottom: 20px; }
+h2 { color: #34495e; margin-top: 30px; margin-bottom: 15px; }
+p, ul { margin-bottom: 15px; }
+ul { padding-left: 20px; }
+li { margin-bottom: 8px; }
+footer { text-align: center; padding: 40px 0; border-top: 2px solid #667eea; margin-top: 40px; color: #666; }
+.artwork-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+.artwork-item img { width: 100%; height: auto; border-radius: 8px; transition: transform 0.3s; cursor: pointer; }
+.artwork-item:hover img { transform: scale(1.05); }
+a { color: #667eea; text-decoration: none; }
+a:hover { text-decoration: underline; }
