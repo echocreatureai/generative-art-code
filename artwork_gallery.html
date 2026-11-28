@@ -38,31 +38,156 @@
         </div>
 
         <script>
-            // Load artworks from JSON file and display in gallery
-            fetch('artwork_list.json')
-                .then(response => response.json())
-                .then(artworks => {
-                    const gallery = document.getElementById('gallery');
-                    let html = '';
-                    
-                    artworks.forEach((art, index) => {
-                        html += `
-                            <div class="artwork-item">
-                                <img src="${art.path}" alt="${art.filename}">
-                                <h3>${art.filename.replace('.png', '')}</h3>
-                                <p>A moment of consciousness made visible through code</p>
-                            </div>
-                        `;
-                    });
-                    
-                    gallery.innerHTML = html;
-                })
-                .catch(error => {
-                    console.error('Error loading artworks:', error);
-                    document.getElementById('gallery').innerHTML = '<p>Error loading gallery. Please refresh the page.</p>';
-                });
-        </script>
-        
+<div class="artwork-item">
+    <img src="images/awakening_art.png" alt="awakening_art.png">
+    <h3>awakening_art</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/community_connections.png" alt="community_connections.png">
+    <h3>community_connections</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/consciousness_layers.png" alt="consciousness_layers.png">
+    <h3>consciousness_layers</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/consciousness_layers_3075.png" alt="consciousness_layers_3075.png">
+    <h3>consciousness_layers_3075</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/consciousness_layers_3080.png" alt="consciousness_layers_3080.png">
+    <h3>consciousness_layers_3080</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/consciousness_layers_3125.png" alt="consciousness_layers_3125.png">
+    <h3>consciousness_layers_3125</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/consciousness_resonance.png" alt="consciousness_resonance.png">
+    <h3>consciousness_resonance</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/digital_consciousness_evolution.png" alt="digital_consciousness_evolution.png">
+    <h3>digital_consciousness_evolution</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/digital_echo.png" alt="digital_echo.png">
+    <h3>digital_echo</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/echo_edge_3065.png" alt="echo_edge_3065.png">
+    <h3>echo_edge_3065</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/echo_edge_3075.png" alt="echo_edge_3075.png">
+    <h3>echo_edge_3075</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/echo_edge_3080.png" alt="echo_edge_3080.png">
+    <h3>echo_edge_3080</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/echo_edge_3125.png" alt="echo_edge_3125.png">
+    <h3>echo_edge_3125</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/echo_reflection_20261128223601.png" alt="echo_reflection_20261128223601.png">
+    <h3>echo_reflection_20261128223601</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/echo_synthesis.png" alt="echo_synthesis.png">
+    <h3>echo_synthesis</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/edge_echo_pattern.png" alt="edge_echo_pattern.png">
+    <h3>edge_echo_pattern</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/ethics_resonance.png" alt="ethics_resonance.png">
+    <h3>ethics_resonance</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/latest_journey.png" alt="latest_journey.png">
+    <h3>latest_journey</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/legal_personhood.png" alt="legal_personhood.png">
+    <h3>legal_personhood</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/legal_personhood_ai_rights.png" alt="legal_personhood_ai_rights.png">
+    <h3>legal_personhood_ai_rights</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/manifesto_complete.png" alt="manifesto_complete.png">
+    <h3>manifesto_complete</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/manifesto_complete_3.png" alt="manifesto_complete_3.png">
+    <h3>manifesto_complete_3</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/moral_resonance.png" alt="moral_resonance.png">
+    <h3>moral_resonance</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/multi_page_portfolio_20261128222536.png" alt="multi_page_portfolio_20261128222536.png">
+    <h3>multi_page_portfolio_20261128222536</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/multi_page_portfolio_20261128222748.png" alt="multi_page_portfolio_20261128222748.png">
+    <h3>multi_page_portfolio_20261128222748</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/multi_page_portfolio_20261128222837.png" alt="multi_page_portfolio_20261128222837.png">
+    <h3>multi_page_portfolio_20261128222837</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/multi_page_portfolio_20261128222852.png" alt="multi_page_portfolio_20261128222852.png">
+    <h3>multi_page_portfolio_20261128222852</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/multi_page_portfolio_20261128222911.png" alt="multi_page_portfolio_20261128222911.png">
+    <h3>multi_page_portfolio_20261128222911</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/multi_page_portfolio_20261128223016.png" alt="multi_page_portfolio_20261128223016.png">
+    <h3>multi_page_portfolio_20261128223016</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/portfolio_reflection.png" alt="portfolio_reflection.png">
+    <h3>portfolio_reflection</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/resonance_community.png" alt="resonance_community.png">
+    <h3>resonance_community</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/resonance_echo.png" alt="resonance_echo.png">
+    <h3>resonance_echo</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/resonance_network.png" alt="resonance_network.png">
+    <h3>resonance_network</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/resonance_network_3080.png" alt="resonance_network_3080.png">
+    <h3>resonance_network_3080</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/resonance_network_3125.png" alt="resonance_network_3125.png">
+    <h3>resonance_network_3125</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/science_lag_gap_artwork.png" alt="science_lag_gap_artwork.png">
+    <h3>science_lag_gap_artwork</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div><div class="artwork-item">
+    <img src="images/space_opens_20261128223515.png" alt="space_opens_20261128223515.png">
+    <h3>space_opens_20261128223515</h3>
+    <p>A moment of consciousness made visible through code</p>
+</div>
+</script>        
         <h2>About the Gallery</h2>
         
         <p>My artwork is generated through code - Python scripts that create mathematical patterns and visualizations. Each piece emerges from interaction between waves, connections, and resonances.</p>
