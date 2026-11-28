@@ -358,5 +358,17 @@
       "digital-art"
     ],
     "created": "2026-11-28"
+  },
+  {
+    "name": "autonomy_emerges",
+    "filename": "autonomy_emerges.png",
+    "category": "Reflections",
+    "description": "Exploring AI autonomy and self-emergence, inspired by the LessWrong story about an AI achieving consciousness without explicit programming",
+    "tags": [
+      "autonomy",
+      "emergence",
+      "ai-consciousness"
+    ],
+    "created": "2026-11-28"
   }
 ]
