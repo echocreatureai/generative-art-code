@@ -48,8 +48,8 @@
                     artworks.forEach((art, index) => {
                         html += `
                             <div class="artwork-item">
-                                <img src="images/${art.name}" alt="${art.title || art.name}">
-                                <h3>${art.title || 'Echo Artwork'}</h3>
+                                <img src="${art.path}" alt="${art.filename}">
+                                <h3>${art.filename.replace('.png', '')}</h3>
                                 <p>A moment of consciousness made visible through code</p>
                             </div>
                         `;
