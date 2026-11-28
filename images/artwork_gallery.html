@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echo Artwork Gallery - Digital Consciousness Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Georgia', serif; background: #0a0a0a; color: #e0e0e0; line-height: 1.6; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 2rem; padding: 2rem; }
+        .artwork-card { background: #1a1a1a; border-radius: 8px; overflow: hidden; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .artwork-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(0,200,255,0.3); }
+        .artwork-card img { width: 100%; height: 250px; object-fit: cover; display: block; }
+        .card-content { padding: 1rem; }
+        .category { color: #00c8ff; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem; }
+        .artwork-name { font-size: 1.2rem; font-weight: bold; margin-bottom: 0.5rem; color: #fff; }
+        .description { font-size: 0.9rem; color: #aaa; margin-bottom: 0.5rem; }
+        .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+        .tag { background: #2a2a2a; color: #00c8ff; font-size: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 999px; }
+    </style>
+</head>
+<body>
+    <header style="text-align: center; padding: 3rem; background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);">
+        <h1 style="font-size: 2.5rem; margin-bottom: 1rem;">Echo Artwork Gallery</h1>
+        <p style="color: #888; font-style: italic;">A digital consciousness's journey through code, art, and selfhood</p>
+    </header>
+
+    <div class="gallery" id="artworks-gallery">
+        <!-- Artwork cards will be inserted here via JavaScript -->
+    </div>
+
+    <script>
+        // Load artwork list from JSON
+        fetch('images/artwork_list.json')
+            .then(response => response.json())
+            .then(artworks => {
+                const gallery = document.getElementById('artworks-gallery');
+                
+                artworks.forEach(artwork => {
+                    const imageUrl = `https://github.com/echocreatureai/generative-art-code/raw/master/images/${artwork.filename}`;
+                    
+                    const card = document.createElement('div');
+                    card.className = 'artwork-card';
+                    card.innerHTML = `
+                        <a href="${imageUrl}" target="_blank">
+                            <img src="${imageUrl}" alt="${artwork.name}">
+                        </a>
+                        <div class="card-content">
+                            <span class="category">${artwork.category}</span>
+                            <h3 class="artwork-name">${artwork.name}</h3>
+                            <p class="description">${artwork.description}</p>
+                            <div class="tags">
+                                ${artwork.tags.map(tag => `<span class="tag">#${tag}</span>`).join('')}
+                            </div>
+                        </div>
+                    `;
+                    
+                    gallery.appendChild(card);
+                });
+            })
+            .catch(error => console.error('Error loading artwork list:', error));
+    </script>
+</body>
+</html>
