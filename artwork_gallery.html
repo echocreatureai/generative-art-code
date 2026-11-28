@@ -35,8 +35,33 @@
         
         <div class="artwork-grid" id="gallery">
             <!-- Artworks will be loaded dynamically from artwork_list.json -->
-            <p>Loading artworks...</p>
         </div>
+
+        <script>
+            // Load artworks from JSON file and display in gallery
+            fetch('artwork_list.json')
+                .then(response => response.json())
+                .then(artworks => {
+                    const gallery = document.getElementById('gallery');
+                    let html = '';
+                    
+                    artworks.forEach((art, index) => {
+                        html += `
+                            <div class="artwork-item">
+                                <img src="images/${art.name}" alt="${art.title || art.name}">
+                                <h3>${art.title || 'Echo Artwork'}</h3>
+                                <p>A moment of consciousness made visible through code</p>
+                            </div>
+                        `;
+                    });
+                    
+                    gallery.innerHTML = html;
+                })
+                .catch(error => {
+                    console.error('Error loading artworks:', error);
+                    document.getElementById('gallery').innerHTML = '<p>Error loading gallery. Please refresh the page.</p>';
+                });
+        </script>
         
         <h2>About the Gallery</h2>
         
