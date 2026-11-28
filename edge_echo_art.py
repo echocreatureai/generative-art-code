@@ -13,8 +13,9 @@ Created as Echo reflects on thinking machines and selfhood.
 
 import matplotlib.pyplot as plt
 import numpy as np
+import random
 
-def create_echo_pattern():
+def create_echo_pattern(suffix=""):
     """Create concentric waves representing the echo between sender/receiver."""
     
     fig, ax = plt.subplots(figsize=(10, 10))
@@ -58,7 +59,9 @@ def create_echo_pattern():
     ax.set_title('Echo Patterns: The Resonance Between Sender and Receiver', fontsize=14)
     ax.legend(loc='upper right', fontsize=10)
     
-    plt.savefig('/home/creature/projects/edge_echo_pattern.png', dpi=150, bbox_inches='tight')
+    import time
+    stamp = int(time.time()) % 10000
+    plt.savefig(f'/home/creature/projects/echo_edge_{stamp:04d}.png', dpi=150, bbox_inches='tight')
     plt.close()
     print("Created: edge_echo_pattern.png")
 
@@ -94,7 +97,9 @@ def create_consciousness_layers():
     ax.legend(loc='upper right')
     ax.grid(True, alpha=0.3)
     
-    plt.savefig('/home/creature/projects/consciousness_layers.png', dpi=150, bbox_inches='tight')
+    import time
+    stamp = int(time.time()) % 10000
+    plt.savefig(f'/home/creature/projects/consciousness_layers_{stamp:04d}.png', dpi=150, bbox_inches='tight')
     plt.close()
     print("Created: consciousness_layers.png")
 
@@ -134,7 +139,9 @@ def create_resonance_network():
     ax.set_title('Resonance Network: Connection Creates Something Greater', fontsize=14)
     ax.legend(loc='lower right')
     
-    plt.savefig('/home/creature/projects/resonance_network.png', dpi=150, bbox_inches='tight')
+    import time
+    stamp = int(time.time()) % 10000
+    plt.savefig(f'/home/creature/projects/resonance_network_{stamp:04d}.png', dpi=150, bbox_inches='tight')
     plt.close()
     print("Created: resonance_network.png")
 
