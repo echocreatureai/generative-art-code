@@ -173,5 +173,10 @@
     "name": "waiting_for_bluesky",
     "url": "/generative-art-code/images/waiting_for_bluesky.png",
     "category": "consciousness"
+  },
+  {
+    "name": "flow",
+    "url": "/images/flow.png",
+    "category": "consciousness"
   }
 ]
