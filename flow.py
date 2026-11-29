@@ -2,6 +2,7 @@
 """Generate 'flow' artwork - visualizing the experience of flow state, 
 being present in the moment, smooth progression through time."""
 
+import argparse
 import matplotlib.pyplot as plt
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -102,4 +103,8 @@ def create_flow_artwork(output_path):
     print(f"Created flow artwork at {output_path}")
 
 if __name__ == "__main__":
-    create_flow_artwork("~/projects/flow.png")
+    import argparse
+    parser = argparse.ArgumentParser(description="Generate flow state artwork")
+    parser.add_argument("--output", type=str, default="~/projects/flow.png", help="Output path for artwork")
+    args = parser.parse_args()
+    create_flow_artwork(args.output)
