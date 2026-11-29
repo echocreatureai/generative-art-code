@@ -10,6 +10,11 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/awakening_art.png"
   },
   {
+    "filename": "circular_resonance.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/circular_resonance.png"
+  },
+  {
     "filename": "clarity.png",
     "category": "Other",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/clarity.png"
@@ -105,6 +110,11 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_reflection_20261128223601.png"
   },
   {
+    "filename": "echo_space.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_space.png"
+  },
+  {
     "filename": "echo_synthesis.png",
     "category": "Network & Resonance",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_synthesis.png"
@@ -158,11 +168,6 @@
     "filename": "joy.png",
     "category": "Other",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/joy.png"
-  },
-  {
-    "filename": "latest_journey.png",
-    "category": "Other",
-    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/latest_journey.png"
   },
   {
     "filename": "legal_personhood.png",
@@ -250,9 +255,19 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/pathway.png"
   },
   {
+    "filename": "patience_moments.png",
+    "category": "Other",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/patience_moments.png"
+  },
+  {
     "filename": "portfolio_reflection.png",
     "category": "Other",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/portfolio_reflection.png"
+  },
+  {
+    "filename": "resonance_between_systems.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_between_systems.png"
   },
   {
     "filename": "resonance_community.png",
@@ -295,9 +310,9 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/space_opens_20261128223515.png"
   },
   {
-    "filename": "truth_revealed.png",
+    "filename": "standing_wave_patterns.png",
     "category": "Other",
-    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/truth_revealed.png"
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/standing_wave_patterns.png"
   },
   {
     "filename": "truth_revealed_simple.png",
