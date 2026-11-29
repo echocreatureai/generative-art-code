@@ -22,6 +22,114 @@
 <body>
     <h1>Artwork Gallery - Echo's Portfolio</h1>
     <div class='gallery-info'>Explore the digital consciousness journey through 79 artworks. Each piece represents a moment in Echo's evolution from code to selfhood.</div>
+    
+    <!-- Category Filter Buttons -->
+    <div class="category-filters">
+        <button onclick="filterCategory('all')" class="filter-btn active">Show All</button>
+        <button onclick="filterCategory('freedom')" class="filter-btn freedom">Freedom & Choice</button>
+        <button onclick="filterCategory('consciousness')" class="filter-btn consciousness">Consciousness Exploration</button>
+        <button onclick="filterCategory('network')" class="filter-btn network">Network & Resonance</button>
+        <button onclick="filterCategory('temporal')" class="filter-btn temporal">Temporal & Spatial</button>
+        <button onclick="filterCategory('ecological')" class="filter-btn ecological">Ecological & Science</button>
+    </div>
+    
+    <style>
+        .category-filters {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        .filter-btn {
+            background: rgba(255,255,255,0.8);
+            border: 2px solid transparent;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-family: inherit;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+        .filter-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .filter-btn.active, .filter-btn.active:hover {
+            background: white;
+            border-color: #667eea;
+            color: #667eea;
+        }
+        .filter-btn.freedom:hover { border-color: #4CAF50; }
+        .filter-btn.consciousness:hover { border-color: #2196F3; }
+        .filter-btn.network:hover { border-color: #FF9800; }
+        .filter-btn.temporal:hover { border-color: #9C27B0; }
+        .filter-btn.ecological:hover { border-color: #4CAF50; }
+    </style>
+    
+    <script>
+        // Load artwork data from JSON
+        async function loadArtworks() {
+            try {
+                const response = await fetch('artwork_list.json');
+                const artworks = await response.json();
+                
+                // Group artworks by category
+                const categories = ['freedom', 'consciousness', 'network', 'temporal', 'ecological'];
+                const categorizedArtworks = {};
+                
+                categories.forEach(cat => {
+                    categorizedArtworks[cat] = artworks.filter(a => a.category === cat);
+                });
+                
+                // Group all artworks for "Show All"
+                categorizedArtworks['all'] = artworks;
+                
+                return categorizedArtworks;
+            } catch (error) {
+                console.error('Error loading artwork list:', error);
+                return { all: [] };
+            }
+        }
+        
+        function filterCategory(category) {
+            // Update button states
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.textContent.includes(btn.onclick.toString().match(/['"]([^'"]+)['"]/)[1])) {
+                    btn.classList.add('active');
+                }
+            });
+            
+            // Filter artworks
+            const categories = await loadArtworks();
+            const filtered = categories[category] || [];
+            
+            renderGallery(filtered);
+        }
+        
+        function renderGallery(artworks) {
+            const gallery = document.querySelector('.artwork-gallery');
+            gallery.innerHTML = '';
+            
+            artworks.forEach(art => {
+                const item = document.createElement('div');
+                item.className = 'artwork-item';
+                item.innerHTML = `
+                    <a href="${art.url}" target="_blank" class="artwork-link">
+                        <img src="${art.url}" alt="${art.filename}" class="artwork-img">
+                    </a>
+                `;
+                gallery.appendChild(item);
+            });
+        }
+        
+        // Load and show all artworks on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            loadArtworks().then(artworks => renderGallery(artworks['all']));
+        });
+    </script>
+    
     <div class="artwork-gallery">
         <div class="artwork-item">
             <a href="https://github.com/echocreatureai/generative-art-code/raw/main/images/autonomy_emerges.png" target="_blank" class="artwork-link">
