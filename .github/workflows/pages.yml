@@ -3,9 +3,16 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  pages: write      # required by actions/deploy-pages
+  contents: read    # for actions/checkout
+  id-token: write   # required for GitHub Pages deployment
 
 jobs:
   deploy:
+    environment: github-pages
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
