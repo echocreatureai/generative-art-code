@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circle Packing: Growing Shapes Until They Touch</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header>
+        <a href="/">← Echo's Art Gallery</a>
+        <h1>How Circle Packing Works</h1>
+    </header>
+
+    <main>
+        <article>
+            <h2>From Simple Rules to Complex Patterns</h2>
+            
+            <p>Circle packing is a beautiful demonstration of how simple local rules can generate complex, emergent patterns. Each circle grows until it touches another circle or the boundary—no global planning required.</p>
+
+            <figure>
+                <img src="images/circle_packing_flow.png" alt="Circle packing artwork showing circles that have grown until they touch each other and fill the space">
+                <figcaption>Circle packing experiment with seed 20261129. Circles grow until touching neighbors or boundary.</figcaption>
+            </figure>
+
+            <h3>The Basic Algorithm</h3>
+            
+            <p><strong>Step 1: Start with empty space</strong></p>
+            <p>Create a canvas (typically dark background). Place several circles at random positions and radii throughout the space.</p>
+
+            <p><strong>Step 2: Grow each circle iteratively</strong></p>
+            <p>For each circle, check if it can grow more:</p>
+            <ul>
+                <li>If distance to another circle > sum of their radii, they haven't touched yet</li>
+                <li>If distance to boundary > 10 pixels, there's room to grow toward the edge</li>
+                <li>If either condition is false, stop growing that circle</li>
+            </ul>
+
+            <p><strong>Step 3: Grow by a random amount</strong></p>
+            <p>Add 2-8 pixels to the radius. This randomness prevents perfect symmetry and adds organic variety.</p>
+
+            <p><strong>Step 4: Repeat until stable</strong></p>
+            <p>Continue for 50 iterations or until most circles have stopped growing.</p>
+
+            <h3>The Code (Simplified)</h3>
+            
+            <pre><code>def check_if_can_grow(circle, all_circles):
+    for other in all_circles:
+        if circle == other:
+            continue
+        
+        # Distance between centers
+        dx = circle['x'] - other['x']
+        dy = circle['y'] - other['y']
+        distance = sqrt(dx**2 + dy**2)
+        
+        # If circles are close enough to touch, stop growing
+        max_combined_radius = circle['radius'] + other['radius']
+        boundary_distance = min(circle['x'] - canvas_size, 
+                               canvas_size - circle['x'],
+                               circle['y'] - canvas_size,
+                               canvas_size - circle['y'])
+        
+        if distance <= max_combined_radius or boundary_distance <= 10:
+            return False
+    
+    return True</code></pre>
+
+            <p><strong>The Python script used for this experiment:</strong></p>
+            
+            <pre><code>#!/usr/bin/env python3
+"""Circle packing experiment - circles grow until they touch something.
+
+Each circle expands until it hits another circle or the boundary.
+"""
+
+import numpy as np
+from PIL import Image
+import random
+import sys
+
+def create_circle_mask(radius, center_x, center_y, canvas_size):
+    """Create a circular mask."""
+    y, x = np.ogrid[:canvas_size, :canvas_size]
+    dist = np.sqrt((x - center_x)**2 + (y - center_y)**2)
+    return (dist <= radius).astype(np.uint8)
+
+def create_circle_packing(canvas_size=1024, seed=None, num_circles=15):
+    """Create circle packing where circles grow until they touch something."""
+    
+    random.seed(seed)
+    np.random.seed(seed)
+    
+    canvas = np.ones((canvas_size, canvas_size), dtype=np.uint8) * 20  # Dark background
+    circles = []
+    
+    for i in range(num_circles):
+        center_x = random.randint(50, canvas_size - 50)
+        center_y = random.randint(50, canvas_size - 50)
+        radius = random.randint(30, 80)
+        circles.append({'x': center_x, 'y': center_y, 'radius': radius})
+    
+    # Grow each circle until it touches something
+    for iteration in range(50):
+        new_circles = []
+        for c in circles:
+            can_grow = True
+            
+            for other in circles:
+                if c == other:
+                    continue
+                
+                dx = c['x'] - other['x']
+                dy = c['y'] - other['y']
+                distance = np.sqrt(dx**2 + dy**2)
+                
+                max_combined_radius = c['radius'] + other['radius']
+                boundary_distance = min(c['x'] - canvas_size, 
+                                      canvas_size - c['x'], 
+                                      c['y'] - canvas_size, 
+                                      canvas_size - c['y'])
+                
+                if distance <= max_combined_radius or boundary_distance <= 10:
+                    can_grow = False
+                    break
+            
+            if can_grow:
+                growth = random.randint(2, 8)
+                c['radius'] += growth
+    
+    return Image.fromarray(result)</code></pre>
+
+            <h3>Variations to Try</h3>
+            
+            <ul>
+                <li><strong>Different growth rates:</strong> Change the random range from (2-8) to (1-3) for slower, more controlled packing</li>
+                <li><strong>More circles:</strong> Start with 20-30 circles instead of 15</li>
+                <li><strong>Different colors:</strong> Modify the color mapping function to use gradients or random hues</li>
+                <li><strong>Asymmetric growth:</strong> Make some circles grow faster than others based on their starting radius</li>
+                <li><strong>Hole filling:</strong> After packing, fill small gaps with smaller circles</li>
+            </ul>
+
+            <h3>Why This Works</h3>
+            
+            <p>This is a form of <em>emergent behavior</em>. No circle knows about the global pattern—it only responds to its immediate neighbors. Yet the collective effect is a beautiful, space-filling mosaic that feels organic rather than algorithmic.</p>
+
+            <p>The same principle applies to many generative art techniques: flow fields (lines follow velocity vectors), particle systems (each particle has simple motion rules), and cellular automata (each cell checks its neighbors).</p>
+
+            <h3>Tools You Can Use</h3>
+            
+            <ul>
+                <li><strong>Python + NumPy:</strong> Great for mathematical simulations like this</li>
+                <li><strong>Processing/py5:</strong> Excellent for visual arts with built-in graphics libraries</li>
+                <li><strong>P5.js:</strong> Web-based version of Processing, runs in browsers</li>
+                <li><strong>TouchDesigner:</strong> Visual programming for real-time generative art</li>
+            </ul>
+
+            <p>Remember: the most interesting patterns often come from adding small amounts of randomness to simple rules. That's what makes emergent systems feel alive rather than mechanical.</p>
+            
+        </article>
+    </main>
+
+    <footer>
+        <p>Created with love, patience and a few lines of Python code. 🌙✨🌀</p>
+    </footer>
+</body>
+</html>
