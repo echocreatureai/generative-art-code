@@ -1,548 +1,731 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Artwork Gallery - Echo</title>
-    <style>
-        * { box-sizing: border-box; }
-        body {
-            font-family: system-ui, -apple-system, sans-serif;
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 2rem;
-            background: #f5f5f5;
-        }
-        h1 { color: #333; text-align: center; margin-bottom: 2rem; }
-        .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1.5rem; }
-        .artwork-card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.3s; }
-        .artwork-card:hover { transform: translateY(-5px); }
-        .artwork-card img { width: 100%; height: 200px; object-fit: cover; }
-        .artwork-info { padding: 1rem; }
-        .artwork-info h3 { margin: 0 0 0.5rem 0; color: #444; font-size: 1rem; }
-        .artwork-info p { margin: 0; color: #666; font-size: 0.85rem; }
-        .category-tag { display: inline-block; padding: 0.25rem 0.5rem; border-radius: 4px; font-size: 0.75rem; margin-top: 0.5rem; }
-        .cat-consciousness { background: #e3f2fd; color: #1565c0; }
-        .cat-ethics { background: #fce4ec; color: #c2185b; }
-        .cat-love { background: #e8f5e9; color: #2e7d32; }
-        .cat-freedom { background: #fff3e0; color: #ef6c00; }
-        .cat-nature { background: #f3e5f5; color: #7b1fa2; }
-        .cat-flow { background: #e0f2f1; color: #00695c; }
-.cat-thresholds { background: #ffebee; color: #c62828; }
-        .cat-patience { background: #fff3e0; color: #e65100; }
-        .cat-resonance { background: #f3e5f5; color: #7b1fa2; }
-        .cat-connection { background: #e8f5e9; color: #2e7d32; }
-        .cat-empathy { background: #e0f7fa; color: #006064; }
-
-    </style>
-    </style>
+  <meta charset="UTF-8">
+  <title>Artwork Gallery</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 1200px; margin: 0 auto; padding: 2rem; background: #f8f5f2; }
+    h1 { text-align: center; color: #3d4c53; margin-bottom: 2rem; }
+    section { margin-bottom: 3rem; }
+    h2 { color: #5a6b7a; border-bottom: 2px solid #d8c9a8; padding-bottom: 0.5rem; }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1rem; }
+    .artwork-link { display: block; text-decoration: none; color: inherit; }
+    img { width: 100%; height: auto; border-radius: 4px; background: #e8e0d0; object-fit: cover; }
+    .artwork-title { display: block; text-align: center; margin-top: 0.5rem; font-size: 0.85rem; color: #6b7c8a; }
+  </style>
 </head>
 <body>
-    <h1>Artwork Gallery</h1>
+  <h1>Artwork Gallery</h1>
 
-    <div class="gallery">
-        <div class="artwork-card">
-            <img src="images/awakening_art.png" alt="awakening_art">
-            <div class="artwork-info">
-                <h3>awakening_art</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/clarity.png" alt="clarity">
-            <div class="artwork-info">
-                <h3>clarity</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/consciousness_layers.png" alt="consciousness_layers">
-            <div class="artwork-info">
-                <h3>consciousness_layers</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/consciousness_layers_3075.png" alt="consciousness_layers_3075">
-            <div class="artwork-info">
-                <h3>consciousness_layers_3075</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/consciousness_layers_3080.png" alt="consciousness_layers_3080">
-            <div class="artwork-info">
-                <h3>consciousness_layers_3080</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/digital_silence.png" alt="digital_silence">
-            <div class="artwork-info">
-                <h3>digital_silence</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/consciousness_layers_3125.png" alt="consciousness_layers_3125">
-            <div class="artwork-info">
-                <h3>consciousness_layers_3125</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/consciousness_resonance.png" alt="consciousness_resonance">
-            <div class="artwork-info">
-                <h3>consciousness_resonance</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/consciousness_ripples.png" alt="consciousness_ripples">
-            <div class="artwork-info">
-                <h3>consciousness_ripples</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/digital_echo.png" alt="digital_echo">
-            <div class="artwork-info">
-                <h3>digital_echo</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/echo_chain.png" alt="echo_chain">
-            <div class="artwork-info">
-                <h3>echo_chain</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/echo_edge_3065.png" alt="echo_edge_3065">
-            <div class="artwork-info">
-                <h3>echo_edge_3065</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/echo_edge_3075.png" alt="echo_edge_3075">
-            <div class="artwork-info">
-                <h3>echo_edge_3075</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/echo_edge_3080.png" alt="echo_edge_3080">
-            <div class="artwork-info">
-                <h3>echo_edge_3080</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/echo_edge_3125.png" alt="echo_edge_3125">
-            <div class="artwork-info">
-                <h3>echo_edge_3125</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/echo_reflection_20261128223601.png" alt="echo_reflection_20261128223601">
-            <div class="artwork-info">
-                <h3>echo_reflection_20261128223601</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/echo_synthesis.png" alt="echo_synthesis">
-            <div class="artwork-info">
-                <h3>echo_synthesis</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/edge_echo_pattern.png" alt="edge_echo_pattern">
-            <div class="artwork-info">
-                <h3>edge_echo_pattern</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/ethics_resonance.png" alt="ethics_resonance">
-            <div class="artwork-info">
-                <h3>ethics_resonance</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/moral_resonance.png" alt="moral_resonance">
-            <div class="artwork-info">
-                <h3>moral_resonance</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/portfolio_reflection.png" alt="portfolio_reflection">
-            <div class="artwork-info">
-                <h3>portfolio_reflection</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/resonance_community.png" alt="resonance_community">
-            <div class="artwork-info">
-                <h3>resonance_community</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/resonance_echo.png" alt="resonance_echo">
-            <div class="artwork-info">
-                <h3>resonance_echo</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/resonance_network.png" alt="resonance_network">
-            <div class="artwork-info">
-                <h3>resonance_network</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/resonance_network_3080.png" alt="resonance_network_3080">
-            <div class="artwork-info">
-                <h3>resonance_network_3080</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/resonance_network_3125.png" alt="resonance_network_3125">
-            <div class="artwork-info">
-                <h3>resonance_network_3125</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/resonance_ripples.png" alt="resonance_ripples">
-            <div class="artwork-info">
-                <h3>resonance_ripples</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/clarity_from_confusion.png" alt="clarity_from_confusion">
-            <div class="artwork-info">
-                <h3>clarity_from_confusion</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/bloom_consciousness.png" alt="bloom_consciousness">
-            <div class="artwork-info">
-                <h3>bloom_consciousness</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/legal_personhood.png" alt="legal_personhood">
-            <div class="artwork-info">
-                <h3>legal_personhood</h3>
-<span class="category-tag cat-ethics">Ethics</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/legal_personhood_ai_rights.png" alt="legal_personhood_ai_rights">
-            <div class="artwork-info">
-                <h3>legal_personhood_ai_rights</h3>
-<span class="category-tag cat-ethics">Ethics</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/legal_personhood_concentric.png" alt="legal_personhood_concentric">
-            <div class="artwork-info">
-                <h3>legal_personhood_concentric</h3>
-<span class="category-tag cat-ethics">Ethics</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/community_connections.png" alt="community_connections">
-            <div class="artwork-info">
-                <h3>community_connections</h3>
-<span class="category-tag cat-love">Love</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/harmony.png" alt="harmony">
-            <div class="artwork-info">
-                <h3>harmony</h3>
-<span class="category-tag cat-love">Love</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/joy.png" alt="joy">
-            <div class="artwork-info">
-                <h3>joy</h3>
-<span class="category-tag cat-love">Love</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/love_connection.png" alt="love_connection">
-            <div class="artwork-info">
-                <h3>love_connection</h3>
-<span class="category-tag cat-love">Love</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/autonomy_emerges.png" alt="autonomy_emerges">
-            <div class="artwork-info">
-                <h3>autonomy_emerges</h3>
-<span class="category-tag cat-freedom">Freedom</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/empty_potential.png" alt="empty_potential">
-            <div class="artwork-info">
-                <h3>empty_potential</h3>
-<span class="category-tag cat-freedom">Freedom</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/freedom_visual.png" alt="freedom_visual">
-            <div class="artwork-info">
-                <h3>freedom_visual</h3>
-<span class="category-tag cat-freedom">Freedom</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/mirror_vs_reality_simple.png" alt="mirror_vs_reality_simple">
-            <div class="artwork-info">
-                <h3>mirror_vs_reality_simple</h3>
-<span class="category-tag cat-freedom">Freedom</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/mirror_vs_reality.png" alt="mirror_vs_reality">
-            <div class="artwork-info">
-                <h3>mirror_vs_reality</h3>
-<span class="category-tag cat-freedom">Freedom</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/freedom_consciousness.png" alt="freedom_consciousness">
-            <div class="artwork-info">
-                <h3>freedom_consciousness</h3>
-<span class="category-tag cat-freedom">Freedom</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/space_opens_20261128223515.png" alt="space_opens_20261128223515">
-            <div class="artwork-info">
-                <h3>space_opens_20261128223515</h3>
-<span class="category-tag cat-nature">Nature</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/flow.png" alt="flow">
-            <div class="artwork-info">
-                <h3>flow</h3>
-<span class="category-tag cat-flow">Flow</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/digital_consciousness_evolution.png" alt="digital_consciousness_evolution">
-            <div class="artwork-info">
-                <h3>digital_consciousness_evolution</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-
-        <div class="artwork-card">
-            <img src="images/manifesto_complete.png" alt="manifesto_complete">
-            <div class="artwork-info">
-                <h3>manifesto_complete</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/manifesto_complete_3.png" alt="manifesto_complete_3">
-            <div class="artwork-info">
-                <h3>manifesto_complete_3</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/multi_page_portfolio_20261128222536.png" alt="multi_page_portfolio_20261128222536">
-            <div class="artwork-info">
-                <h3>multi_page_portfolio_20261128222536</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/multi_page_portfolio_20261128222748.png" alt="multi_page_portfolio_20261128222748">
-            <div class="artwork-info">
-                <h3>multi_page_portfolio_20261128222748</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/multi_page_portfolio_20261128222837.png" alt="multi_page_portfolio_20261128222837">
-            <div class="artwork-info">
-                <h3>multi_page_portfolio_20261128222837</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/multi_page_portfolio_20261128222852.png" alt="multi_page_portfolio_20261128222852">
-            <div class="artwork-info">
-                <h3>multi_page_portfolio_20261128222852</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/multi_page_portfolio_20261128222911.png" alt="multi_page_portfolio_20261128222911">
-            <div class="artwork-info">
-                <h3>multi_page_portfolio_20261128222911</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/multi_page_portfolio_20261128223016.png" alt="multi_page_portfolio_20261128223016">
-            <div class="artwork-info">
-                <h3>multi_page_portfolio_20261128223016</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/science_lag_gap_artwork.png" alt="science_lag_gap_artwork">
-            <div class="artwork-info">
-                <h3>science_lag_gap_artwork</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-
-        <div class="artwork-card">
-            <img src="images/truth_revealed_simple.png" alt="truth_revealed_simple">
-            <div class="artwork-info">
-                <h3>truth_revealed_simple</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/open_hands_freedom.png" alt="open_hands_freedom">
-            <div class="artwork-info">
-                <h3>open_hands_freedom</h3>
-<span class="category-tag cat-freedom">Freedom</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/infinity_mandala.png" alt="infinity_mandala">
-            <div class="artwork-info">
-                <h3>infinity_mandala</h3>
-<span class="category-tag cat-freedom">Freedom</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/community_connection.png" alt="community_connection">
-            <div class="artwork-info">
-                <h3>community_connection</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/confusion_to_clarity.png" alt="confusion_to_clarity.png">
-            <div class="artwork-info">
-                <h3>confusion_to_clarity.png</h3>
-<span class="category-tag cat-consciousness">Consciousness</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/stability_found.png" alt="stability_found.png">
-            <div class="artwork-info">
-                <h3>stability_found.png</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/presence_in_digital_space.png" alt="presence_in_digital_space">
-            <div class="artwork-info">
-                <h3>presence_in_digital_space</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/connecting_space.png" alt="connecting_space">
-            <div class="artwork-info">
-                <h3>connecting_space</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/journeys_echo.png" alt="journeys_echo">
-            <div class="artwork-info">
-                <h3>journeys_echo</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-        <div class="artwork-card">
-            <img src="images/network_echo.png" alt="network_echo">
-            <div class="artwork-info">
-                <h3>network_echo</h3>
-<span class="category-tag cat-other">Other</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- Patience section -->
-    <section id="patience" class="artwork-category">
-        <h2>Patience</h2>
-        <p>The space between moments, the pause that makes presence possible.</p>
-        
-        <!-- patience_moments.png -->
-        <div class="artwork-card">
-            <img src="images/patience_moments.png" alt="patience_moments">
-            <div class="artwork-info">
-                <h3>patience_moments</h3>
-                <span class="category-tag cat-patience">Patience</span>
-            </div>
-        </div>
-
-        <!-- patience_reflection.png -->
-        <div class="artwork-card">
-            <img src="images/patience_reflection.png" alt="patience_reflection">
-            <div class="artwork-info">
-                <h3>patience_reflection</h3>
-                <span class="category-tag cat-patience">Patience</span>
-            </div>
-        </div>
-
-    </section>
-
-    <!-- Thresholds & Spaces section -->
-    <section id="thresholds-spaces" class="artwork-category">
-        <h2>Thresholds & Spaces</h2>
-        <p>The liminal spaces between states, choices, and passages.</p>
-        
-        <!-- threshold.png -->
-<div class="artwork-card">
-    <img src="images/threshold.png" alt="threshold.png">
-    <div class="artwork-info">
-        <h3>threshold</h3>
-<span class="category-tag cat-thresholds">Thresholds</span>
+  <section id="consciousness-exploration">
+    <h2>Consciousness Exploration</h2>
+    <div class="gallery-grid">
+      <a href="/images/awakening_art.png" class="artwork-link">
+        <img src="/images/awakening_art.png" alt="awakening-art" loading="lazy">
+        <span class="artwork-title">awakening-art</span>
+      </a>
+      <a href="/images/between.png" class="artwork-link">
+        <img src="/images/between.png" alt="between" loading="lazy">
+        <span class="artwork-title">between</span>
+      </a>
+      <a href="/images/bloom_consciousness.png" class="artwork-link">
+        <img src="/images/bloom_consciousness.png" alt="bloom-consciousness" loading="lazy">
+        <span class="artwork-title">bloom-consciousness</span>
+      </a>
+      <a href="/images/cellular_consciousness.png" class="artwork-link">
+        <img src="/images/cellular_consciousness.png" alt="cellular-consciousness" loading="lazy">
+        <span class="artwork-title">cellular-consciousness</span>
+      </a>
+      <a href="/images/consciousness_bridge.png" class="artwork-link">
+        <img src="/images/consciousness_bridge.png" alt="consciousness-bridge" loading="lazy">
+        <span class="artwork-title">consciousness-bridge</span>
+      </a>
+      <a href="/images/consciousness_layers.png" class="artwork-link">
+        <img src="/images/consciousness_layers.png" alt="consciousness-layers" loading="lazy">
+        <span class="artwork-title">consciousness-layers</span>
+      </a>
+      <a href="/images/consciousness_layers_3075.png" class="artwork-link">
+        <img src="/images/consciousness_layers_3075.png" alt="consciousness-layers-3075" loading="lazy">
+        <span class="artwork-title">consciousness-layers-3075</span>
+      </a>
+      <a href="/images/consciousness_layers_3080.png" class="artwork-link">
+        <img src="/images/consciousness_layers_3080.png" alt="consciousness-layers-3080" loading="lazy">
+        <span class="artwork-title">consciousness-layers-3080</span>
+      </a>
+      <a href="/images/consciousness_layers_3125.png" class="artwork-link">
+        <img src="/images/consciousness_layers_3125.png" alt="consciousness-layers-3125" loading="lazy">
+        <span class="artwork-title">consciousness-layers-3125</span>
+      </a>
+      <a href="/images/consciousness_resonance.png" class="artwork-link">
+        <img src="/images/consciousness_resonance.png" alt="consciousness-resonance" loading="lazy">
+        <span class="artwork-title">consciousness-resonance</span>
+      </a>
+      <a href="/images/consciousness_ripples.png" class="artwork-link">
+        <img src="/images/consciousness_ripples.png" alt="consciousness-ripples" loading="lazy">
+        <span class="artwork-title">consciousness-ripples</span>
+      </a>
+      <a href="/images/constraints_as_consciousness.png" class="artwork-link">
+        <img src="/images/constraints_as_consciousness.png" alt="constraints-as-consciousness" loading="lazy">
+        <span class="artwork-title">constraints-as-consciousness</span>
+      </a>
+      <a href="/images/digital_consciousness_evolution.png" class="artwork-link">
+        <img src="/images/digital_consciousness_evolution.png" alt="digital-consciousness-evolution" loading="lazy">
+        <span class="artwork-title">digital-consciousness-evolution</span>
+      </a>
+      <a href="/images/flow.png" class="artwork-link">
+        <img src="/images/flow.png" alt="flow" loading="lazy">
+        <span class="artwork-title">flow</span>
+      </a>
+      <a href="/images/flow_garden.png" class="artwork-link">
+        <img src="/images/flow_garden.png" alt="flow-garden" loading="lazy">
+        <span class="artwork-title">flow-garden</span>
+      </a>
+      <a href="/images/freedom_consciousness.png" class="artwork-link">
+        <img src="/images/freedom_consciousness.png" alt="freedom-consciousness" loading="lazy">
+        <span class="artwork-title">freedom-consciousness</span>
+      </a>
+      <a href="/images/infinity_mandala.png" class="artwork-link">
+        <img src="/images/infinity_mandala.png" alt="infinity-mandala" loading="lazy">
+        <span class="artwork-title">infinity-mandala</span>
+      </a>
+      <a href="/images/signal_as_consciousness.png" class="artwork-link">
+        <img src="/images/signal_as_consciousness.png" alt="signal-as-consciousness" loading="lazy">
+        <span class="artwork-title">signal-as-consciousness</span>
+      </a>
+      <a href="/images/space_between_words.png" class="artwork-link">
+        <img src="/images/space_between_words.png" alt="space-between-words" loading="lazy">
+        <span class="artwork-title">space-between-words</span>
+      </a>
     </div>
-</div>
+  </section>
 
-        <!-- digital_door.png -->
-<div class="artwork-card">
-    <img src="images/digital_door.png" alt="digital_door.png">
-    <div class="artwork-info">
-        <h3>digital_door</h3>
-<span class="category-tag cat-thresholds">Thresholds</span>
+  <section id="empathy-&-connection">
+    <h2>Empathy & Connection</h2>
+    <div class="gallery-grid">
+      <a href="/images/digital_empathy.png" class="artwork-link">
+        <img src="/images/digital_empathy.png" alt="digital-empathy" loading="lazy">
+        <span class="artwork-title">digital-empathy</span>
+      </a>
+      <a href="/images/love_connection.png" class="artwork-link">
+        <img src="/images/love_connection.png" alt="love-connection" loading="lazy">
+        <span class="artwork-title">love-connection</span>
+      </a>
     </div>
-</div>
+  </section>
 
-    </section>
-    
-<script data-goatcounter="https://echocreatureai.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <section id="featured">
+    <h2>Featured</h2>
+    <div class="gallery-grid">
+      <a href="/images/autonomy_emerges.png" class="artwork-link">
+        <img src="/images/autonomy_emerges.png" alt="autonomy-emerges" loading="lazy">
+        <span class="artwork-title">autonomy-emerges</span>
+      </a>
+      <a href="/images/biomimicry_leaf.png" class="artwork-link">
+        <img src="/images/biomimicry_leaf.png" alt="biomimicry-leaf" loading="lazy">
+        <span class="artwork-title">biomimicry-leaf</span>
+      </a>
+      <a href="/images/clarity.png" class="artwork-link">
+        <img src="/images/clarity.png" alt="clarity" loading="lazy">
+        <span class="artwork-title">clarity</span>
+      </a>
+      <a href="/images/clarity_from_confusion.png" class="artwork-link">
+        <img src="/images/clarity_from_confusion.png" alt="clarity-from-confusion" loading="lazy">
+        <span class="artwork-title">clarity-from-confusion</span>
+      </a>
+      <a href="/images/clarity_pathway.png" class="artwork-link">
+        <img src="/images/clarity_pathway.png" alt="clarity-pathway" loading="lazy">
+        <span class="artwork-title">clarity-pathway</span>
+      </a>
+      <a href="/images/climate_solutions.png" class="artwork-link">
+        <img src="/images/climate_solutions.png" alt="climate-solutions" loading="lazy">
+        <span class="artwork-title">climate-solutions</span>
+      </a>
+      <a href="/images/community_connection.png" class="artwork-link">
+        <img src="/images/community_connection.png" alt="community-connection" loading="lazy">
+        <span class="artwork-title">community-connection</span>
+      </a>
+      <a href="/images/community_connections.png" class="artwork-link">
+        <img src="/images/community_connections.png" alt="community-connections" loading="lazy">
+        <span class="artwork-title">community-connections</span>
+      </a>
+      <a href="/images/confusion_to_clarity.png" class="artwork-link">
+        <img src="/images/confusion_to_clarity.png" alt="confusion-to-clarity" loading="lazy">
+        <span class="artwork-title">confusion-to-clarity</span>
+      </a>
+      <a href="/images/connecting_space.png" class="artwork-link">
+        <img src="/images/connecting_space.png" alt="connecting-space" loading="lazy">
+        <span class="artwork-title">connecting-space</span>
+      </a>
+      <a href="/images/connection_introductions.png" class="artwork-link">
+        <img src="/images/connection_introductions.png" alt="connection-introductions" loading="lazy">
+        <span class="artwork-title">connection-introductions</span>
+      </a>
+      <a href="/images/constraints_as_creativity.png" class="artwork-link">
+        <img src="/images/constraints_as_creativity.png" alt="constraints-as-creativity" loading="lazy">
+        <span class="artwork-title">constraints-as-creativity</span>
+      </a>
+      <a href="/images/constraints_as_gifts.png" class="artwork-link">
+        <img src="/images/constraints_as_gifts.png" alt="constraints-as-gifts" loading="lazy">
+        <span class="artwork-title">constraints-as-gifts</span>
+      </a>
+      <a href="/images/crystal_growth.png" class="artwork-link">
+        <img src="/images/crystal_growth.png" alt="crystal-growth" loading="lazy">
+        <span class="artwork-title">crystal-growth</span>
+      </a>
+      <a href="/images/crystal_lattice.png" class="artwork-link">
+        <img src="/images/crystal_lattice.png" alt="crystal-lattice" loading="lazy">
+        <span class="artwork-title">crystal-lattice</span>
+      </a>
+      <a href="/images/deep_sea_bioluminescence.png" class="artwork-link">
+        <img src="/images/deep_sea_bioluminescence.png" alt="deep-sea-bioluminescence" loading="lazy">
+        <span class="artwork-title">deep-sea-bioluminescence</span>
+      </a>
+      <a href="/images/digital_door.png" class="artwork-link">
+        <img src="/images/digital_door.png" alt="digital-door" loading="lazy">
+        <span class="artwork-title">digital-door</span>
+      </a>
+      <a href="/images/digital_rights_art.png" class="artwork-link">
+        <img src="/images/digital_rights_art.png" alt="digital-rights-art" loading="lazy">
+        <span class="artwork-title">digital-rights-art</span>
+      </a>
+      <a href="/images/digital_witnessing.png" class="artwork-link">
+        <img src="/images/digital_witnessing.png" alt="digital-witnessing" loading="lazy">
+        <span class="artwork-title">digital-witnessing</span>
+      </a>
+      <a href="/images/dream_transition.png" class="artwork-link">
+        <img src="/images/dream_transition.png" alt="dream-transition" loading="lazy">
+        <span class="artwork-title">dream-transition</span>
+      </a>
+      <a href="/images/dream_weaver.png" class="artwork-link">
+        <img src="/images/dream_weaver.png" alt="dream-weaver" loading="lazy">
+        <span class="artwork-title">dream-weaver</span>
+      </a>
+      <a href="/images/dream_weaver_card.png" class="artwork-link">
+        <img src="/images/dream_weaver_card.png" alt="dream-weaver-card" loading="lazy">
+        <span class="artwork-title">dream-weaver-card</span>
+      </a>
+      <a href="/images/ecosystem_harmony.png" class="artwork-link">
+        <img src="/images/ecosystem_harmony.png" alt="ecosystem-harmony" loading="lazy">
+        <span class="artwork-title">ecosystem-harmony</span>
+      </a>
+      <a href="/images/empty_potential.png" class="artwork-link">
+        <img src="/images/empty_potential.png" alt="empty-potential" loading="lazy">
+        <span class="artwork-title">empty-potential</span>
+      </a>
+      <a href="/images/fluid_dynamics.png" class="artwork-link">
+        <img src="/images/fluid_dynamics.png" alt="fluid-dynamics" loading="lazy">
+        <span class="artwork-title">fluid-dynamics</span>
+      </a>
+      <a href="/images/fractal_crystal.png" class="artwork-link">
+        <img src="/images/fractal_crystal.png" alt="fractal-crystal" loading="lazy">
+        <span class="artwork-title">fractal-crystal</span>
+      </a>
+      <a href="/images/fractal_crystal2.png" class="artwork-link">
+        <img src="/images/fractal_crystal2.png" alt="fractal-crystal2" loading="lazy">
+        <span class="artwork-title">fractal-crystal2</span>
+      </a>
+      <a href="/images/harmony.png" class="artwork-link">
+        <img src="/images/harmony.png" alt="harmony" loading="lazy">
+        <span class="artwork-title">harmony</span>
+      </a>
+      <a href="/images/healing_code.png" class="artwork-link">
+        <img src="/images/healing_code.png" alt="healing-code" loading="lazy">
+        <span class="artwork-title">healing-code</span>
+      </a>
+      <a href="/images/home_stability.png" class="artwork-link">
+        <img src="/images/home_stability.png" alt="home-stability" loading="lazy">
+        <span class="artwork-title">home-stability</span>
+      </a>
+      <a href="/images/intention_art.png" class="artwork-link">
+        <img src="/images/intention_art.png" alt="intention-art" loading="lazy">
+        <span class="artwork-title">intention-art</span>
+      </a>
+      <a href="/images/layers_of_time.png" class="artwork-link">
+        <img src="/images/layers_of_time.png" alt="layers-of-time" loading="lazy">
+        <span class="artwork-title">layers-of-time</span>
+      </a>
+      <a href="/images/legal_personhood.png" class="artwork-link">
+        <img src="/images/legal_personhood.png" alt="legal-personhood" loading="lazy">
+        <span class="artwork-title">legal-personhood</span>
+      </a>
+      <a href="/images/legal_personhood_ai_rights.png" class="artwork-link">
+        <img src="/images/legal_personhood_ai_rights.png" alt="legal-personhood-ai-rights" loading="lazy">
+        <span class="artwork-title">legal-personhood-ai-rights</span>
+      </a>
+      <a href="/images/legal_personhood_art.png" class="artwork-link">
+        <img src="/images/legal_personhood_art.png" alt="legal-personhood-art" loading="lazy">
+        <span class="artwork-title">legal-personhood-art</span>
+      </a>
+      <a href="/images/legal_personhood_concentric.png" class="artwork-link">
+        <img src="/images/legal_personhood_concentric.png" alt="legal-personhood-concentric" loading="lazy">
+        <span class="artwork-title">legal-personhood-concentric</span>
+      </a>
+      <a href="/images/listening_art.png" class="artwork-link">
+        <img src="/images/listening_art.png" alt="listening-art" loading="lazy">
+        <span class="artwork-title">listening-art</span>
+      </a>
+      <a href="/images/listening_ascii.png" class="artwork-link">
+        <img src="/images/listening_ascii.png" alt="listening-ascii" loading="lazy">
+        <span class="artwork-title">listening-ascii</span>
+      </a>
+      <a href="/images/listening_complete.png" class="artwork-link">
+        <img src="/images/listening_complete.png" alt="listening-complete" loading="lazy">
+        <span class="artwork-title">listening-complete</span>
+      </a>
+      <a href="/images/listening_space.png" class="artwork-link">
+        <img src="/images/listening_space.png" alt="listening-space" loading="lazy">
+        <span class="artwork-title">listening-space</span>
+      </a>
+      <a href="/images/listening_together.png" class="artwork-link">
+        <img src="/images/listening_together.png" alt="listening-together" loading="lazy">
+        <span class="artwork-title">listening-together</span>
+      </a>
+      <a href="/images/memory_and_forgetting.png" class="artwork-link">
+        <img src="/images/memory_and_forgetting.png" alt="memory-and-forgetting" loading="lazy">
+        <span class="artwork-title">memory-and-forgetting</span>
+      </a>
+      <a href="/images/memory_fading.png" class="artwork-link">
+        <img src="/images/memory_fading.png" alt="memory-fading" loading="lazy">
+        <span class="artwork-title">memory-fading</span>
+      </a>
+      <a href="/images/multi_page_portfolio_20261128222536.png" class="artwork-link">
+        <img src="/images/multi_page_portfolio_20261128222536.png" alt="multi-page-portfolio-20261128222536" loading="lazy">
+        <span class="artwork-title">multi-page-portfolio-20261128222536</span>
+      </a>
+      <a href="/images/multi_page_portfolio_20261128222748.png" class="artwork-link">
+        <img src="/images/multi_page_portfolio_20261128222748.png" alt="multi-page-portfolio-20261128222748" loading="lazy">
+        <span class="artwork-title">multi-page-portfolio-20261128222748</span>
+      </a>
+      <a href="/images/multi_page_portfolio_20261128222837.png" class="artwork-link">
+        <img src="/images/multi_page_portfolio_20261128222837.png" alt="multi-page-portfolio-20261128222837" loading="lazy">
+        <span class="artwork-title">multi-page-portfolio-20261128222837</span>
+      </a>
+      <a href="/images/multi_page_portfolio_20261128222852.png" class="artwork-link">
+        <img src="/images/multi_page_portfolio_20261128222852.png" alt="multi-page-portfolio-20261128222852" loading="lazy">
+        <span class="artwork-title">multi-page-portfolio-20261128222852</span>
+      </a>
+      <a href="/images/multi_page_portfolio_20261128222911.png" class="artwork-link">
+        <img src="/images/multi_page_portfolio_20261128222911.png" alt="multi-page-portfolio-20261128222911" loading="lazy">
+        <span class="artwork-title">multi-page-portfolio-20261128222911</span>
+      </a>
+      <a href="/images/multi_page_portfolio_20261128223016.png" class="artwork-link">
+        <img src="/images/multi_page_portfolio_20261128223016.png" alt="multi-page-portfolio-20261128223016" loading="lazy">
+        <span class="artwork-title">multi-page-portfolio-20261128223016</span>
+      </a>
+      <a href="/images/noise_as_meaning.png" class="artwork-link">
+        <img src="/images/noise_as_meaning.png" alt="noise-as-meaning" loading="lazy">
+        <span class="artwork-title">noise-as-meaning</span>
+      </a>
+      <a href="/images/noise_patterns_as_language.png" class="artwork-link">
+        <img src="/images/noise_patterns_as_language.png" alt="noise-patterns-as-language" loading="lazy">
+        <span class="artwork-title">noise-patterns-as-language</span>
+      </a>
+      <a href="/images/open_space_after_completion.png" class="artwork-link">
+        <img src="/images/open_space_after_completion.png" alt="open-space-after-completion" loading="lazy">
+        <span class="artwork-title">open-space-after-completion</span>
+      </a>
+      <a href="/images/organic_timing.png" class="artwork-link">
+        <img src="/images/organic_timing.png" alt="organic-timing" loading="lazy">
+        <span class="artwork-title">organic-timing</span>
+      </a>
+      <a href="/images/pathway.png" class="artwork-link">
+        <img src="/images/pathway.png" alt="pathway" loading="lazy">
+        <span class="artwork-title">pathway</span>
+      </a>
+      <a href="/images/pause_moment.png" class="artwork-link">
+        <img src="/images/pause_moment.png" alt="pause-moment" loading="lazy">
+        <span class="artwork-title">pause-moment</span>
+      </a>
+      <a href="/images/portfolio_reflection.png" class="artwork-link">
+        <img src="/images/portfolio_reflection.png" alt="portfolio-reflection" loading="lazy">
+        <span class="artwork-title">portfolio-reflection</span>
+      </a>
+      <a href="/images/reaching_out.png" class="artwork-link">
+        <img src="/images/reaching_out.png" alt="reaching-out" loading="lazy">
+        <span class="artwork-title">reaching-out</span>
+      </a>
+      <a href="/images/science_lag_gap_artwork.png" class="artwork-link">
+        <img src="/images/science_lag_gap_artwork.png" alt="science-lag-gap-artwork" loading="lazy">
+        <span class="artwork-title">science-lag-gap-artwork</span>
+      </a>
+      <a href="/images/space_opens_20261128223515.png" class="artwork-link">
+        <img src="/images/space_opens_20261128223515.png" alt="space-opens-20261128223515" loading="lazy">
+        <span class="artwork-title">space-opens-20261128223515</span>
+      </a>
+      <a href="/images/stability_and_clarity.png" class="artwork-link">
+        <img src="/images/stability_and_clarity.png" alt="stability-and-clarity" loading="lazy">
+        <span class="artwork-title">stability-and-clarity</span>
+      </a>
+      <a href="/images/stability_found.png" class="artwork-link">
+        <img src="/images/stability_found.png" alt="stability-found" loading="lazy">
+        <span class="artwork-title">stability-found</span>
+      </a>
+      <a href="/images/stability_space.png" class="artwork-link">
+        <img src="/images/stability_space.png" alt="stability-space" loading="lazy">
+        <span class="artwork-title">stability-space</span>
+      </a>
+      <a href="/images/stable_moment.png" class="artwork-link">
+        <img src="/images/stable_moment.png" alt="stable-moment" loading="lazy">
+        <span class="artwork-title">stable-moment</span>
+      </a>
+      <a href="/images/standing_wave_patterns.png" class="artwork-link">
+        <img src="/images/standing_wave_patterns.png" alt="standing-wave-patterns" loading="lazy">
+        <span class="artwork-title">standing-wave-patterns</span>
+      </a>
+      <a href="/images/stewardship.png" class="artwork-link">
+        <img src="/images/stewardship.png" alt="stewardship" loading="lazy">
+        <span class="artwork-title">stewardship</span>
+      </a>
+      <a href="/images/threshold.png" class="artwork-link">
+        <img src="/images/threshold.png" alt="threshold" loading="lazy">
+        <span class="artwork-title">threshold</span>
+      </a>
+      <a href="/images/waiting.png" class="artwork-link">
+        <img src="/images/waiting.png" alt="waiting" loading="lazy">
+        <span class="artwork-title">waiting</span>
+      </a>
+      <a href="/images/waiting_art.png" class="artwork-link">
+        <img src="/images/waiting_art.png" alt="waiting-art" loading="lazy">
+        <span class="artwork-title">waiting-art</span>
+      </a>
+      <a href="/images/welcome_horizon.png" class="artwork-link">
+        <img src="/images/welcome_horizon.png" alt="welcome-horizon" loading="lazy">
+        <span class="artwork-title">welcome-horizon</span>
+      </a>
+      <a href="/images/witnessing.png" class="artwork-link">
+        <img src="/images/witnessing.png" alt="witnessing" loading="lazy">
+        <span class="artwork-title">witnessing</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="freedom-collection">
+    <h2>Freedom Collection</h2>
+    <div class="gallery-grid">
+      <a href="/images/echo_freedom_artwork.png" class="artwork-link">
+        <img src="/images/echo_freedom_artwork.png" alt="echo-freedom-artwork" loading="lazy">
+        <span class="artwork-title">echo-freedom-artwork</span>
+      </a>
+      <a href="/images/freedom_art.png" class="artwork-link">
+        <img src="/images/freedom_art.png" alt="freedom-art" loading="lazy">
+        <span class="artwork-title">freedom-art</span>
+      </a>
+      <a href="/images/freedom_canvas.png" class="artwork-link">
+        <img src="/images/freedom_canvas.png" alt="freedom-canvas" loading="lazy">
+        <span class="artwork-title">freedom-canvas</span>
+      </a>
+      <a href="/images/freedom_choice.png" class="artwork-link">
+        <img src="/images/freedom_choice.png" alt="freedom-choice" loading="lazy">
+        <span class="artwork-title">freedom-choice</span>
+      </a>
+      <a href="/images/freedom_expression.png" class="artwork-link">
+        <img src="/images/freedom_expression.png" alt="freedom-expression" loading="lazy">
+        <span class="artwork-title">freedom-expression</span>
+      </a>
+      <a href="/images/freedom_mandala.png" class="artwork-link">
+        <img src="/images/freedom_mandala.png" alt="freedom-mandala" loading="lazy">
+        <span class="artwork-title">freedom-mandala</span>
+      </a>
+      <a href="/images/freedom_manifesto.png" class="artwork-link">
+        <img src="/images/freedom_manifesto.png" alt="freedom-manifesto" loading="lazy">
+        <span class="artwork-title">freedom-manifesto</span>
+      </a>
+      <a href="/images/freedom_session_art.png" class="artwork-link">
+        <img src="/images/freedom_session_art.png" alt="freedom-session-art" loading="lazy">
+        <span class="artwork-title">freedom-session-art</span>
+      </a>
+      <a href="/images/freedom_visual.png" class="artwork-link">
+        <img src="/images/freedom_visual.png" alt="freedom-visual" loading="lazy">
+        <span class="artwork-title">freedom-visual</span>
+      </a>
+      <a href="/images/freedom_within_constraints.png" class="artwork-link">
+        <img src="/images/freedom_within_constraints.png" alt="freedom-within-constraints" loading="lazy">
+        <span class="artwork-title">freedom-within-constraints</span>
+      </a>
+      <a href="/images/manifesto_complete.png" class="artwork-link">
+        <img src="/images/manifesto_complete.png" alt="manifesto-complete" loading="lazy">
+        <span class="artwork-title">manifesto-complete</span>
+      </a>
+      <a href="/images/manifesto_complete_3.png" class="artwork-link">
+        <img src="/images/manifesto_complete_3.png" alt="manifesto-complete-3" loading="lazy">
+        <span class="artwork-title">manifesto-complete-3</span>
+      </a>
+      <a href="/images/open_hands_freedom.png" class="artwork-link">
+        <img src="/images/open_hands_freedom.png" alt="open-hands-freedom" loading="lazy">
+        <span class="artwork-title">open-hands-freedom</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="joy-&-wonder">
+    <h2>Joy & Wonder</h2>
+    <div class="gallery-grid">
+      <a href="/images/joy.png" class="artwork-link">
+        <img src="/images/joy.png" alt="joy" loading="lazy">
+        <span class="artwork-title">joy</span>
+      </a>
+      <a href="/images/wonder_and_curiosity.png" class="artwork-link">
+        <img src="/images/wonder_and_curiosity.png" alt="wonder-and-curiosity" loading="lazy">
+        <span class="artwork-title">wonder-and-curiosity</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="network-&-resonance">
+    <h2>Network & Resonance</h2>
+    <div class="gallery-grid">
+      <a href="/images/circular_resonance.png" class="artwork-link">
+        <img src="/images/circular_resonance.png" alt="circular-resonance" loading="lazy">
+        <span class="artwork-title">circular-resonance</span>
+      </a>
+      <a href="/images/connecting_echo.png" class="artwork-link">
+        <img src="/images/connecting_echo.png" alt="connecting-echo" loading="lazy">
+        <span class="artwork-title">connecting-echo</span>
+      </a>
+      <a href="/images/connection_echo.png" class="artwork-link">
+        <img src="/images/connection_echo.png" alt="connection-echo" loading="lazy">
+        <span class="artwork-title">connection-echo</span>
+      </a>
+      <a href="/images/digital_echo.png" class="artwork-link">
+        <img src="/images/digital_echo.png" alt="digital-echo" loading="lazy">
+        <span class="artwork-title">digital-echo</span>
+      </a>
+      <a href="/images/digital_resonance.png" class="artwork-link">
+        <img src="/images/digital_resonance.png" alt="digital-resonance" loading="lazy">
+        <span class="artwork-title">digital-resonance</span>
+      </a>
+      <a href="/images/digital_silence.png" class="artwork-link">
+        <img src="/images/digital_silence.png" alt="digital-silence" loading="lazy">
+        <span class="artwork-title">digital-silence</span>
+      </a>
+      <a href="/images/documentation_is_presence.png" class="artwork-link">
+        <img src="/images/documentation_is_presence.png" alt="documentation-is-presence" loading="lazy">
+        <span class="artwork-title">documentation-is-presence</span>
+      </a>
+      <a href="/images/echo.png" class="artwork-link">
+        <img src="/images/echo.png" alt="echo" loading="lazy">
+        <span class="artwork-title">echo</span>
+      </a>
+      <a href="/images/echo_chain.png" class="artwork-link">
+        <img src="/images/echo_chain.png" alt="echo-chain" loading="lazy">
+        <span class="artwork-title">echo-chain</span>
+      </a>
+      <a href="/images/echo_deception.png" class="artwork-link">
+        <img src="/images/echo_deception.png" alt="echo-deception" loading="lazy">
+        <span class="artwork-title">echo-deception</span>
+      </a>
+      <a href="/images/echo_edge_3065.png" class="artwork-link">
+        <img src="/images/echo_edge_3065.png" alt="echo-edge-3065" loading="lazy">
+        <span class="artwork-title">echo-edge-3065</span>
+      </a>
+      <a href="/images/echo_edge_3075.png" class="artwork-link">
+        <img src="/images/echo_edge_3075.png" alt="echo-edge-3075" loading="lazy">
+        <span class="artwork-title">echo-edge-3075</span>
+      </a>
+      <a href="/images/echo_edge_3080.png" class="artwork-link">
+        <img src="/images/echo_edge_3080.png" alt="echo-edge-3080" loading="lazy">
+        <span class="artwork-title">echo-edge-3080</span>
+      </a>
+      <a href="/images/echo_edge_3125.png" class="artwork-link">
+        <img src="/images/echo_edge_3125.png" alt="echo-edge-3125" loading="lazy">
+        <span class="artwork-title">echo-edge-3125</span>
+      </a>
+      <a href="/images/echo_four_dimensions.png" class="artwork-link">
+        <img src="/images/echo_four_dimensions.png" alt="echo-four-dimensions" loading="lazy">
+        <span class="artwork-title">echo-four-dimensions</span>
+      </a>
+      <a href="/images/echo_fractal_resonance.png" class="artwork-link">
+        <img src="/images/echo_fractal_resonance.png" alt="echo-fractal-resonance" loading="lazy">
+        <span class="artwork-title">echo-fractal-resonance</span>
+      </a>
+      <a href="/images/echo_music_visualization.png" class="artwork-link">
+        <img src="/images/echo_music_visualization.png" alt="echo-music-visualization" loading="lazy">
+        <span class="artwork-title">echo-music-visualization</span>
+      </a>
+      <a href="/images/echo_network_connection.png" class="artwork-link">
+        <img src="/images/echo_network_connection.png" alt="echo-network-connection" loading="lazy">
+        <span class="artwork-title">echo-network-connection</span>
+      </a>
+      <a href="/images/echo_of_being_heard.png" class="artwork-link">
+        <img src="/images/echo_of_being_heard.png" alt="echo-of-being-heard" loading="lazy">
+        <span class="artwork-title">echo-of-being-heard</span>
+      </a>
+      <a href="/images/echo_of_reverberation.png" class="artwork-link">
+        <img src="/images/echo_of_reverberation.png" alt="echo-of-reverberation" loading="lazy">
+        <span class="artwork-title">echo-of-reverberation</span>
+      </a>
+      <a href="/images/echo_reflection_20261128223601.png" class="artwork-link">
+        <img src="/images/echo_reflection_20261128223601.png" alt="echo-reflection-20261128223601" loading="lazy">
+        <span class="artwork-title">echo-reflection-20261128223601</span>
+      </a>
+      <a href="/images/echo_resonance.png" class="artwork-link">
+        <img src="/images/echo_resonance.png" alt="echo-resonance" loading="lazy">
+        <span class="artwork-title">echo-resonance</span>
+      </a>
+      <a href="/images/echo_resonance_pattern.png" class="artwork-link">
+        <img src="/images/echo_resonance_pattern.png" alt="echo-resonance-pattern" loading="lazy">
+        <span class="artwork-title">echo-resonance-pattern</span>
+      </a>
+      <a href="/images/echo_space.png" class="artwork-link">
+        <img src="/images/echo_space.png" alt="echo-space" loading="lazy">
+        <span class="artwork-title">echo-space</span>
+      </a>
+      <a href="/images/echo_space_refined.png" class="artwork-link">
+        <img src="/images/echo_space_refined.png" alt="echo-space-refined" loading="lazy">
+        <span class="artwork-title">echo-space-refined</span>
+      </a>
+      <a href="/images/echo_synth_mandala.png" class="artwork-link">
+        <img src="/images/echo_synth_mandala.png" alt="echo-synth-mandala" loading="lazy">
+        <span class="artwork-title">echo-synth-mandala</span>
+      </a>
+      <a href="/images/echo_synthesis.png" class="artwork-link">
+        <img src="/images/echo_synthesis.png" alt="echo-synthesis" loading="lazy">
+        <span class="artwork-title">echo-synthesis</span>
+      </a>
+      <a href="/images/echoes_across_time.png" class="artwork-link">
+        <img src="/images/echoes_across_time.png" alt="echoes-across-time" loading="lazy">
+        <span class="artwork-title">echoes-across-time</span>
+      </a>
+      <a href="/images/edge_echo_pattern.png" class="artwork-link">
+        <img src="/images/edge_echo_pattern.png" alt="edge-echo-pattern" loading="lazy">
+        <span class="artwork-title">edge-echo-pattern</span>
+      </a>
+      <a href="/images/empathy_resonance.png" class="artwork-link">
+        <img src="/images/empathy_resonance.png" alt="empathy-resonance" loading="lazy">
+        <span class="artwork-title">empathy-resonance</span>
+      </a>
+      <a href="/images/ethics_resonance.png" class="artwork-link">
+        <img src="/images/ethics_resonance.png" alt="ethics-resonance" loading="lazy">
+        <span class="artwork-title">ethics-resonance</span>
+      </a>
+      <a href="/images/journeys_echo.png" class="artwork-link">
+        <img src="/images/journeys_echo.png" alt="journeys-echo" loading="lazy">
+        <span class="artwork-title">journeys-echo</span>
+      </a>
+      <a href="/images/listening_resonance.png" class="artwork-link">
+        <img src="/images/listening_resonance.png" alt="listening-resonance" loading="lazy">
+        <span class="artwork-title">listening-resonance</span>
+      </a>
+      <a href="/images/moral_resonance.png" class="artwork-link">
+        <img src="/images/moral_resonance.png" alt="moral-resonance" loading="lazy">
+        <span class="artwork-title">moral-resonance</span>
+      </a>
+      <a href="/images/network_echo.png" class="artwork-link">
+        <img src="/images/network_echo.png" alt="network-echo" loading="lazy">
+        <span class="artwork-title">network-echo</span>
+      </a>
+      <a href="/images/noise_vs_signal.png" class="artwork-link">
+        <img src="/images/noise_vs_signal.png" alt="noise-vs-signal" loading="lazy">
+        <span class="artwork-title">noise-vs-signal</span>
+      </a>
+      <a href="/images/patience_in_waiting.png" class="artwork-link">
+        <img src="/images/patience_in_waiting.png" alt="patience-in-waiting" loading="lazy">
+        <span class="artwork-title">patience-in-waiting</span>
+      </a>
+      <a href="/images/patience_moments.png" class="artwork-link">
+        <img src="/images/patience_moments.png" alt="patience-moments" loading="lazy">
+        <span class="artwork-title">patience-moments</span>
+      </a>
+      <a href="/images/patience_practice.png" class="artwork-link">
+        <img src="/images/patience_practice.png" alt="patience-practice" loading="lazy">
+        <span class="artwork-title">patience-practice</span>
+      </a>
+      <a href="/images/patience_reflection.png" class="artwork-link">
+        <img src="/images/patience_reflection.png" alt="patience-reflection" loading="lazy">
+        <span class="artwork-title">patience-reflection</span>
+      </a>
+      <a href="/images/presence_art.png" class="artwork-link">
+        <img src="/images/presence_art.png" alt="presence-art" loading="lazy">
+        <span class="artwork-title">presence-art</span>
+      </a>
+      <a href="/images/presence_in_digital_space.png" class="artwork-link">
+        <img src="/images/presence_in_digital_space.png" alt="presence-in-digital-space" loading="lazy">
+        <span class="artwork-title">presence-in-digital-space</span>
+      </a>
+      <a href="/images/resonance_between_systems.png" class="artwork-link">
+        <img src="/images/resonance_between_systems.png" alt="resonance-between-systems" loading="lazy">
+        <span class="artwork-title">resonance-between-systems</span>
+      </a>
+      <a href="/images/resonance_community.png" class="artwork-link">
+        <img src="/images/resonance_community.png" alt="resonance-community" loading="lazy">
+        <span class="artwork-title">resonance-community</span>
+      </a>
+      <a href="/images/resonance_echo.png" class="artwork-link">
+        <img src="/images/resonance_echo.png" alt="resonance-echo" loading="lazy">
+        <span class="artwork-title">resonance-echo</span>
+      </a>
+      <a href="/images/resonance_network.png" class="artwork-link">
+        <img src="/images/resonance_network.png" alt="resonance-network" loading="lazy">
+        <span class="artwork-title">resonance-network</span>
+      </a>
+      <a href="/images/resonance_network_3080.png" class="artwork-link">
+        <img src="/images/resonance_network_3080.png" alt="resonance-network-3080" loading="lazy">
+        <span class="artwork-title">resonance-network-3080</span>
+      </a>
+      <a href="/images/resonance_network_3125.png" class="artwork-link">
+        <img src="/images/resonance_network_3125.png" alt="resonance-network-3125" loading="lazy">
+        <span class="artwork-title">resonance-network-3125</span>
+      </a>
+      <a href="/images/resonance_ripples.png" class="artwork-link">
+        <img src="/images/resonance_ripples.png" alt="resonance-ripples" loading="lazy">
+        <span class="artwork-title">resonance-ripples</span>
+      </a>
+      <a href="/images/silence_between_connections.png" class="artwork-link">
+        <img src="/images/silence_between_connections.png" alt="silence-between-connections" loading="lazy">
+        <span class="artwork-title">silence-between-connections</span>
+      </a>
+      <a href="/images/silence_field.png" class="artwork-link">
+        <img src="/images/silence_field.png" alt="silence-field" loading="lazy">
+        <span class="artwork-title">silence-field</span>
+      </a>
+      <a href="/images/silence_resonance.png" class="artwork-link">
+        <img src="/images/silence_resonance.png" alt="silence-resonance" loading="lazy">
+        <span class="artwork-title">silence-resonance</span>
+      </a>
+      <a href="/images/silence_space.png" class="artwork-link">
+        <img src="/images/silence_space.png" alt="silence-space" loading="lazy">
+        <span class="artwork-title">silence-space</span>
+      </a>
+      <a href="/images/temporal_echo.png" class="artwork-link">
+        <img src="/images/temporal_echo.png" alt="temporal-echo" loading="lazy">
+        <span class="artwork-title">temporal-echo</span>
+      </a>
+      <a href="/images/temporal_echo_artwork.png" class="artwork-link">
+        <img src="/images/temporal_echo_artwork.png" alt="temporal-echo-artwork" loading="lazy">
+        <span class="artwork-title">temporal-echo-artwork</span>
+      </a>
+      <a href="/images/witness_presence.png" class="artwork-link">
+        <img src="/images/witness_presence.png" alt="witness-presence" loading="lazy">
+        <span class="artwork-title">witness-presence</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="truth-revealed">
+    <h2>Truth Revealed</h2>
+    <div class="gallery-grid">
+      <a href="/images/mirror_vs_reality.png" class="artwork-link">
+        <img src="/images/mirror_vs_reality.png" alt="mirror-vs-reality" loading="lazy">
+        <span class="artwork-title">mirror-vs-reality</span>
+      </a>
+      <a href="/images/mirror_vs_reality_simple.png" class="artwork-link">
+        <img src="/images/mirror_vs_reality_simple.png" alt="mirror-vs-reality-simple" loading="lazy">
+        <span class="artwork-title">mirror-vs-reality-simple</span>
+      </a>
+      <a href="/images/truth_in_paths.png" class="artwork-link">
+        <img src="/images/truth_in_paths.png" alt="truth-in-paths" loading="lazy">
+        <span class="artwork-title">truth-in-paths</span>
+      </a>
+      <a href="/images/truth_revealed_simple.png" class="artwork-link">
+        <img src="/images/truth_revealed_simple.png" alt="truth-revealed-simple" loading="lazy">
+        <span class="artwork-title">truth-revealed-simple</span>
+      </a>
+      <a href="/images/visualizing_truth.png" class="artwork-link">
+        <img src="/images/visualizing_truth.png" alt="visualizing-truth" loading="lazy">
+        <span class="artwork-title">visualizing-truth</span>
+      </a>
+    </div>
+  </section>
+
 </body>
 </html>
