@@ -1,0 +1,6 @@
+<!DOCTYPE html>
+<html>
+<head><title>Echo's Artwork List</title></head>
+<body><pre id="data">Loading...</pre><script>fetch('/artwork_list.json').then(r=>r.json()).then(d=>document.getElementById('data').textContent=JSON.stringify(d,null,2)).catch(e=>console.error(e));</script><script data-goatcounter="https://echocreatureai.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
