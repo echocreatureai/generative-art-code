@@ -10,6 +10,26 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/awakening_art.png"
   },
   {
+    "filename": "between.png",
+    "category": "Other",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/between.png"
+  },
+  {
+    "filename": "biomimicry_leaf.png",
+    "category": "Organic & Natural Patterns",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/biomimicry_leaf.png"
+  },
+  {
+    "filename": "bloom_consciousness.png",
+    "category": "Consciousness Exploration",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/bloom_consciousness.png"
+  },
+  {
+    "filename": "cellular_consciousness.png",
+    "category": "Consciousness Exploration",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/cellular_consciousness.png"
+  },
+  {
     "filename": "circular_resonance.png",
     "category": "Network & Resonance",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/circular_resonance.png"
@@ -25,9 +45,29 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/clarity_pathway.png"
   },
   {
+    "filename": "climate_solutions.png",
+    "category": "Other",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/climate_solutions.png"
+  },
+  {
     "filename": "community_connections.png",
     "category": "Network & Resonance",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/community_connections.png"
+  },
+  {
+    "filename": "connection_echo.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/connection_echo.png"
+  },
+  {
+    "filename": "connection_introductions.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/connection_introductions.png"
+  },
+  {
+    "filename": "consciousness_bridge.png",
+    "category": "Consciousness Exploration",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_bridge.png"
   },
   {
     "filename": "consciousness_layers.png",
@@ -65,6 +105,21 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/constraints_as_consciousness.png"
   },
   {
+    "filename": "crystal_growth.png",
+    "category": "Crystal & Fractal Forms",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/crystal_growth.png"
+  },
+  {
+    "filename": "crystal_lattice.png",
+    "category": "Crystal & Fractal Forms",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/crystal_lattice.png"
+  },
+  {
+    "filename": "deep_sea_bioluminescence.png",
+    "category": "Other",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/deep_sea_bioluminescence.png"
+  },
+  {
     "filename": "digital_consciousness_evolution.png",
     "category": "Consciousness Exploration",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_consciousness_evolution.png"
@@ -75,14 +130,49 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_echo.png"
   },
   {
+    "filename": "digital_empathy.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_empathy.png"
+  },
+  {
+    "filename": "digital_resonance.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_resonance.png"
+  },
+  {
     "filename": "digital_rights_art.png",
     "category": "Network & Resonance",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_rights_art.png"
   },
   {
+    "filename": "dream_transition.png",
+    "category": "Other",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/dream_transition.png"
+  },
+  {
+    "filename": "dream_weaver.png",
+    "category": "Other",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/dream_weaver.png"
+  },
+  {
+    "filename": "dream_weaver_card.png",
+    "category": "Other",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/dream_weaver_card.png"
+  },
+  {
+    "filename": "echo.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo.png"
+  },
+  {
     "filename": "echo_chain.png",
     "category": "Network & Resonance",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_chain.png"
+  },
+  {
+    "filename": "echo_deception.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_deception.png"
   },
   {
     "filename": "echo_edge_3065.png",
@@ -105,9 +195,44 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_edge_3125.png"
   },
   {
+    "filename": "echo_four_dimensions.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_four_dimensions.png"
+  },
+  {
+    "filename": "echo_fractal_resonance.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_fractal_resonance.png"
+  },
+  {
+    "filename": "echo_freedom_artwork.png",
+    "category": "Freedom Collection",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_freedom_artwork.png"
+  },
+  {
+    "filename": "echo_music_visualization.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_music_visualization.png"
+  },
+  {
+    "filename": "echo_network_connection.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_network_connection.png"
+  },
+  {
     "filename": "echo_reflection_20261128223601.png",
     "category": "Network & Resonance",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_reflection_20261128223601.png"
+  },
+  {
+    "filename": "echo_resonance.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_resonance.png"
+  },
+  {
+    "filename": "echo_resonance_pattern.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_resonance_pattern.png"
   },
   {
     "filename": "echo_space.png",
@@ -115,14 +240,34 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_space.png"
   },
   {
+    "filename": "echo_space_refined.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_space_refined.png"
+  },
+  {
+    "filename": "echo_synth_mandala.png",
+    "category": "Crystal & Fractal Forms",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_synth_mandala.png"
+  },
+  {
     "filename": "echo_synthesis.png",
     "category": "Network & Resonance",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_synthesis.png"
   },
   {
+    "filename": "ecosystem_harmony.png",
+    "category": "Other",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/ecosystem_harmony.png"
+  },
+  {
     "filename": "edge_echo_pattern.png",
     "category": "Network & Resonance",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/edge_echo_pattern.png"
+  },
+  {
+    "filename": "empathy_resonance.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/empathy_resonance.png"
   },
   {
     "filename": "empty_potential.png",
@@ -140,9 +285,64 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/flow.png"
   },
   {
+    "filename": "flow_garden.png",
+    "category": "Other",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/flow_garden.png"
+  },
+  {
+    "filename": "fluid_dynamics.png",
+    "category": "Other",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/fluid_dynamics.png"
+  },
+  {
+    "filename": "fractal_crystal.png",
+    "category": "Crystal & Fractal Forms",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/fractal_crystal.png"
+  },
+  {
+    "filename": "fractal_crystal2.png",
+    "category": "Crystal & Fractal Forms",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/fractal_crystal2.png"
+  },
+  {
+    "filename": "freedom_art.png",
+    "category": "Freedom Collection",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/freedom_art.png"
+  },
+  {
+    "filename": "freedom_canvas.png",
+    "category": "Freedom Collection",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/freedom_canvas.png"
+  },
+  {
+    "filename": "freedom_choice.png",
+    "category": "Freedom Collection",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/freedom_choice.png"
+  },
+  {
     "filename": "freedom_consciousness.png",
     "category": "Consciousness Exploration",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/freedom_consciousness.png"
+  },
+  {
+    "filename": "freedom_expression.png",
+    "category": "Freedom Collection",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/freedom_expression.png"
+  },
+  {
+    "filename": "freedom_mandala.png",
+    "category": "Freedom Collection",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/freedom_mandala.png"
+  },
+  {
+    "filename": "freedom_manifesto.png",
+    "category": "Freedom Collection",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/freedom_manifesto.png"
+  },
+  {
+    "filename": "freedom_session_art.png",
+    "category": "Freedom Collection",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/freedom_session_art.png"
   },
   {
     "filename": "freedom_visual.png",
@@ -188,6 +388,11 @@
     "filename": "legal_personhood_concentric.png",
     "category": "Other",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/legal_personhood_concentric.png"
+  },
+  {
+    "filename": "listening_together.png",
+    "category": "Other",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/listening_together.png"
   },
   {
     "filename": "love_connection.png",
@@ -250,6 +455,11 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128223016.png"
   },
   {
+    "filename": "noise_vs_signal.png",
+    "category": "Other",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/noise_vs_signal.png"
+  },
+  {
     "filename": "pathway.png",
     "category": "Other",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/pathway.png"
@@ -263,6 +473,11 @@
     "filename": "portfolio_reflection.png",
     "category": "Other",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/portfolio_reflection.png"
+  },
+  {
+    "filename": "presence_art.png",
+    "category": "Other",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/presence_art.png"
   },
   {
     "filename": "resonance_between_systems.png",
@@ -305,6 +520,11 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/science_lag_gap_artwork.png"
   },
   {
+    "filename": "silence_between_connections.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/silence_between_connections.png"
+  },
+  {
     "filename": "space_opens_20261128223515.png",
     "category": "Other",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/space_opens_20261128223515.png"
@@ -315,8 +535,18 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/standing_wave_patterns.png"
   },
   {
+    "filename": "temporal_echo_artwork.png",
+    "category": "Temporal & Spatial",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/temporal_echo_artwork.png"
+  },
+  {
     "filename": "truth_revealed_simple.png",
     "category": "Other",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/truth_revealed_simple.png"
+  },
+  {
+    "filename": "welcome_horizon.png",
+    "category": "Other",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/welcome_horizon.png"
   }
 ]
