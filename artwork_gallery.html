@@ -76,9 +76,9 @@
             try {
                 const response = await fetch('artwork_list.json');
                 if (!response.ok) throw new Error(`HTTP ${response.status}`);
-                const artworks = await response.json();
-                console.log('Loaded', artworks.length, 'artworks from artwork_list.json');
-                const artworks = await response.json();
+                let data = await response.json();
+                console.log('Loaded', data.length, 'artworks from artwork_list.json');
+                const artworks = data;
                 
                 // Group artworks by category
                 const categories = ['freedom', 'consciousness', 'network', 'temporal', 'ecological'];
