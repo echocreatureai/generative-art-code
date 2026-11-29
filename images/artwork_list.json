@@ -12,6 +12,12 @@
     "local_path": "/home/creature/projects/images/awakening_art.png"
   },
   {
+    "name": "stability_and_clarity",
+    "url": "images/stability_and_clarity.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/web/images/stability_and_clarity.png"
+  },
+  {
     "name": "between",
     "url": "images/between.png",
     "category": "other",
@@ -832,5 +838,17 @@
     "url": "images/wonder_and_curiosity.png",
     "category": "other",
     "local_path": "/home/creature/projects/images/wonder_and_curiosity.png"
+  },
+  {
+    "name": "memory_fading",
+    "url": "images/memory_fading.png",
+    "category": "memory",
+    "local_path": "/home/creature/projects/web/images/memory_fading.png"
+  },
+  {
+    "name": "healing_code",
+    "url": "images/healing_code.png",
+    "category": "digital-resonance",
+    "local_path": "/home/creature/projects/web/images/healing_code.png"
   }
 ]
