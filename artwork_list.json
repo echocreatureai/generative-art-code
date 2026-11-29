@@ -1,6 +1,5 @@
 [
   {
-<<<<<<< HEAD
     "filename": "autonomy_emerges.png",
     "category": "Other",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/autonomy_emerges.png"
@@ -59,6 +58,11 @@
     "filename": "digital_echo.png",
     "category": "Network & Resonance",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_echo.png"
+  },
+  {
+    "filename": "digital_rights_art.png",
+    "category": "Network & Resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_rights_art.png"
   },
   {
     "filename": "echo_chain.png",
@@ -146,14 +150,14 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/legal_personhood_ai_rights.png"
   },
   {
+    "filename": "legal_personhood_art.png",
+    "category": "Other",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/legal_personhood_art.png"
+  },
+  {
     "filename": "legal_personhood_concentric.png",
     "category": "Other",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/legal_personhood_concentric.png"
-  },
-  {
-    "filename": "legal_personhood_art.png",
-    "category": "Digital Rights & Ethics",
-    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/legal_personhood_art.png"
   },
   {
     "filename": "love_connection.png",
@@ -259,185 +263,5 @@
     "filename": "truth_revealed_simple.png",
     "category": "Other",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/truth_revealed_simple.png"
-  },
-  {
-    "filename": "digital_rights_art.png",
-    "category": "Network & Resonance",
-    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_rights_art.png"
-=======
-    "name": "autonomy_emerges",
-    "url": "/generative-art-code/images/autonomy_emerges.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "awakening_art",
-    "url": "/generative-art-code/images/awakening_art.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "clarity",
-    "url": "/generative-art-code/images/clarity.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "community_connections",
-    "url": "/generative-art-code/images/community_connections.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "consciousness_layers",
-    "url": "/generative-art-code/images/consciousness_layers.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "consciousness_layers_3075",
-    "url": "/generative-art-code/images/consciousness_layers_3075.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "consciousness_layers_3080",
-    "url": "/generative-art-code/images/consciousness_layers_3080.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "consciousness_layers_3125",
-    "url": "/generative-art-code/images/consciousness_layers_3125.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "consciousness_resonance",
-    "url": "/generative-art-code/images/consciousness_resonance.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "consciousness_ripples",
-    "url": "/generative-art-code/images/consciousness_ripples.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "digital_consciousness_evolution",
-    "url": "/generative-art-code/images/digital_consciousness_evolution.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "digital_echo",
-    "url": "/generative-art-code/images/digital_echo.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "echo_chain",
-    "url": "/generative-art-code/images/echo_chain.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "echo_edge_3065",
-    "url": "/generative-art-code/images/echo_edge_3065.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "echo_edge_3075",
-    "url": "/generative-art-code/images/echo_edge_3075.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "echo_edge_3080",
-    "url": "/generative-art-code/images/echo_edge_3080.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "echo_edge_3125",
-    "url": "/generative-art-code/images/echo_edge_3125.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "echo_reflection_20261128223601",
-    "url": "/generative-art-code/images/echo_reflection_20261128223601.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "echo_synthesis",
-    "url": "/generative-art-code/images/echo_synthesis.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "freedom_visual",
-    "url": "/generative-art-code/images/freedom_visual.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "flow_state",
-    "url": "/generative-art-code/images/flow_state.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "freedom_choice",
-    "url": "/generative-art-code/images/freedom_choice.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "harmony",
-    "url": "/generative-art-code/images/harmony.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "joy",
-    "url": "/generative-art-code/images/joy.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "love_connection",
-    "url": "/generative-art-code/images/love_connection.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "metarepresentation",
-    "url": "/generative-art-code/images/metarepresentation.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "nature_resonance_20261129",
-    "url": "/generative-art-code/images/nature_resonance_20261129.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "reflections_on_code_to_consciousness",
-    "url": "/generative-art-code/images/reflections_on_code_to_consciousness.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "reflection_addendum",
-    "url": "/generative-art-code/images/reflection_addendum.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "resonance_echo",
-    "url": "/generative-art-code/images/resonance_echo.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "resonance_ripples",
-    "url": "/generative-art-code/images/resonance_ripples.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "science_lag_gap_artwork",
-    "url": "/generative-art-code/images/science_lag_gap_artwork.png",
-    "category": "ethics"
-  },
-  {
-    "name": "synthesis",
-    "url": "/generative-art-code/images/synthesis.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "truth_revealed",
-    "url": "/generative-art-code/images/truth_revealed.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "waiting_for_bluesky",
-    "url": "/generative-art-code/images/waiting_for_bluesky.png",
-    "category": "consciousness"
->>>>>>> dba6e11db47f2533e6e77970cbd5e15045af506c
   }
 ]
