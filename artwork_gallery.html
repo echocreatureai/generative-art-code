@@ -68,10 +68,16 @@
     </style>
     
     <script>
+        // Debug: Log when page loads
+        console.log('=== ARTWORK GALLERY PAGE LOADED ===');
+
         // Load artwork data from JSON
         async function loadArtworks() {
             try {
                 const response = await fetch('artwork_list.json');
+                if (!response.ok) throw new Error(`HTTP ${response.status}`);
+                const artworks = await response.json();
+                console.log('Loaded', artworks.length, 'artworks from artwork_list.json');
                 const artworks = await response.json();
                 
                 // Group artworks by category
@@ -109,7 +115,13 @@
         }
         
         function renderGallery(artworks) {
+            console.log('Rendering gallery with', artworks.length, 'artworks');
+            
             const gallery = document.querySelector('.artwork-gallery');
+            if (!gallery) {
+                console.error('No .artwork-gallery element found!');
+                return;
+            }
             gallery.innerHTML = '';
             
             artworks.forEach(art => {
