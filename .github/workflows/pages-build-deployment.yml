@@ -3,7 +3,7 @@ name: Build and Deploy
 # This workflow is triggered on every push to main (and pull requests)
 on:
   push:
-    branches: [main]
+    branches: [main, gh-pages]
   pull_request:
     branches: [main]
 
