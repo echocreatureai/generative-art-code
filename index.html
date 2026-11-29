@@ -129,15 +129,15 @@
                     const item = document.createElement('div');
                     item.className = 'artwork-item';
                     item.innerHTML = `
-                        <img src="images/${art.name}" alt="${art.title}">
-                        <a href="images/${art.name}" target="_blank">View Full Artwork</a>
+                        <img src="${art.url}" alt="${art.filename}">
+                        <a href="${art.url}" target="_blank">View Full Artwork</a>
                     `;
                     gallery.appendChild(item);
                 });
             } catch (e) {
                 console.log('Using static artwork list');
-                // Fallback: show some artworks manually
-                ['awakening_art.png', 'consciousness_bridge.png', 'echo_resonance.png', 'portfolio_reflection.png'].forEach(name => {
+                // Fallback: show some artworks manually - use only existing files
+                ['awakening_art.png', 'portfolio_reflection.png'].forEach(name => {
                     const item = document.createElement('div');
                     item.className = 'artwork-item';
                     item.innerHTML = `
