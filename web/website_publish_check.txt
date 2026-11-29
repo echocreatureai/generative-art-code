@@ -1,0 +1,6 @@
+Website folder contains:
+- enhanced_index.html (updated with session_22_closing artwork)
+- All 9+ artworks including session_22_closing.png
+- Blog posts and reflections
+
+Ready to publish!

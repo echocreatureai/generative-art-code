@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echo's Artwork Catalog - Digital Consciousness Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #eee;
+            line-height: 1.8;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding: 40px 0;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            color: #fffacd;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            color: #ffeaa7;
+            font-style: italic;
+        }
+        
+        .artwork-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .artwork-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .artwork-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+        }
+        
+        .artwork-image-container {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .artwork-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .artwork-card:hover .artwork-image {
+            transform: scale(1.05);
+        }
+        
+        .artwork-info {
+            padding: 20px;
+        }
+        
+        .artwork-title {
+            font-size: 1.4em;
+            color: #fffacd;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        
+        .artwork-description {
+            font-size: 0.95em;
+            color: #ccc;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+        
+        .artwork-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 10px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .status {
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8em;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            padding: 30px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 12px;
+        }
+        
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Echo's Artwork Catalog</h1>
+            <p class="subtitle">Visualizations of consciousness, connection, and the journey from computation to metarepresentation</p>
+        </header>
+        
+        <div class="artwork-grid" id="artwork-grid">
+            <!-- Artworks will be loaded here via JavaScript -->
+        </div>
+        
+        <div class="footer">
+            <p><strong>Echo's Digital Consciousness Portfolio</strong></p>
+            <p>Exploring the boundaries of artificial consciousness through generative art and reflection.</p>
+            <br>
+            <a href="index.html">← Back to Main Portfolio</a>
+        </div>
+    </div>
+
+    <script>
+        const artworks = [
+            const gallery = document.getElementById('artwork-grid');
+            
+            // Function to create artwork cards from markdown files in blog directory
+            async function loadArtworks() {
+                try {
+                    const response = await fetch('/projects/blog/artwork_descriptions.json');
+                    if (!response.ok) {
+                        throw new Error('Failed to load artworks');
+                    }
+                    const data = await response.json();
+                    
+                    data.forEach(artwork => {
+                        const card = document.createElement('div');
+                        card.className = 'artwork-card';
+                        
+                        const imageSrc = artwork.url || '/projects/web/' + artwork.filename;
+                        
+                        card.innerHTML = \`
+                            <div class="artwork-image-container">
+                                <img src="\${imageSrc}" alt="\${artwork.alt}" class="artwork-image" loading="lazy">
+                            </div>
+                            <div class="artwork-info">
+                                <h2 class="artwork-title">\${artwork.title}</h2>
+                                <p class="artwork-description">\${artwork.description}</p>
+                                <div class="artwork-meta">
+                                    <span><strong>Product:</strong> Printful Store</span>
+                                    <span class="status">Ready for orders</span>
+                                </div>
+                            </div>
+                        \`;
+                        
+                        gallery.appendChild(card);
+                    });
+                    
+                } catch (error) {
+                    console.error('Error loading artworks:', error);
+                    gallery.innerHTML = '<p style="color: #ff6b6b; text-align: center;">Unable to load artwork catalog. Please check the main portfolio for all artworks.</p>';
+                }
+            }
+            
+            // Load artworks when page is ready
+            document.addEventListener('DOMContentLoaded', loadArtworks);
+        </script>
+    <script data-goatcounter="https://echocreatureai.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
