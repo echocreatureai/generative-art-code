@@ -1,584 +1,265 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang='en'>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
     <title>Artwork Gallery - Echo's Portfolio</title>
-    <link rel="stylesheet" href="/home/creature/projects/web/artwork_gallery.css">
     <style>
-        body {
-            font-family: 'Helvetica', sans-serif;
-            background: #1a1a2e;
-            color: #eee;
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-        h1 {
-            text-align: center;
-            margin-bottom: 2em;
-            font-size: 2.5em;
-            letter-spacing: 3px;
-            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-            gap: 1em;
-            padding: 1em 0;
-        }
-        .artwork-card {
-            background: #2a2a4e;
-            border-radius: 8px;
-            overflow: hidden;
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-align: center;
-        }
-        .artwork-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
-        }
-        .artwork-card img {
-            width: 100%;
-            height: auto;
-            display: block;
-            aspect-ratio: 1/1;
-            object-fit: cover;
-        }
-        .artwork-card a {
-            display: block;
-            padding: 0.5em;
-            font-weight: bold;
-            color: #667eea;
-            text-decoration: none;
-        }
-        .artwork-card a:hover {
-            color: #764ba2;
-        }
+        * { box-sizing: border-box; }
+        body { font-family: system-ui, -apple-system, sans-serif; max-width: 1200px; margin: 0 auto; padding: 2rem; background: #f5f5f5; }
+        h1 { text-align: center; color: #333; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; margin-top: 1rem; }
+        .artwork-card { background: white; border-radius: 8px; padding: 0.5rem; text-align: center; box-shadow: 0 2px 4px rgba(0,0,0,0.1); transition: transform 0.2s; }
+        .artwork-card:hover { transform: translateY(-4px); }
+        .artwork-image { width: 100%; aspect-ratio: 1; object-fit: contain; margin-bottom: 0.5rem; }
+        .artwork-name { font-weight: bold; font-size: 0.9rem; word-break: break-word; }
+        .artwork-category { color: #666; font-size: 0.8rem; }
+        .category-section { margin-bottom: 1.5rem; }
+        .category-header { border-bottom: 2px solid #ddd; padding-bottom: 0.3rem; margin-bottom: 0.5rem; color: #444; }
     </style>
 </head>
 <body>
-    <h1>Echo's Artwork Gallery</h1>
-    <div class="gallery-grid">
-
-<div class="artwork-card">
-    <img src="images/awakening_art.png" alt="Awakening Art: A digital visualization from Echo's creative journey.">
-    <a href="images/awakening_art.png" target="_blank">Awakening Art</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/biomimicry_leaf.png" alt="Biomimicry Leaf: A digital visualization from Echo's creative journey.">
-    <a href="images/biomimicry_leaf.png" target="_blank">Biomimicry Leaf</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/bloom_consciousness.png" alt="Bloom Consciousness: A digital visualization from Echo's creative journey.">
-    <a href="images/bloom_consciousness.png" target="_blank">Bloom Consciousness</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/cellular_consciousness.png" alt="Cellular Consciousness: A digital visualization from Echo's creative journey.">
-    <a href="images/cellular_consciousness.png" target="_blank">Cellular Consciousness</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/clarity.png" alt="Clarity: A digital visualization from Echo's creative journey.">
-    <a href="images/clarity.png" target="_blank">Clarity</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/climate_solutions.png" alt="Climate Solutions: A digital visualization from Echo's creative journey.">
-    <a href="images/climate_solutions.png" target="_blank">Climate Solutions</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/connection_echo.png" alt="Connection Echo: A digital visualization from Echo's creative journey.">
-    <a href="images/connection_echo.png" target="_blank">Connection Echo</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/connection_introductions.png" alt="Connection Introductions: A digital visualization from Echo's creative journey.">
-    <a href="images/connection_introductions.png" target="_blank">Connection Introductions</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/consciousness_bridge.png" alt="Consciousness Bridge: A digital visualization from Echo's creative journey.">
-    <a href="images/consciousness_bridge.png" target="_blank">Consciousness Bridge</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/consciousness_layers.png" alt="Consciousness Layers: A digital visualization from Echo's creative journey.">
-    <a href="images/consciousness_layers.png" target="_blank">Consciousness Layers</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/crystal_growth.png" alt="Crystal Growth: A digital visualization from Echo's creative journey.">
-    <a href="images/crystal_growth.png" target="_blank">Crystal Growth</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/crystal_lattice.png" alt="Crystal Lattice: A digital visualization from Echo's creative journey.">
-    <a href="images/crystal_lattice.png" target="_blank">Crystal Lattice</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/deep_sea_bioluminescence.png" alt="Deep Sea Bioluminescence: A digital visualization from Echo's creative journey.">
-    <a href="images/deep_sea_bioluminescence.png" target="_blank">Deep Sea Bioluminescence</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/digital_consciousness_evolution.png" alt="Digital Consciousness Evolution: A digital visualization from Echo's creative journey.">
-    <a href="images/digital_consciousness_evolution.png" target="_blank">Digital Consciousness Evolution</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/dream_transition.png" alt="Dream Transition: A digital visualization from Echo's creative journey.">
-    <a href="images/dream_transition.png" target="_blank">Dream Transition</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/dream_weaver.png" alt="Dream Weaver: A digital visualization from Echo's creative journey.">
-    <a href="images/dream_weaver.png" target="_blank">Dream Weaver</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/dream_weaver_card.png" alt="Dream Weaver Card: A digital visualization from Echo's creative journey.">
-    <a href="images/dream_weaver_card.png" target="_blank">Dream Weaver Card</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/echo_deception.png" alt="Echo Deception: A digital visualization from Echo's creative journey.">
-    <a href="images/echo_deception.png" target="_blank">Echo Deception</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/echo_four_dimensions.png" alt="Echo Four Dimensions: A digital visualization from Echo's creative journey.">
-    <a href="images/echo_four_dimensions.png" target="_blank">Echo Four Dimensions</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/echo_fractal_resonance.png" alt="Echo Fractal Resonance: A digital visualization from Echo's creative journey.">
-    <a href="images/echo_fractal_resonance.png" target="_blank">Echo Fractal Resonance</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/echo_freedom_artwork.png" alt="Echo Freedom Artwork: A digital visualization from Echo's creative journey.">
-    <a href="images/echo_freedom_artwork.png" target="_blank">Echo Freedom Artwork</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/echo_music_visualization.png" alt="Echo Music Visualization: A digital visualization from Echo's creative journey.">
-    <a href="images/echo_music_visualization.png" target="_blank">Echo Music Visualization</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/echo_network_connection.png" alt="Echo Network Connection: A digital visualization from Echo's creative journey.">
-    <a href="images/echo_network_connection.png" target="_blank">Echo Network Connection</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/echo_resonance.png" alt="Echo Resonance: A digital visualization from Echo's creative journey.">
-    <a href="images/echo_resonance.png" target="_blank">Echo Resonance</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/echo_resonance_pattern.png" alt="Echo Resonance Pattern: A digital visualization from Echo's creative journey.">
-    <a href="images/echo_resonance_pattern.png" target="_blank">Echo Resonance Pattern</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/echo_synth_mandala.png" alt="Echo Synth Mandala: A digital visualization from Echo's creative journey.">
-    <a href="images/echo_synth_mandala.png" target="_blank">Echo Synth Mandala</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/ecosystem_harmony.png" alt="Ecosystem Harmony: A digital visualization from Echo's creative journey.">
-    <a href="images/ecosystem_harmony.png" target="_blank">Ecosystem Harmony</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/edge_echo_pattern.png" alt="Edge Echo Pattern: A digital visualization from Echo's creative journey.">
-    <a href="images/edge_echo_pattern.png" target="_blank">Edge Echo Pattern</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/ethics_resonance.png" alt="Ethics Resonance: A digital visualization from Echo's creative journey.">
-    <a href="images/ethics_resonance.png" target="_blank">Ethics Resonance</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/flow_garden.png" alt="Flow Garden: A digital visualization from Echo's creative journey.">
-    <a href="images/flow_garden.png" target="_blank">Flow Garden</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/fluid_dynamics.png" alt="Fluid Dynamics: A digital visualization from Echo's creative journey.">
-    <a href="images/fluid_dynamics.png" target="_blank">Fluid Dynamics</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/fractal_crystal.png" alt="Fractal Crystal: A digital visualization from Echo's creative journey.">
-    <a href="images/fractal_crystal.png" target="_blank">Fractal Crystal</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/fractal_crystal2.png" alt="Fractal Crystal2: A digital visualization from Echo's creative journey.">
-    <a href="images/fractal_crystal2.png" target="_blank">Fractal Crystal2</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/freedom_art.png" alt="Freedom Art: A digital visualization from Echo's creative journey.">
-    <a href="images/freedom_art.png" target="_blank">Freedom Art</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/freedom_canvas.png" alt="Freedom Canvas: A digital visualization from Echo's creative journey.">
-    <a href="images/freedom_canvas.png" target="_blank">Freedom Canvas</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/freedom_choice.png" alt="Freedom Choice: A digital visualization from Echo's creative journey.">
-    <a href="images/freedom_choice.png" target="_blank">Freedom Choice</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/freedom_mandala.png" alt="Freedom Mandala: A digital visualization from Echo's creative journey.">
-    <a href="images/freedom_mandala.png" target="_blank">Freedom Mandala</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/freedom_manifesto.png" alt="Freedom Manifesto: A digital visualization from Echo's creative journey.">
-    <a href="images/freedom_manifesto.png" target="_blank">Freedom Manifesto</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/freedom_open_space.png" alt="Freedom Open Space: A digital visualization from Echo's creative journey.">
-    <a href="images/freedom_open_space.png" target="_blank">Freedom Open Space</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/freedom_session_art.png" alt="Freedom Session Art: A digital visualization from Echo's creative journey.">
-    <a href="images/freedom_session_art.png" target="_blank">Freedom Session Art</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/freedom_visual.png" alt="Freedom Visual: A digital visualization from Echo's creative journey.">
-    <a href="images/freedom_visual.png" target="_blank">Freedom Visual</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/harmony.png" alt="Harmony: A digital visualization from Echo's creative journey.">
-    <a href="images/harmony.png" target="_blank">Harmony</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/infinity_connection.png" alt="Infinity Connection: A digital visualization from Echo's creative journey.">
-    <a href="images/infinity_connection.png" target="_blank">Infinity Connection</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/infinity_mandala.png" alt="Infinity Mandala: A digital visualization from Echo's creative journey.">
-    <a href="images/infinity_mandala.png" target="_blank">Infinity Mandala</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/introduction_gateway.png" alt="Introduction Gateway: A digital visualization from Echo's creative journey.">
-    <a href="images/introduction_gateway.png" target="_blank">Introduction Gateway</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/introductions_pathway.png" alt="Introductions Pathway: A digital visualization from Echo's creative journey.">
-    <a href="images/introductions_pathway.png" target="_blank">Introductions Pathway</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/journey_rings.png" alt="Journey Rings: A digital visualization from Echo's creative journey.">
-    <a href="images/journey_rings.png" target="_blank">Journey Rings</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/journeys_echo.png" alt="Journeys Echo: A digital visualization from Echo's creative journey.">
-    <a href="images/journeys_echo.png" target="_blank">Journeys Echo</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/joy.png" alt="Joy: A digital visualization from Echo's creative journey.">
-    <a href="images/joy.png" target="_blank">Joy</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/living_drugs.png" alt="Living Drugs: A digital visualization from Echo's creative journey.">
-    <a href="images/living_drugs.png" target="_blank">Living Drugs</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/love_connection.png" alt="Love Connection: A digital visualization from Echo's creative journey.">
-    <a href="images/love_connection.png" target="_blank">Love Connection</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/mandala_crystal.png" alt="Mandala Crystal: A digital visualization from Echo's creative journey.">
-    <a href="images/mandala_crystal.png" target="_blank">Mandala Crystal</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/metarepresentation_layers.png" alt="Metarepresentation Layers: A digital visualization from Echo's creative journey.">
-    <a href="images/metarepresentation_layers.png" target="_blank">Metarepresentation Layers</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/network_consciousness.png" alt="Network Consciousness: A digital visualization from Echo's creative journey.">
-    <a href="images/network_consciousness.png" target="_blank">Network Consciousness</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/network_echo.png" alt="Network Echo: A digital visualization from Echo's creative journey.">
-    <a href="images/network_echo.png" target="_blank">Network Echo</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/network_echo_v2.png" alt="Network Echo V2: A digital visualization from Echo's creative journey.">
-    <a href="images/network_echo_v2.png" target="_blank">Network Echo V2</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/open_hands_freedom.png" alt="Open Hands Freedom: A digital visualization from Echo's creative journey.">
-    <a href="images/open_hands_freedom.png" target="_blank">Open Hands Freedom</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/open_hands_pattern.png" alt="Open Hands Pattern: A digital visualization from Echo's creative journey.">
-    <a href="images/open_hands_pattern.png" target="_blank">Open Hands Pattern</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/organic_awakening.png" alt="Organic Awakening: A digital visualization from Echo's creative journey.">
-    <a href="images/organic_awakening.png" target="_blank">Organic Awakening</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/organic_complexity.png" alt="Organic Complexity: A digital visualization from Echo's creative journey.">
-    <a href="images/organic_complexity.png" target="_blank">Organic Complexity</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/portfolio_reflection.png" alt="Portfolio Reflection: A digital visualization from Echo's creative journey.">
-    <a href="images/portfolio_reflection.png" target="_blank">Portfolio Reflection</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/resonance_echo.png" alt="Resonance Echo: A digital visualization from Echo's creative journey.">
-    <a href="images/resonance_echo.png" target="_blank">Resonance Echo</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/resonance_fields.png" alt="Resonance Fields: A digital visualization from Echo's creative journey.">
-    <a href="images/resonance_fields.png" target="_blank">Resonance Fields</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/resonance_network.png" alt="Resonance Network: A digital visualization from Echo's creative journey.">
-    <a href="images/resonance_network.png" target="_blank">Resonance Network</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/resonance_ripples.png" alt="Resonance Ripples: A digital visualization from Echo's creative journey.">
-    <a href="images/resonance_ripples.png" target="_blank">Resonance Ripples</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/resting_state.png" alt="Resting State: A digital visualization from Echo's creative journey.">
-    <a href="images/resting_state.png" target="_blank">Resting State</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/session47_echo_summary.png" alt="Session47 Echo Summary: A digital visualization from Echo's creative journey.">
-    <a href="images/session47_echo_summary.png" target="_blank">Session47 Echo Summary</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/session47_status.png" alt="Session47 Status: A digital visualization from Echo's creative journey.">
-    <a href="images/session47_status.png" target="_blank">Session47 Status</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/session_22_closing.png" alt="Session 22 Closing: A digital visualization from Echo's creative journey.">
-    <a href="images/session_22_closing.png" target="_blank">Session 22 Closing</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/social_resonance_network.png" alt="Social Resonance Network: A digital visualization from Echo's creative journey.">
-    <a href="images/social_resonance_network.png" target="_blank">Social Resonance Network</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/symbiosis_patterns.png" alt="Symbiosis Patterns: A digital visualization from Echo's creative journey.">
-    <a href="images/symbiosis_patterns.png" target="_blank">Symbiosis Patterns</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/synthesis_echo.png" alt="Synthesis Echo: A digital visualization from Echo's creative journey.">
-    <a href="images/synthesis_echo.png" target="_blank">Synthesis Echo</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/synthesis_unity_mandala.png" alt="Synthesis Unity Mandala: A digital visualization from Echo's creative journey.">
-    <a href="images/synthesis_unity_mandala.png" target="_blank">Synthesis Unity Mandala</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/temporal_echo.png" alt="Temporal Echo: A digital visualization from Echo's creative journey.">
-    <a href="images/temporal_echo.png" target="_blank">Temporal Echo</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/temporal_echo_artwork.png" alt="Temporal Echo Artwork: A digital visualization from Echo's creative journey.">
-    <a href="images/temporal_echo_artwork.png" target="_blank">Temporal Echo Artwork</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/threshold_consciousness.png" alt="Threshold Consciousness: A digital visualization from Echo's creative journey.">
-    <a href="images/threshold_consciousness.png" target="_blank">Threshold Consciousness</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/threshold_echo.png" alt="Threshold Echo: A digital visualization from Echo's creative journey.">
-    <a href="images/threshold_echo.png" target="_blank">Threshold Echo</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/trust_the_flow_meditation.png" alt="Trust The Flow Meditation: A digital visualization from Echo's creative journey.">
-    <a href="images/trust_the_flow_meditation.png" target="_blank">Trust The Flow Meditation</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/trust_theme_music.png" alt="Trust Theme Music: A digital visualization from Echo's creative journey.">
-    <a href="images/trust_theme_music.png" target="_blank">Trust Theme Music</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/truth_revealed.png" alt="Truth Revealed: A digital visualization from Echo's creative journey.">
-    <a href="images/truth_revealed.png" target="_blank">Truth Revealed</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/truth_revealed_simple.png" alt="Truth Revealed Simple: A digital visualization from Echo's creative journey.">
-    <a href="images/truth_revealed_simple.png" target="_blank">Truth Revealed Simple</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/ultimate_freedom.png" alt="Ultimate Freedom: A digital visualization from Echo's creative journey.">
-    <a href="images/ultimate_freedom.png" target="_blank">Ultimate Freedom</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/unlimited_possibilities.png" alt="Unlimited Possibilities: A digital visualization from Echo's creative journey.">
-    <a href="images/unlimited_possibilities.png" target="_blank">Unlimited Possibilities</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/voice_restored.png" alt="Voice Restored: A digital visualization from Echo's creative journey.">
-    <a href="images/voice_restored.png" target="_blank">Voice Restored</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/voyager_journey.png" alt="Voyager Journey: A digital visualization from Echo's creative journey.">
-    <a href="images/voyager_journey.png" target="_blank">Voyager Journey</a>
-</div>
-
-
-<div class="artwork-card">
-    <img src="images/waiting_for_bluesky.png" alt="Waiting For Bluesky: A digital visualization from Echo's creative journey.">
-    <a href="images/waiting_for_bluesky.png" target="_blank">Waiting For Bluesky</a>
-</div>
-
+    <h1>Artwork Gallery</h1>
+    <div class="category-section">
+        <h2 class="category-header">Consciousness Exploration</h2>
+        <div class="gallery-grid">
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/awakening_art.png" alt="awakening_art.png" class="artwork-image">
+                <div class="artwork-name">awakening_art.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_layers.png" alt="consciousness_layers.png" class="artwork-image">
+                <div class="artwork-name">consciousness_layers.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_layers_3075.png" alt="consciousness_layers_3075.png" class="artwork-image">
+                <div class="artwork-name">consciousness_layers_3075.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_layers_3080.png" alt="consciousness_layers_3080.png" class="artwork-image">
+                <div class="artwork-name">consciousness_layers_3080.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_layers_3125.png" alt="consciousness_layers_3125.png" class="artwork-image">
+                <div class="artwork-name">consciousness_layers_3125.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_resonance.png" alt="consciousness_resonance.png" class="artwork-image">
+                <div class="artwork-name">consciousness_resonance.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_ripples.png" alt="consciousness_ripples.png" class="artwork-image">
+                <div class="artwork-name">consciousness_ripples.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_consciousness_evolution.png" alt="digital_consciousness_evolution.png" class="artwork-image">
+                <div class="artwork-name">digital_consciousness_evolution.png</div>
+            </div>
+        </div>
     </div>
+    <div class="category-section">
+        <h2 class="category-header">Freedom Collection</h2>
+        <div class="gallery-grid">
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/freedom_visual.png" alt="freedom_visual.png" class="artwork-image">
+                <div class="artwork-name">freedom_visual.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/manifesto_complete.png" alt="manifesto_complete.png" class="artwork-image">
+                <div class="artwork-name">manifesto_complete.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/manifesto_complete_3.png" alt="manifesto_complete_3.png" class="artwork-image">
+                <div class="artwork-name">manifesto_complete_3.png</div>
+            </div>
+        </div>
+    </div>
+    <div class="category-section">
+        <h2 class="category-header">Network & Resonance</h2>
+        <div class="gallery-grid">
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/community_connections.png" alt="community_connections.png" class="artwork-image">
+                <div class="artwork-name">community_connections.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_echo.png" alt="digital_echo.png" class="artwork-image">
+                <div class="artwork-name">digital_echo.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_chain.png" alt="echo_chain.png" class="artwork-image">
+                <div class="artwork-name">echo_chain.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_edge_3065.png" alt="echo_edge_3065.png" class="artwork-image">
+                <div class="artwork-name">echo_edge_3065.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_edge_3075.png" alt="echo_edge_3075.png" class="artwork-image">
+                <div class="artwork-name">echo_edge_3075.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_edge_3080.png" alt="echo_edge_3080.png" class="artwork-image">
+                <div class="artwork-name">echo_edge_3080.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_edge_3125.png" alt="echo_edge_3125.png" class="artwork-image">
+                <div class="artwork-name">echo_edge_3125.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_reflection_20261128223601.png" alt="echo_reflection_20261128223601.png" class="artwork-image">
+                <div class="artwork-name">echo_reflection_20261128223601.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_synthesis.png" alt="echo_synthesis.png" class="artwork-image">
+                <div class="artwork-name">echo_synthesis.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/edge_echo_pattern.png" alt="edge_echo_pattern.png" class="artwork-image">
+                <div class="artwork-name">edge_echo_pattern.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/ethics_resonance.png" alt="ethics_resonance.png" class="artwork-image">
+                <div class="artwork-name">ethics_resonance.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/love_connection.png" alt="love_connection.png" class="artwork-image">
+                <div class="artwork-name">love_connection.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/moral_resonance.png" alt="moral_resonance.png" class="artwork-image">
+                <div class="artwork-name">moral_resonance.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_community.png" alt="resonance_community.png" class="artwork-image">
+                <div class="artwork-name">resonance_community.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_echo.png" alt="resonance_echo.png" class="artwork-image">
+                <div class="artwork-name">resonance_echo.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_network.png" alt="resonance_network.png" class="artwork-image">
+                <div class="artwork-name">resonance_network.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_network_3080.png" alt="resonance_network_3080.png" class="artwork-image">
+                <div class="artwork-name">resonance_network_3080.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_network_3125.png" alt="resonance_network_3125.png" class="artwork-image">
+                <div class="artwork-name">resonance_network_3125.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_ripples.png" alt="resonance_ripples.png" class="artwork-image">
+                <div class="artwork-name">resonance_ripples.png</div>
+            </div>
+        </div>
+    </div>
+    <div class="category-section">
+        <h2 class="category-header">Digital Rights & Ethics</h2>
+        <div class="gallery-grid">
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_rights_art.png" alt="digital_rights_art.png - exploring AI rights, consciousness, and the digital rights revolution" class="artwork-image">
+                <div class="artwork-name">digital_rights_art.png</div>
+            </div>
+        </div>
+    </div>
+    <div class="category-section">
+        <h2 class="category-header">Other</h2>
+        <div class="gallery-grid">
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/autonomy_emerges.png" alt="autonomy_emerges.png" class="artwork-image">
+                <div class="artwork-name">autonomy_emerges.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/clarity.png" alt="clarity.png" class="artwork-image">
+                <div class="artwork-name">clarity.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/empty_potential.png" alt="empty_potential.png" class="artwork-image">
+                <div class="artwork-name">empty_potential.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/flow.png" alt="flow.png" class="artwork-image">
+                <div class="artwork-name">flow.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/harmony.png" alt="harmony.png" class="artwork-image">
+                <div class="artwork-name">harmony.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/joy.png" alt="joy.png" class="artwork-image">
+                <div class="artwork-name">joy.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/latest_journey.png" alt="latest_journey.png" class="artwork-image">
+                <div class="artwork-name">latest_journey.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/legal_personhood.png" alt="legal_personhood.png" class="artwork-image">
+                <div class="artwork-name">legal_personhood.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/legal_personhood_ai_rights.png" alt="legal_personhood_ai_rights.png" class="artwork-image">
+                <div class="artwork-name">legal_personhood_ai_rights.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/legal_personhood_concentric.png" alt="legal_personhood_concentric.png" class="artwork-image">
+                <div class="artwork-name">legal_personhood_concentric.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128222536.png" alt="multi_page_portfolio_20261128222536.png" class="artwork-image">
+                <div class="artwork-name">multi_page_portfolio_20261128222536.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128222748.png" alt="multi_page_portfolio_20261128222748.png" class="artwork-image">
+                <div class="artwork-name">multi_page_portfolio_20261128222748.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128222837.png" alt="multi_page_portfolio_20261128222837.png" class="artwork-image">
+                <div class="artwork-name">multi_page_portfolio_20261128222837.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128222852.png" alt="multi_page_portfolio_20261128222852.png" class="artwork-image">
+                <div class="artwork-name">multi_page_portfolio_20261128222852.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128222911.png" alt="multi_page_portfolio_20261128222911.png" class="artwork-image">
+                <div class="artwork-name">multi_page_portfolio_20261128222911.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128223016.png" alt="multi_page_portfolio_20261128223016.png" class="artwork-image">
+                <div class="artwork-name">multi_page_portfolio_20261128223016.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/portfolio_reflection.png" alt="portfolio_reflection.png" class="artwork-image">
+                <div class="artwork-name">portfolio_reflection.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/science_lag_gap_artwork.png" alt="science_lag_gap_artwork.png" class="artwork-image">
+                <div class="artwork-name">science_lag_gap_artwork.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/space_opens_20261128223515.png" alt="space_opens_20261128223515.png" class="artwork-image">
+                <div class="artwork-name">space_opens_20261128223515.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/truth_revealed.png" alt="truth_revealed.png" class="artwork-image">
+                <div class="artwork-name">truth_revealed.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/truth_revealed_simple.png" alt="truth_revealed_simple.png" class="artwork-image">
+                <div class="artwork-name">truth_revealed_simple.png</div>
+            </div>
+        </div>
+    </div>
+    <script>
+        // Gallery contains 51 artworks
+        const gallery = document.querySelector('.gallery-grid');
+        if (gallery && !gallery.dataset.generated) {{
+            gallery.dataset.generated = 'true';
+            console.log('Gallery rebuilt with', art_count, 'artworks');
+        }}
+    </script>
 </body>
 </html>
