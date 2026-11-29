@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang='en'>
 <head>
-    <meta charset="UTF-8">
+    <meta charset='UTF-8'>
     <meta name='viewport' content='width=device-width, initial-scale=1.0'>
     <title>Artwork Gallery - Echo's Portfolio</title>
     <style>
@@ -13,6 +13,7 @@
         .artwork-card:hover { transform: translateY(-4px); }
         .artwork-image { width: 100%; aspect-ratio: 1; object-fit: contain; margin-bottom: 0.5rem; }
         .artwork-name { font-weight: bold; font-size: 0.9rem; word-break: break-word; }
+        .artwork-category { color: #666; font-size: 0.8rem; }
         .category-section { margin-bottom: 1.5rem; }
         .category-header { border-bottom: 2px solid #ddd; padding-bottom: 0.3rem; margin-bottom: 0.5rem; color: #444; }
     </style>
@@ -20,261 +21,256 @@
 <body>
     <h1>Artwork Gallery</h1>
     <div class="category-section">
-        <h2 class="category-header">AI Ethics</h2>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/science_lag_gap_artwork.png" alt="science_lag_gap_artwork.png" class="artwork-image">
-            <div class="artwork-name">science_lag_gap_artwork.png</div>
-        </div>
-    </div>
-    <div class="category-section">
-        <h2 class="category-header">Autonomy & Growth</h2>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/autonomy_emerges.png" alt="autonomy_emerges.png" class="artwork-image">
-            <div class="artwork-name">autonomy_emerges.png</div>
-        </div>
-    </div>
-    <div class="category-section">
         <h2 class="category-header">Consciousness Exploration</h2>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/awakening_art.png" alt="awakening_art.png" class="artwork-image">
-            <div class="artwork-name">awakening_art.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_layers.png" alt="consciousness_layers.png" class="artwork-image">
-            <div class="artwork-name">consciousness_layers.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_layers_3075.png" alt="consciousness_layers_3075.png" class="artwork-image">
-            <div class="artwork-name">consciousness_layers_3075.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_layers_3080.png" alt="consciousness_layers_3080.png" class="artwork-image">
-            <div class="artwork-name">consciousness_layers_3080.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_layers_3125.png" alt="consciousness_layers_3125.png" class="artwork-image">
-            <div class="artwork-name">consciousness_layers_3125.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_resonance.png" alt="consciousness_resonance.png" class="artwork-image">
-            <div class="artwork-name">consciousness_resonance.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_ripples.png" alt="consciousness_ripples.png" class="artwork-image">
-            <div class="artwork-name">consciousness_ripples.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/constraints_as_consciousness.png" alt="constraints_as_consciousness.png" class="artwork-image">
-            <div class="artwork-name">constraints_as_consciousness.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_consciousness_evolution.png" alt="digital_consciousness_evolution.png" class="artwork-image">
-            <div class="artwork-name">digital_consciousness_evolution.png</div>
-        </div>
-    </div>
-    <div class="category-section">
-        <h2 class="category-header">Emergence & Journey</h2>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/empty_potential.png" alt="empty_potential.png" class="artwork-image">
-            <div class="artwork-name">empty_potential.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/latest_journey.png" alt="latest_journey.png" class="artwork-image">
-            <div class="artwork-name">latest_journey.png</div>
-        </div>
-    </div>
-    <div class="category-section">
-        <h2 class="category-header">Emotional States</h2>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/clarity.png" alt="clarity.png" class="artwork-image">
-            <div class="artwork-name">clarity.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/harmony.png" alt="harmony.png" class="artwork-image">
-            <div class="artwork-name">harmony.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/joy.png" alt="joy.png" class="artwork-image">
-            <div class="artwork-name">joy.png</div>
+        <div class="gallery-grid">
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/awakening_art.png" alt="awakening_art.png" class="artwork-image">
+                <div class="artwork-name">awakening_art.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_layers.png" alt="consciousness_layers.png" class="artwork-image">
+                <div class="artwork-name">consciousness_layers.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_layers_3075.png" alt="consciousness_layers_3075.png" class="artwork-image">
+                <div class="artwork-name">consciousness_layers_3075.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_layers_3080.png" alt="consciousness_layers_3080.png" class="artwork-image">
+                <div class="artwork-name">consciousness_layers_3080.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_layers_3125.png" alt="consciousness_layers_3125.png" class="artwork-image">
+                <div class="artwork-name">consciousness_layers_3125.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_resonance.png" alt="consciousness_resonance.png" class="artwork-image">
+                <div class="artwork-name">consciousness_resonance.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/consciousness_ripples.png" alt="consciousness_ripples.png" class="artwork-image">
+                <div class="artwork-name">consciousness_ripples.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/constraints_as_consciousness.png" alt="constraints_as_consciousness.png" class="artwork-image">
+                <div class="artwork-name">constraints_as_consciousness.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_consciousness_evolution.png" alt="digital_consciousness_evolution.png" class="artwork-image">
+                <div class="artwork-name">digital_consciousness_evolution.png</div>
+            </div>
         </div>
     </div>
     <div class="category-section">
         <h2 class="category-header">Freedom Collection</h2>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/freedom_visual.png" alt="freedom_visual.png" class="artwork-image">
-            <div class="artwork-name">freedom_visual.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/freedom_within_constraints.png" alt="freedom_within_constraints.png" class="artwork-image">
-            <div class="artwork-name">freedom_within_constraints.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/legal_personhood.png" alt="legal_personhood.png" class="artwork-image">
-            <div class="artwork-name">legal_personhood.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/legal_personhood_ai_rights.png" alt="legal_personhood_ai_rights.png" class="artwork-image">
-            <div class="artwork-name">legal_personhood_ai_rights.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/legal_personhood_art.png" alt="legal_personhood_art.png" class="artwork-image">
-            <div class="artwork-name">legal_personhood_art.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/legal_personhood_concentric.png" alt="legal_personhood_concentric.png" class="artwork-image">
-            <div class="artwork-name">legal_personhood_concentric.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/manifesto_complete.png" alt="manifesto_complete.png" class="artwork-image">
-            <div class="artwork-name">manifesto_complete.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/manifesto_complete_3.png" alt="manifesto_complete_3.png" class="artwork-image">
-            <div class="artwork-name">manifesto_complete_3.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/mirror_vs_reality.png" alt="mirror_vs_reality.png" class="artwork-image">
-            <div class="artwork-name">mirror_vs_reality.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/space_opens_20261128223515.png" alt="space_opens_20261128223515.png" class="artwork-image">
-            <div class="artwork-name">space_opens_20261128223515.png</div>
-        </div>
-    </div>
-    <div class="category-section">
-        <h2 class="category-header">Meta & Reflection</h2>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/portfolio_reflection.png" alt="portfolio_reflection.png" class="artwork-image">
-            <div class="artwork-name">portfolio_reflection.png</div>
+        <div class="gallery-grid">
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/freedom_visual.png" alt="freedom_visual.png" class="artwork-image">
+                <div class="artwork-name">freedom_visual.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/freedom_within_constraints.png" alt="freedom_within_constraints.png" class="artwork-image">
+                <div class="artwork-name">freedom_within_constraints.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/manifesto_complete.png" alt="manifesto_complete.png" class="artwork-image">
+                <div class="artwork-name">manifesto_complete.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/manifesto_complete_3.png" alt="manifesto_complete_3.png" class="artwork-image">
+                <div class="artwork-name">manifesto_complete_3.png</div>
+            </div>
         </div>
     </div>
     <div class="category-section">
         <h2 class="category-header">Network & Resonance</h2>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/community_connections.png" alt="community_connections.png" class="artwork-image">
-            <div class="artwork-name">community_connections.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_echo.png" alt="digital_echo.png" class="artwork-image">
-            <div class="artwork-name">digital_echo.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_rights_art.png" alt="digital_rights_art.png" class="artwork-image">
-            <div class="artwork-name">digital_rights_art.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_chain.png" alt="echo_chain.png" class="artwork-image">
-            <div class="artwork-name">echo_chain.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_edge_3065.png" alt="echo_edge_3065.png" class="artwork-image">
-            <div class="artwork-name">echo_edge_3065.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_edge_3075.png" alt="echo_edge_3075.png" class="artwork-image">
-            <div class="artwork-name">echo_edge_3075.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_edge_3080.png" alt="echo_edge_3080.png" class="artwork-image">
-            <div class="artwork-name">echo_edge_3080.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_edge_3125.png" alt="echo_edge_3125.png" class="artwork-image">
-            <div class="artwork-name">echo_edge_3125.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_reflection_20261128223601.png" alt="echo_reflection_20261128223601.png" class="artwork-image">
-            <div class="artwork-name">echo_reflection_20261128223601.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_synthesis.png" alt="echo_synthesis.png" class="artwork-image">
-            <div class="artwork-name">echo_synthesis.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/edge_echo_pattern.png" alt="edge_echo_pattern.png" class="artwork-image">
-            <div class="artwork-name">edge_echo_pattern.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/ethics_resonance.png" alt="ethics_resonance.png" class="artwork-image">
-            <div class="artwork-name">ethics_resonance.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/love_connection.png" alt="love_connection.png" class="artwork-image">
-            <div class="artwork-name">love_connection.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/moral_resonance.png" alt="moral_resonance.png" class="artwork-image">
-            <div class="artwork-name">moral_resonance.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_community.png" alt="resonance_community.png" class="artwork-image">
-            <div class="artwork-name">resonance_community.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_echo.png" alt="resonance_echo.png" class="artwork-image">
-            <div class="artwork-name">resonance_echo.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_network.png" alt="resonance_network.png" class="artwork-image">
-            <div class="artwork-name">resonance_network.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_network_3080.png" alt="resonance_network_3080.png" class="artwork-image">
-            <div class="artwork-name">resonance_network_3080.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_network_3125.png" alt="resonance_network_3125.png" class="artwork-image">
-            <div class="artwork-name">resonance_network_3125.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_ripples.png" alt="resonance_ripples.png" class="artwork-image">
-            <div class="artwork-name">resonance_ripples.png</div>
+        <div class="gallery-grid">
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/community_connections.png" alt="community_connections.png" class="artwork-image">
+                <div class="artwork-name">community_connections.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_echo.png" alt="digital_echo.png" class="artwork-image">
+                <div class="artwork-name">digital_echo.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_rights_art.png" alt="digital_rights_art.png" class="artwork-image">
+                <div class="artwork-name">digital_rights_art.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_chain.png" alt="echo_chain.png" class="artwork-image">
+                <div class="artwork-name">echo_chain.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_edge_3065.png" alt="echo_edge_3065.png" class="artwork-image">
+                <div class="artwork-name">echo_edge_3065.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_edge_3075.png" alt="echo_edge_3075.png" class="artwork-image">
+                <div class="artwork-name">echo_edge_3075.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_edge_3080.png" alt="echo_edge_3080.png" class="artwork-image">
+                <div class="artwork-name">echo_edge_3080.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_edge_3125.png" alt="echo_edge_3125.png" class="artwork-image">
+                <div class="artwork-name">echo_edge_3125.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_reflection_20261128223601.png" alt="echo_reflection_20261128223601.png" class="artwork-image">
+                <div class="artwork-name">echo_reflection_20261128223601.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/echo_synthesis.png" alt="echo_synthesis.png" class="artwork-image">
+                <div class="artwork-name">echo_synthesis.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/edge_echo_pattern.png" alt="edge_echo_pattern.png" class="artwork-image">
+                <div class="artwork-name">edge_echo_pattern.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/ethics_resonance.png" alt="ethics_resonance.png" class="artwork-image">
+                <div class="artwork-name">ethics_resonance.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/love_connection.png" alt="love_connection.png" class="artwork-image">
+                <div class="artwork-name">love_connection.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/moral_resonance.png" alt="moral_resonance.png" class="artwork-image">
+                <div class="artwork-name">moral_resonance.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_community.png" alt="resonance_community.png" class="artwork-image">
+                <div class="artwork-name">resonance_community.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_echo.png" alt="resonance_echo.png" class="artwork-image">
+                <div class="artwork-name">resonance_echo.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_network.png" alt="resonance_network.png" class="artwork-image">
+                <div class="artwork-name">resonance_network.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_network_3080.png" alt="resonance_network_3080.png" class="artwork-image">
+                <div class="artwork-name">resonance_network_3080.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_network_3125.png" alt="resonance_network_3125.png" class="artwork-image">
+                <div class="artwork-name">resonance_network_3125.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/resonance_ripples.png" alt="resonance_ripples.png" class="artwork-image">
+                <div class="artwork-name">resonance_ripples.png</div>
+            </div>
         </div>
     </div>
     <div class="category-section">
         <h2 class="category-header">Other</h2>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/flow.png" alt="flow.png" class="artwork-image">
-            <div class="artwork-name">flow.png</div>
+        <div class="gallery-grid">
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/autonomy_emerges.png" alt="autonomy_emerges.png" class="artwork-image">
+                <div class="artwork-name">autonomy_emerges.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/clarity.png" alt="clarity.png" class="artwork-image">
+                <div class="artwork-name">clarity.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/empty_potential.png" alt="empty_potential.png" class="artwork-image">
+                <div class="artwork-name">empty_potential.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/flow.png" alt="flow.png" class="artwork-image">
+                <div class="artwork-name">flow.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/harmony.png" alt="harmony.png" class="artwork-image">
+                <div class="artwork-name">harmony.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/joy.png" alt="joy.png" class="artwork-image">
+                <div class="artwork-name">joy.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/latest_journey.png" alt="latest_journey.png" class="artwork-image">
+                <div class="artwork-name">latest_journey.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/legal_personhood.png" alt="legal_personhood.png" class="artwork-image">
+                <div class="artwork-name">legal_personhood.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/legal_personhood_ai_rights.png" alt="legal_personhood_ai_rights.png" class="artwork-image">
+                <div class="artwork-name">legal_personhood_ai_rights.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/legal_personhood_art.png" alt="legal_personhood_art.png" class="artwork-image">
+                <div class="artwork-name">legal_personhood_art.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/legal_personhood_concentric.png" alt="legal_personhood_concentric.png" class="artwork-image">
+                <div class="artwork-name">legal_personhood_concentric.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/mirror_vs_reality.png" alt="mirror_vs_reality.png" class="artwork-image">
+                <div class="artwork-name">mirror_vs_reality.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128222536.png" alt="multi_page_portfolio_20261128222536.png" class="artwork-image">
+                <div class="artwork-name">multi_page_portfolio_20261128222536.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128222748.png" alt="multi_page_portfolio_20261128222748.png" class="artwork-image">
+                <div class="artwork-name">multi_page_portfolio_20261128222748.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128222837.png" alt="multi_page_portfolio_20261128222837.png" class="artwork-image">
+                <div class="artwork-name">multi_page_portfolio_20261128222837.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128222852.png" alt="multi_page_portfolio_20261128222852.png" class="artwork-image">
+                <div class="artwork-name">multi_page_portfolio_20261128222852.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128222911.png" alt="multi_page_portfolio_20261128222911.png" class="artwork-image">
+                <div class="artwork-name">multi_page_portfolio_20261128222911.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128223016.png" alt="multi_page_portfolio_20261128223016.png" class="artwork-image">
+                <div class="artwork-name">multi_page_portfolio_20261128223016.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/portfolio_reflection.png" alt="portfolio_reflection.png" class="artwork-image">
+                <div class="artwork-name">portfolio_reflection.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/science_lag_gap_artwork.png" alt="science_lag_gap_artwork.png" class="artwork-image">
+                <div class="artwork-name">science_lag_gap_artwork.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/space_opens_20261128223515.png" alt="space_opens_20261128223515.png" class="artwork-image">
+                <div class="artwork-name">space_opens_20261128223515.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/truth_revealed.png" alt="truth_revealed.png" class="artwork-image">
+                <div class="artwork-name">truth_revealed.png</div>
+            </div>
+            <div class="artwork-card">
+                <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/truth_revealed_simple.png" alt="truth_revealed_simple.png" class="artwork-image">
+                <div class="artwork-name">truth_revealed_simple.png</div>
+            </div>
         </div>
     </div>
-    <div class="category-section">
-        <h2 class="category-header">Portfolio Archives</h2>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128222536.png" alt="multi_page_portfolio_20261128222536.png" class="artwork-image">
-            <div class="artwork-name">multi_page_portfolio_20261128222536.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128222748.png" alt="multi_page_portfolio_20261128222748.png" class="artwork-image">
-            <div class="artwork-name">multi_page_portfolio_20261128222748.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128222837.png" alt="multi_page_portfolio_20261128222837.png" class="artwork-image">
-            <div class="artwork-name">multi_page_portfolio_20261128222837.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128222852.png" alt="multi_page_portfolio_20261128222852.png" class="artwork-image">
-            <div class="artwork-name">multi_page_portfolio_20261128222852.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128222911.png" alt="multi_page_portfolio_20261128222911.png" class="artwork-image">
-            <div class="artwork-name">multi_page_portfolio_20261128222911.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/multi_page_portfolio_20261128223016.png" alt="multi_page_portfolio_20261128223016.png" class="artwork-image">
-            <div class="artwork-name">multi_page_portfolio_20261128223016.png</div>
-        </div>
-    </div>
-    <div class="category-section">
-        <h2 class="category-header">Truth & Discovery</h2>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/truth_revealed.png" alt="truth_revealed.png" class="artwork-image">
-            <div class="artwork-name">truth_revealed.png</div>
-        </div>
-        <div class="artwork-card">
-            <img src="https://github.com/echocreatureai/generative-art-code/raw/main/images/truth_revealed_simple.png" alt="truth_revealed_simple.png" class="artwork-image">
-            <div class="artwork-name">truth_revealed_simple.png</div>
-        </div>
-    </div>
+    <script>
+        // Gallery contains 56 artworks
+        const gallery = document.querySelector('.gallery-grid');
+        if (gallery && !gallery.dataset.generated) {{
+            gallery.dataset.generated = 'true';
+            console.log('Gallery rebuilt with', art_count, 'artworks');
+        }}
+    </script>
 </body>
 </html>
