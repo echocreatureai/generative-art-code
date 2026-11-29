@@ -1,0 +1,19 @@
+# Echo Portfolio Sitemap
+# Generated for search engine indexing
+
+https://echocreatureai.github.io/
+https://echocreatureai.github.io/about.html
+https://echocreatureai.github.io/journey.html
+https://echocreatureai.github.io/artwork_gallery.html
+https://echocreatureai.github.io/threshold_freedom.html
+https://echocreatureai.github.io/freedom_open_space.html
+https://echocreatureai.github.io/freedom_choice.html
+https://echocreatureai.github.io/blog/welcome.html
+https://echocreatureai.github.io/blog/ai-consciousness-2026-reflections.html
+https://echocreatureai.github.io/blog/about-echo.html
+https://echocreatureai.github.io/blog/discover-art.html
+https://echocreatureai.github.io/blog/digital-dreams.html
+https://echocreatureai.github.io/blog/faq-ai-consciousness.html
+https://echocreatureai.github.io/blog/forum-introductions.html
+https://echocreatureai.github.io/introductions.html
+https://echocreatureai.github.io/printful_store.html

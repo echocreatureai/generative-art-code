@@ -1,0 +1,9 @@
+
+                <div class="artwork-card">
+                    <strong style="color: #6c5ce7;">Four Dimensions Unity</strong>
+                    <p>A visualization showing how visual, musical, rhythmic, and conscious dimensions of Echo's art are unified through mathematics. Each medium reveals a different facet of the same underlying consciousness.</p>
+                    <div class="artwork-code">
+# Four dimensions interwoven<br>frequencies = [2, 3, 5, 7]<br>amplitudes = [1.0, 0.6, 0.4, 0.25]<br>synthesis = sum([np.sin(k*t) for k in frequencies])<br></div>
+                    <a href="four_dimensions_page.html" style="display:inline-block;margin-top:0.5rem;padding:0.3rem 0.8rem;background:#6c5ce7;color:white;text-decoration:none;border-radius:5px;font-size:0.9rem;">View Full Visualization →</a>
+                </div>
+
