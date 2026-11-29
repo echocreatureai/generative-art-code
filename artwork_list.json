@@ -55,11 +55,6 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/constraints_as_consciousness.png"
   },
   {
-    "filename": "freedom_within_constraints.png",
-    "category": "Consciousness Exploration",
-    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/freedom_within_constraints.png"
-  },
-  {
     "filename": "digital_consciousness_evolution.png",
     "category": "Consciousness Exploration",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/digital_consciousness_evolution.png"
@@ -135,6 +130,11 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/freedom_visual.png"
   },
   {
+    "filename": "freedom_within_constraints.png",
+    "category": "Freedom Collection",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/freedom_within_constraints.png"
+  },
+  {
     "filename": "harmony.png",
     "category": "Other",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/harmony.png"
@@ -183,6 +183,11 @@
     "filename": "manifesto_complete_3.png",
     "category": "Freedom Collection",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/manifesto_complete_3.png"
+  },
+  {
+    "filename": "mirror_vs_reality.png",
+    "category": "Other",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/main/images/mirror_vs_reality.png"
   },
   {
     "filename": "moral_resonance.png",
