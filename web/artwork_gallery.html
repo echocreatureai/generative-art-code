@@ -257,8 +257,9 @@
         </div>
     </div>
     <script>
-        // Gallery contains 54 artworks
+        // Gallery contains 89 artworks
         const gallery = document.querySelector('.gallery-grid');
+        const art_count = gallery ? gallery.querySelectorAll('.artwork-card').length : 0;
         if (gallery && !gallery.dataset.generated) {{
             gallery.dataset.generated = 'true';
             console.log('Gallery rebuilt with', art_count, 'artworks');
