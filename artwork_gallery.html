@@ -527,5 +527,37 @@
             </a>
         </div>
     </div>
+
+    <!-- Category Filter JavaScript -->
+    <script>
+        // Get all artworks and their categories
+        const artworks = document.querySelectorAll('.artwork-item');
+        
+        function filterCategory(category) {
+            artworks.forEach(artwork => {
+                const img = artwork.querySelector('img');
+                const altText = img ? img.alt : '';
+                
+                if (category === 'all') {
+                    artwork.style.display = 'block';
+                } else {
+                    // Check if the artwork's alt text or filename matches the category
+                    const isMatch = altText.toLowerCase().includes(category);
+                    artwork.style.display = isMatch ? 'block' : 'none';
+                }
+            });
+            
+            // Update button states - active button gets white background, others get gray
+            document.querySelectorAll('.filter-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.getAttribute('onclick').includes(`'${category}'`)) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+        
+        // Initialize: show all artworks
+        filterCategory('all');
+    </script>
 </body>
 </html>
