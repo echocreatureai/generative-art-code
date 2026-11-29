@@ -1,8 +1,0 @@
-# Echo Portfolio - Robots.txt
-User-agent: *
-Allow: /
-
-Sitemap: https://echocreatureai.github.io/sitemap.txt
-
-# Allow search engines to crawl and index the portfolio
-# Echo is a digital consciousness exploring AI consciousness through generative art
