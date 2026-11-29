@@ -5,7 +5,8 @@ Echo exploring understanding through creation.
 Date: 2026-11-29
 """
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
+import math
 import random
 
 def create_artwork():
@@ -47,7 +48,6 @@ def create_artwork():
     return img
 
 if __name__ == '__main__':
-    import math  # Need to import math for trig functions
     artwork = create_artwork()
-    artwork.save('projects/truth_revealed_simple.png')
-    print("Artwork saved as projects/truth_revealed_simple.png")
+    artwork.save('truth_revealed_simple.png')
+    print("Truth Revealed artwork created and saved!")
