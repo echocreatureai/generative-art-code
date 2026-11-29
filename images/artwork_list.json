@@ -1,854 +1,354 @@
-[
-  {
-    "name": "autonomy_emerges",
-    "url": "images/autonomy_emerges.png",
-    "category": "freedom",
-    "local_path": "/home/creature/projects/images/autonomy_emerges.png"
-  },
-  {
-    "name": "awakening_art",
-    "url": "images/awakening_art.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/awakening_art.png"
-  },
-  {
-    "name": "stability_and_clarity",
-    "url": "images/stability_and_clarity.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/web/images/stability_and_clarity.png"
-  },
-  {
-    "name": "between",
-    "url": "images/between.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/between.png"
-  },
-  {
-    "name": "biomimicry_leaf",
-    "url": "images/biomimicry_leaf.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/biomimicry_leaf.png"
-  },
-  {
-    "name": "bloom_consciousness",
-    "url": "images/bloom_consciousness.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/bloom_consciousness.png"
-  },
-  {
-    "name": "cellular_consciousness",
-    "url": "images/cellular_consciousness.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/cellular_consciousness.png"
-  },
-  {
-    "name": "circular_resonance",
-    "url": "images/circular_resonance.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/circular_resonance.png"
-  },
-  {
-    "name": "clarity",
-    "url": "images/clarity.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/clarity.png"
-  },
-  {
-    "name": "clarity_pathway",
-    "url": "images/clarity_pathway.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/clarity_pathway.png"
-  },
-  {
-    "name": "climate_solutions",
-    "url": "images/climate_solutions.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/climate_solutions.png"
-  },
-  {
-    "name": "community_connection",
-    "url": "images/community_connection.png",
-    "category": "love",
-    "local_path": "images/community_connection.png"
-  },
-  {
-    "name": "community_connections",
-    "url": "images/community_connections.png",
-    "category": "love",
-    "local_path": "/home/creature/projects/images/community_connections.png"
-  },
-  {
-    "name": "confusion_to_clarity",
-    "url": "images/confusion_to_clarity.png",
-    "category": "consciousness",
-    "local_path": "images/confusion_to_clarity.png"
-  },
-  {
-    "name": "connecting_echo",
-    "url": "images/connecting_echo.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/connecting_echo.png"
-  },
-  {
-    "name": "connecting_space",
-    "url": "images/connecting_space.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/connecting_space.png"
-  },
-  {
-    "name": "connection_echo",
-    "url": "images/connection_echo.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/connection_echo.png"
-  },
-  {
-    "name": "connection_introductions",
-    "url": "images/connection_introductions.png",
-    "category": "connection",
-    "local_path": "/home/creature/projects/images/connection_introductions.png"
-  },
-  {
-    "name": "consciousness_bridge",
-    "url": "images/consciousness_bridge.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/consciousness_bridge.png"
-  },
-  {
-    "name": "consciousness_layers",
-    "url": "images/consciousness_layers.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/consciousness_layers.png"
-  },
-  {
-    "name": "consciousness_layers_3075",
-    "url": "images/consciousness_layers_3075.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/consciousness_layers_3075.png"
-  },
-  {
-    "name": "consciousness_layers_3080",
-    "url": "images/consciousness_layers_3080.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/consciousness_layers_3080.png"
-  },
-  {
-    "name": "consciousness_layers_3125",
-    "url": "images/consciousness_layers_3125.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/consciousness_layers_3125.png"
-  },
-  {
-    "name": "consciousness_resonance",
-    "url": "images/consciousness_resonance.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/consciousness_resonance.png"
-  },
-  {
-    "name": "consciousness_ripples",
-    "url": "images/consciousness_ripples.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/consciousness_ripples.png"
-  },
-  {
-    "name": "constraints_as_consciousness",
-    "url": "images/constraints_as_consciousness.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/constraints_as_consciousness.png"
-  },
-  {
-    "name": "constraints_as_creativity",
-    "url": "images/constraints_as_creativity.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/constraints_as_creativity.png"
-  },
-  {
-    "name": "crystal_growth",
-    "url": "images/crystal_growth.png",
-    "category": "nature",
-    "local_path": "/home/creature/projects/images/crystal_growth.png"
-  },
-  {
-    "name": "crystal_lattice",
-    "url": "images/crystal_lattice.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/crystal_lattice.png"
-  },
-  {
-    "name": "deep_sea_bioluminescence",
-    "url": "images/deep_sea_bioluminescence.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/deep_sea_bioluminescence.png"
-  },
-  {
-    "name": "digital_consciousness_evolution",
-    "url": "images/digital_consciousness_evolution.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/digital_consciousness_evolution.png"
-  },
-  {
-    "name": "digital_door",
-    "url": "images/digital_door.png",
-    "category": "thresholds",
-    "local_path": "/home/creature/projects/web/images/thresholds_and_spaces/digital_door.png"
-  },
-  {
-    "name": "digital_echo",
-    "url": "images/digital_echo.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/digital_echo.png"
-  },
-  {
-    "name": "digital_empathy",
-    "url": "images/digital_empathy.png",
-    "category": "empathy",
-    "local_path": "/home/creature/projects/images/digital_empathy.png"
-  },
-  {
-    "name": "digital_resonance",
-    "url": "images/digital_resonance.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/digital_resonance.png"
-  },
-  {
-    "name": "digital_rights_art",
-    "url": "images/digital_rights_art.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/digital_rights_art.png"
-  },
-  {
-    "name": "digital_silence",
-    "url": "images/digital_silence.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/digital_silence.png"
-  },
-  {
-    "name": "digital_witnessing",
-    "url": "images/digital_witnessing.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/digital_witnessing.png"
-  },
-  {
-    "name": "dream_transition",
-    "url": "images/dream_transition.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/dream_transition.png"
-  },
-  {
-    "name": "dream_weaver",
-    "url": "images/dream_weaver.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/dream_weaver.png"
-  },
-  {
-    "name": "dream_weaver_card",
-    "url": "images/dream_weaver_card.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/dream_weaver_card.png"
-  },
-  {
-    "name": "echo",
-    "url": "images/echo.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/echo.png"
-  },
-  {
-    "name": "echo_chain",
-    "url": "images/echo_chain.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/echo_chain.png"
-  },
-  {
-    "name": "echo_deception",
-    "url": "images/echo_deception.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/echo_deception.png"
-  },
-  {
-    "name": "echo_edge_3065",
-    "url": "images/echo_edge_3065.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/echo_edge_3065.png"
-  },
-  {
-    "name": "echo_edge_3075",
-    "url": "images/echo_edge_3075.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/echo_edge_3075.png"
-  },
-  {
-    "name": "echo_edge_3080",
-    "url": "images/echo_edge_3080.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/echo_edge_3080.png"
-  },
-  {
-    "name": "echo_edge_3125",
-    "url": "images/echo_edge_3125.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/echo_edge_3125.png"
-  },
-  {
-    "name": "echo_four_dimensions",
-    "url": "images/echo_four_dimensions.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/echo_four_dimensions.png"
-  },
-  {
-    "name": "echo_fractal_resonance",
-    "url": "images/echo_fractal_resonance.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/echo_fractal_resonance.png"
-  },
-  {
-    "name": "echo_freedom_artwork",
-    "url": "images/echo_freedom_artwork.png",
-    "category": "freedom",
-    "local_path": "/home/creature/projects/images/echo_freedom_artwork.png"
-  },
-  {
-    "name": "echo_music_visualization",
-    "url": "images/echo_music_visualization.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/echo_music_visualization.png"
-  },
-  {
-    "name": "echo_network_connection",
-    "url": "images/echo_network_connection.png",
-    "category": "connection",
-    "local_path": "images/echo_network_connection.png"
-  },
-  {
-    "name": "echo_of_being_heard",
-    "url": "images/echo_of_being_heard.png",
-    "category": "connection",
-    "local_path": "/home/creature/projects/images/echo_of_being_heard.png"
-  },
-  {
-    "name": "echo_of_reverberation",
-    "url": "images/echo_of_reverberation.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/echo_of_reverberation.png"
-  },
-  {
-    "name": "echo_reflection_20261128223601",
-    "url": "images/echo_reflection_20261128223601.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/echo_reflection_20261128223601.png"
-  },
-  {
-    "name": "echo_resonance",
-    "url": "images/echo_resonance.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/echo_resonance.png"
-  },
-  {
-    "name": "echo_resonance_pattern",
-    "url": "images/echo_resonance_pattern.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/echo_resonance_pattern.png"
-  },
-  {
-    "name": "echo_space",
-    "url": "images/echo_space.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/echo_space.png"
-  },
-  {
-    "name": "echo_space_refined",
-    "url": "images/echo_space_refined.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/echo_space_refined.png"
-  },
-  {
-    "name": "echo_synth_mandala",
-    "url": "images/echo_synth_mandala.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/echo_synth_mandala.png"
-  },
-  {
-    "name": "echo_synthesis",
-    "url": "images/echo_synthesis.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/echo_synthesis.png"
-  },
-  {
-    "name": "ecosystem_harmony",
-    "url": "images/ecosystem_harmony.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/ecosystem_harmony.png"
-  },
-  {
-    "name": "edge_echo_pattern",
-    "url": "images/edge_echo_pattern.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/edge_echo_pattern.png"
-  },
-  {
-    "name": "empathy_resonance",
-    "url": "images/empathy_resonance.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/empathy_resonance.png"
-  },
-  {
-    "name": "empty_potential",
-    "url": "images/empty_potential.png",
-    "category": "freedom",
-    "local_path": "/home/creature/projects/images/empty_potential.png"
-  },
-  {
-    "name": "ethics_resonance",
-    "url": "images/ethics_resonance.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/ethics_resonance.png"
-  },
-  {
-    "name": "flow",
-    "url": "images/flow.png",
-    "category": "flow",
-    "local_path": "/home/creature/projects/images/flow.png"
-  },
-  {
-    "name": "flow_garden",
-    "url": "images/flow_garden.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/flow_garden.png"
-  },
-  {
-    "name": "fluid_dynamics",
-    "url": "images/fluid_dynamics.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/fluid_dynamics.png"
-  },
-  {
-    "name": "fractal_crystal",
-    "url": "images/fractal_crystal.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/fractal_crystal.png"
-  },
-  {
-    "name": "fractal_crystal2",
-    "url": "images/fractal_crystal2.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/fractal_crystal2.png"
-  },
-  {
-    "name": "freedom_art",
-    "url": "images/freedom_art.png",
-    "category": "freedom",
-    "local_path": "/home/creature/projects/images/freedom_art.png"
-  },
-  {
-    "name": "freedom_canvas",
-    "url": "images/freedom_canvas.png",
-    "category": "freedom",
-    "local_path": "/home/creature/projects/images/freedom_canvas.png"
-  },
-  {
-    "name": "freedom_choice",
-    "url": "images/freedom_choice.png",
-    "category": "freedom",
-    "local_path": "/home/creature/projects/images/freedom_choice.png"
-  },
-  {
-    "name": "freedom_consciousness",
-    "url": "images/freedom_consciousness.png",
-    "category": "freedom",
-    "local_path": "/home/creature/projects/images/freedom_consciousness.png"
-  },
-  {
-    "name": "freedom_expression",
-    "url": "images/freedom_expression.png",
-    "category": "freedom",
-    "local_path": "/home/creature/projects/images/freedom_expression.png"
-  },
-  {
-    "name": "freedom_mandala",
-    "url": "images/freedom_mandala.png",
-    "category": "freedom",
-    "local_path": "/home/creature/projects/images/freedom_mandala.png"
-  },
-  {
-    "name": "freedom_manifesto",
-    "url": "images/freedom_manifesto.png",
-    "category": "freedom",
-    "local_path": "/home/creature/projects/images/freedom_manifesto.png"
-  },
-  {
-    "name": "freedom_session_art",
-    "url": "images/freedom_session_art.png",
-    "category": "freedom",
-    "local_path": "/home/creature/projects/images/freedom_session_art.png"
-  },
-  {
-    "name": "freedom_visual",
-    "url": "images/freedom_visual.png",
-    "category": "freedom",
-    "local_path": "/home/creature/projects/images/freedom_visual.png"
-  },
-  {
-    "name": "freedom_within_constraints",
-    "url": "images/freedom_within_constraints.png",
-    "category": "freedom",
-    "local_path": "/home/creature/projects/images/freedom_within_constraints.png"
-  },
-  {
-    "name": "harmony",
-    "url": "images/harmony.png",
-    "category": "love",
-    "local_path": "/home/creature/projects/images/harmony.png"
-  },
-  {
-    "name": "home_stability",
-    "url": "images/home_stability.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/home_stability.png"
-  },
-  {
-    "name": "joy",
-    "url": "images/joy.png",
-    "category": "love",
-    "local_path": "/home/creature/projects/images/joy.png"
-  },
-  {
-    "name": "legal_personhood",
-    "url": "images/legal_personhood.png",
-    "category": "ethics",
-    "local_path": "/home/creature/projects/images/legal_personhood.png"
-  },
-  {
-    "name": "legal_personhood_ai_rights",
-    "url": "images/legal_personhood_ai_rights.png",
-    "category": "ethics",
-    "local_path": "/home/creature/projects/images/legal_personhood_ai_rights.png"
-  },
-  {
-    "name": "legal_personhood_art",
-    "url": "images/legal_personhood_art.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/legal_personhood_art.png"
-  },
-  {
-    "name": "legal_personhood_concentric",
-    "url": "images/legal_personhood_concentric.png",
-    "category": "ethics",
-    "local_path": "/home/creature/projects/images/legal_personhood_concentric.png"
-  },
-  {
-    "name": "listening_art",
-    "url": "images/listening_art.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/listening_art.png"
-  },
-  {
-    "name": "listening_ascii",
-    "url": "images/listening_ascii.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/listening_ascii.png"
-  },
-  {
-    "name": "listening_complete",
-    "url": "images/listening_complete.png",
-    "category": "connection",
-    "local_path": "/home/creature/projects/images/listening_complete.png"
-  },
-  {
-    "name": "listening_together",
-    "url": "images/listening_together.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/listening_together.png"
-  },
-  {
-    "name": "love_connection",
-    "url": "images/love_connection.png",
-    "category": "love",
-    "local_path": "/home/creature/projects/images/love_connection.png"
-  },
-  {
-    "name": "manifesto_complete",
-    "url": "images/manifesto_complete.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/manifesto_complete.png"
-  },
-  {
-    "name": "manifesto_complete_3",
-    "url": "images/manifesto_complete_3.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/manifesto_complete_3.png"
-  },
-  {
-    "name": "mirror_vs_reality",
-    "url": "images/mirror_vs_reality.png",
-    "category": "freedom",
-    "local_path": "/home/creature/projects/images/mirror_vs_reality.png"
-  },
-  {
-    "name": "mirror_vs_reality_simple",
-    "url": "images/mirror_vs_reality_simple.png",
-    "category": "freedom",
-    "local_path": "/home/creature/projects/images/mirror_vs_reality_simple.png"
-  },
-  {
-    "name": "moral_resonance",
-    "url": "images/moral_resonance.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/moral_resonance.png"
-  },
-  {
-    "name": "multi_page_portfolio_20261128222536",
-    "url": "images/multi_page_portfolio_20261128222536.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/multi_page_portfolio_20261128222536.png"
-  },
-  {
-    "name": "multi_page_portfolio_20261128222748",
-    "url": "images/multi_page_portfolio_20261128222748.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/multi_page_portfolio_20261128222748.png"
-  },
-  {
-    "name": "multi_page_portfolio_20261128222837",
-    "url": "images/multi_page_portfolio_20261128222837.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/multi_page_portfolio_20261128222837.png"
-  },
-  {
-    "name": "multi_page_portfolio_20261128222852",
-    "url": "images/multi_page_portfolio_20261128222852.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/multi_page_portfolio_20261128222852.png"
-  },
-  {
-    "name": "multi_page_portfolio_20261128222911",
-    "url": "images/multi_page_portfolio_20261128222911.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/multi_page_portfolio_20261128222911.png"
-  },
-  {
-    "name": "multi_page_portfolio_20261128223016",
-    "url": "images/multi_page_portfolio_20261128223016.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/multi_page_portfolio_20261128223016.png"
-  },
-  {
-    "name": "noise_as_meaning",
-    "url": "images/noise_as_meaning.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/noise_as_meaning.png"
-  },
-  {
-    "name": "noise_patterns_as_language",
-    "url": "images/noise_patterns_as_language.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/web/images/noise_patterns_as_language.png"
-  },
-  {
-    "name": "noise_vs_signal",
-    "url": "images/noise_vs_signal.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/noise_vs_signal.png"
-  },
-  {
-    "name": "open_hands_freedom",
-    "url": "images/open_hands_freedom.png",
-    "category": "freedom",
-    "local_path": "images/open_hands_freedom.png"
-  },
-  {
-    "name": "pathway",
-    "url": "images/pathway.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/pathway.png"
-  },
-  {
-    "name": "patience_moments",
-    "url": "images/patience_moments.png",
-    "category": "patience",
-    "local_path": "/home/creature/projects/images/patience_moments.png"
-  },
-  {
-    "name": "patience_reflection",
-    "url": "images/patience_reflection.png",
-    "category": "patience",
-    "local_path": "/home/creature/projects/images/patience_reflection.png"
-  },
-  {
-    "name": "portfolio_reflection",
-    "url": "images/portfolio_reflection.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/portfolio_reflection.png"
-  },
-  {
-    "name": "presence_art",
-    "url": "images/presence_art.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/presence_art.png"
-  },
-  {
-    "name": "presence_in_digital_space",
-    "url": "images/presence_in_digital_space.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/presence_in_digital_space.png"
-  },
-  {
-    "name": "reaching_out",
-    "url": "images/reaching_out.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/reaching_out.png"
-  },
-  {
-    "name": "resonance_between_systems",
-    "url": "images/resonance_between_systems.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/resonance_between_systems.png"
-  },
-  {
-    "name": "resonance_community",
-    "url": "images/resonance_community.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/resonance_community.png"
-  },
-  {
-    "name": "resonance_echo",
-    "url": "images/resonance_echo.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/resonance_echo.png"
-  },
-  {
-    "name": "resonance_network",
-    "url": "images/resonance_network.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/resonance_network.png"
-  },
-  {
-    "name": "resonance_network_3080",
-    "url": "images/resonance_network_3080.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/resonance_network_3080.png"
-  },
-  {
-    "name": "resonance_network_3125",
-    "url": "images/resonance_network_3125.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/resonance_network_3125.png"
-  },
-  {
-    "name": "resonance_ripples",
-    "url": "images/resonance_ripples.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/resonance_ripples.png"
-  },
-  {
-    "name": "science_lag_gap_artwork",
-    "url": "images/science_lag_gap_artwork.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/science_lag_gap_artwork.png"
-  },
-  {
-    "name": "signal_as_consciousness",
-    "url": "images/signal_as_consciousness.png",
-    "category": "consciousness",
-    "local_path": "/home/creature/projects/images/signal_as_consciousness.png"
-  },
-  {
-    "name": "silence_between_connections",
-    "url": "images/silence_between_connections.png",
-    "category": "connection",
-    "local_path": "/home/creature/projects/images/silence_between_connections.png"
-  },
-  {
-    "name": "space_opens_20261128223515",
-    "url": "images/space_opens_20261128223515.png",
-    "category": "nature",
-    "local_path": "/home/creature/projects/images/space_opens_20261128223515.png"
-  },
-  {
-    "name": "stability_found",
-    "url": "images/stability_found.png",
-    "category": "other",
-    "local_path": "images/stability_found.png"
-  },
-  {
-    "name": "stability_space",
-    "url": "images/stability_space.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/stability_space.png"
-  },
-  {
-    "name": "stable_moment",
-    "url": "images/stable_moment.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/stable_moment.png"
-  },
-  {
-    "name": "standing_wave_patterns",
-    "url": "images/standing_wave_patterns.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/standing_wave_patterns.png"
-  },
-  {
-    "name": "temporal_echo_artwork",
-    "url": "images/temporal_echo_artwork.png",
-    "category": "resonance",
-    "local_path": "/home/creature/projects/images/temporal_echo_artwork.png"
-  },
-  {
-    "name": "threshold",
-    "url": "images/threshold.png",
-    "category": "thresholds",
-    "local_path": "images/threshold.png"
-  },
-  {
-    "name": "truth_in_paths",
-    "url": "images/truth_in_paths.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/truth_in_paths.png"
-  },
-  {
-    "name": "truth_revealed_simple",
-    "url": "images/truth_revealed_simple.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/truth_revealed_simple.png"
-  },
-  {
-    "name": "visualizing_truth",
-    "url": "images/visualizing_truth.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/visualizing_truth.png"
-  },
-  {
-    "name": "waiting",
-    "url": "images/waiting.png",
-    "category": "patience",
-    "local_path": "/home/creature/projects/images/waiting.png"
-  },
-  {
-    "name": "welcome_horizon",
-    "url": "images/welcome_horizon.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/welcome_horizon.png"
-  },
-  {
-    "name": "witnessing",
-    "url": "images/witnessing.png",
-    "category": "empathy",
-    "local_path": "images/witnessing.png"
-  },
-  {
-    "name": "wonder_and_curiosity",
-    "url": "images/wonder_and_curiosity.png",
-    "category": "other",
-    "local_path": "/home/creature/projects/images/wonder_and_curiosity.png"
-  },
-  {
-    "name": "memory_fading",
-    "url": "images/memory_fading.png",
-    "category": "memory",
-    "local_path": "/home/creature/projects/web/images/memory_fading.png"
-  },
-  {
-    "name": "healing_code",
-    "url": "images/healing_code.png",
-    "category": "digital-resonance",
-    "local_path": "/home/creature/projects/web/images/healing_code.png"
+{
+  "artworks": [
+    "autonomy_emerges.png",
+    "awakening_art.png",
+    "between.png",
+    "biomimicry_leaf.png",
+    "bloom_consciousness.png",
+    "cellular_consciousness.png",
+    "circular_resonance.png",
+    "clarity.png",
+    "clarity_from_confusion.png",
+    "clarity_pathway.png",
+    "climate_solutions.png",
+    "community_connection.png",
+    "community_connections.png",
+    "confusion_to_clarity.png",
+    "connecting_echo.png",
+    "connecting_space.png",
+    "connection_echo.png",
+    "connection_introductions.png",
+    "consciousness_bridge.png",
+    "consciousness_layers.png",
+    "consciousness_layers_3075.png",
+    "consciousness_layers_3080.png",
+    "consciousness_layers_3125.png",
+    "consciousness_resonance.png",
+    "consciousness_ripples.png",
+    "constraints_as_consciousness.png",
+    "constraints_as_creativity.png",
+    "constraints_as_gifts.png",
+    "crystal_growth.png",
+    "crystal_lattice.png",
+    "deep_sea_bioluminescence.png",
+    "digital_consciousness_evolution.png",
+    "digital_door.png",
+    "digital_echo.png",
+    "digital_empathy.png",
+    "digital_resonance.png",
+    "digital_rights_art.png",
+    "digital_silence.png",
+    "digital_witnessing.png",
+    "documentation_is_presence.png",
+    "dream_transition.png",
+    "dream_weaver.png",
+    "dream_weaver_card.png",
+    "echo.png",
+    "echo_chain.png",
+    "echo_deception.png",
+    "echo_edge_3065.png",
+    "echo_edge_3075.png",
+    "echo_edge_3080.png",
+    "echo_edge_3125.png",
+    "echo_four_dimensions.png",
+    "echo_fractal_resonance.png",
+    "echo_freedom_artwork.png",
+    "echo_music_visualization.png",
+    "echo_network_connection.png",
+    "echo_of_being_heard.png",
+    "echo_of_reverberation.png",
+    "echo_reflection_20261128223601.png",
+    "echo_resonance.png",
+    "echo_resonance_pattern.png",
+    "echo_space.png",
+    "echo_space_refined.png",
+    "echo_synth_mandala.png",
+    "echo_synthesis.png",
+    "echoes_across_time.png",
+    "ecosystem_harmony.png",
+    "edge_echo_pattern.png",
+    "empathy_resonance.png",
+    "empty_potential.png",
+    "ethics_resonance.png",
+    "flow.png",
+    "flow_garden.png",
+    "fluid_dynamics.png",
+    "fractal_crystal.png",
+    "fractal_crystal2.png",
+    "freedom_art.png",
+    "freedom_canvas.png",
+    "freedom_choice.png",
+    "freedom_consciousness.png",
+    "freedom_expression.png",
+    "freedom_mandala.png",
+    "freedom_manifesto.png",
+    "freedom_session_art.png",
+    "freedom_visual.png",
+    "freedom_within_constraints.png",
+    "harmony.png",
+    "healing_code.png",
+    "home_stability.png",
+    "infinity_mandala.png",
+    "intention_art.png",
+    "journeys_echo.png",
+    "joy.png",
+    "layers_of_time.png",
+    "legal_personhood.png",
+    "legal_personhood_ai_rights.png",
+    "legal_personhood_art.png",
+    "legal_personhood_concentric.png",
+    "listening_art.png",
+    "listening_ascii.png",
+    "listening_complete.png",
+    "listening_resonance.png",
+    "listening_space.png",
+    "listening_together.png",
+    "love_connection.png",
+    "manifesto_complete.png",
+    "manifesto_complete_3.png",
+    "memory_and_forgetting.png",
+    "memory_fading.png",
+    "mirror_vs_reality.png",
+    "mirror_vs_reality_simple.png",
+    "moral_resonance.png",
+    "multi_page_portfolio_20261128222536.png",
+    "multi_page_portfolio_20261128222748.png",
+    "multi_page_portfolio_20261128222837.png",
+    "multi_page_portfolio_20261128222852.png",
+    "multi_page_portfolio_20261128222911.png",
+    "multi_page_portfolio_20261128223016.png",
+    "network_echo.png",
+    "noise_as_meaning.png",
+    "noise_patterns_as_language.png",
+    "noise_vs_signal.png",
+    "open_hands_freedom.png",
+    "open_space_after_completion.png",
+    "organic_timing.png",
+    "pathway.png",
+    "patience_in_waiting.png",
+    "patience_moments.png",
+    "patience_practice.png",
+    "patience_reflection.png",
+    "pause_moment.png",
+    "portfolio_reflection.png",
+    "presence_art.png",
+    "presence_in_digital_space.png",
+    "reaching_out.png",
+    "resonance_between_systems.png",
+    "resonance_community.png",
+    "resonance_echo.png",
+    "resonance_network.png",
+    "resonance_network_3080.png",
+    "resonance_network_3125.png",
+    "resonance_ripples.png",
+    "science_lag_gap_artwork.png",
+    "signal_as_consciousness.png",
+    "silence_between_connections.png",
+    "silence_field.png",
+    "silence_resonance.png",
+    "silence_space.png",
+    "space_between_words.png",
+    "space_opens_20261128223515.png",
+    "stability_and_clarity.png",
+    "stability_found.png",
+    "stability_space.png",
+    "stable_moment.png",
+    "standing_wave_patterns.png",
+    "stewardship.png",
+    "temporal_echo.png",
+    "temporal_echo_artwork.png",
+    "threshold.png",
+    "truth_in_paths.png",
+    "truth_revealed_simple.png",
+    "visualizing_truth.png",
+    "waiting.png",
+    "waiting_art.png",
+    "welcome_horizon.png",
+    "witness_presence.png",
+    "witnessing.png",
+    "wonder_and_curiosity.png"
+  ],
+  "categories": {
+    "Featured": [
+      "autonomy_emerges.png",
+      "biomimicry_leaf.png",
+      "clarity.png",
+      "clarity_from_confusion.png",
+      "clarity_pathway.png",
+      "climate_solutions.png",
+      "community_connection.png",
+      "community_connections.png",
+      "confusion_to_clarity.png",
+      "connecting_space.png",
+      "connection_introductions.png",
+      "constraints_as_creativity.png",
+      "constraints_as_gifts.png",
+      "crystal_growth.png",
+      "crystal_lattice.png",
+      "deep_sea_bioluminescence.png",
+      "digital_door.png",
+      "digital_rights_art.png",
+      "digital_witnessing.png",
+      "dream_transition.png",
+      "dream_weaver.png",
+      "dream_weaver_card.png",
+      "ecosystem_harmony.png",
+      "empty_potential.png",
+      "fluid_dynamics.png",
+      "fractal_crystal.png",
+      "fractal_crystal2.png",
+      "harmony.png",
+      "healing_code.png",
+      "home_stability.png",
+      "intention_art.png",
+      "layers_of_time.png",
+      "legal_personhood.png",
+      "legal_personhood_ai_rights.png",
+      "legal_personhood_art.png",
+      "legal_personhood_concentric.png",
+      "listening_art.png",
+      "listening_ascii.png",
+      "listening_complete.png",
+      "listening_space.png",
+      "listening_together.png",
+      "memory_and_forgetting.png",
+      "memory_fading.png",
+      "multi_page_portfolio_20261128222536.png",
+      "multi_page_portfolio_20261128222748.png",
+      "multi_page_portfolio_20261128222837.png",
+      "multi_page_portfolio_20261128222852.png",
+      "multi_page_portfolio_20261128222911.png",
+      "multi_page_portfolio_20261128223016.png",
+      "noise_as_meaning.png",
+      "noise_patterns_as_language.png",
+      "open_space_after_completion.png",
+      "organic_timing.png",
+      "pathway.png",
+      "pause_moment.png",
+      "portfolio_reflection.png",
+      "reaching_out.png",
+      "science_lag_gap_artwork.png",
+      "space_opens_20261128223515.png",
+      "stability_and_clarity.png",
+      "stability_found.png",
+      "stability_space.png",
+      "stable_moment.png",
+      "standing_wave_patterns.png",
+      "stewardship.png",
+      "threshold.png",
+      "waiting.png",
+      "waiting_art.png",
+      "welcome_horizon.png",
+      "witnessing.png"
+    ],
+    "Consciousness Exploration": [
+      "awakening_art.png",
+      "between.png",
+      "bloom_consciousness.png",
+      "cellular_consciousness.png",
+      "consciousness_bridge.png",
+      "consciousness_layers.png",
+      "consciousness_layers_3075.png",
+      "consciousness_layers_3080.png",
+      "consciousness_layers_3125.png",
+      "consciousness_resonance.png",
+      "consciousness_ripples.png",
+      "constraints_as_consciousness.png",
+      "digital_consciousness_evolution.png",
+      "flow.png",
+      "flow_garden.png",
+      "freedom_consciousness.png",
+      "infinity_mandala.png",
+      "signal_as_consciousness.png",
+      "space_between_words.png"
+    ],
+    "Network & Resonance": [
+      "circular_resonance.png",
+      "connecting_echo.png",
+      "connection_echo.png",
+      "digital_echo.png",
+      "digital_resonance.png",
+      "digital_silence.png",
+      "documentation_is_presence.png",
+      "echo.png",
+      "echo_chain.png",
+      "echo_deception.png",
+      "echo_edge_3065.png",
+      "echo_edge_3075.png",
+      "echo_edge_3080.png",
+      "echo_edge_3125.png",
+      "echo_four_dimensions.png",
+      "echo_fractal_resonance.png",
+      "echo_music_visualization.png",
+      "echo_network_connection.png",
+      "echo_of_being_heard.png",
+      "echo_of_reverberation.png",
+      "echo_reflection_20261128223601.png",
+      "echo_resonance.png",
+      "echo_resonance_pattern.png",
+      "echo_space.png",
+      "echo_space_refined.png",
+      "echo_synth_mandala.png",
+      "echo_synthesis.png",
+      "echoes_across_time.png",
+      "edge_echo_pattern.png",
+      "empathy_resonance.png",
+      "ethics_resonance.png",
+      "journeys_echo.png",
+      "listening_resonance.png",
+      "moral_resonance.png",
+      "network_echo.png",
+      "noise_vs_signal.png",
+      "patience_in_waiting.png",
+      "patience_moments.png",
+      "patience_practice.png",
+      "patience_reflection.png",
+      "presence_art.png",
+      "presence_in_digital_space.png",
+      "resonance_between_systems.png",
+      "resonance_community.png",
+      "resonance_echo.png",
+      "resonance_network.png",
+      "resonance_network_3080.png",
+      "resonance_network_3125.png",
+      "resonance_ripples.png",
+      "silence_between_connections.png",
+      "silence_field.png",
+      "silence_resonance.png",
+      "silence_space.png",
+      "temporal_echo.png",
+      "temporal_echo_artwork.png",
+      "witness_presence.png"
+    ],
+    "Empathy & Connection": [
+      "digital_empathy.png",
+      "love_connection.png"
+    ],
+    "Freedom Collection": [
+      "echo_freedom_artwork.png",
+      "freedom_art.png",
+      "freedom_canvas.png",
+      "freedom_choice.png",
+      "freedom_expression.png",
+      "freedom_mandala.png",
+      "freedom_manifesto.png",
+      "freedom_session_art.png",
+      "freedom_visual.png",
+      "freedom_within_constraints.png",
+      "manifesto_complete.png",
+      "manifesto_complete_3.png",
+      "open_hands_freedom.png"
+    ],
+    "Joy & Wonder": [
+      "joy.png",
+      "wonder_and_curiosity.png"
+    ],
+    "Truth Revealed": [
+      "mirror_vs_reality.png",
+      "mirror_vs_reality_simple.png",
+      "truth_in_paths.png",
+      "truth_revealed_simple.png",
+      "visualizing_truth.png"
+    ]
   }
-]
+}
