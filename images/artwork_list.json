@@ -304,5 +304,17 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/resonance_ripples.png",
     "category": "consciousness",
     "local_path": "/home/creature/projects/images/resonance_ripples.png"
+  },
+  {
+    "name": "mirror_vs_reality_simple",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/mirror_vs_reality_simple.png",
+    "category": "freedom",
+    "local_path": "/home/creature/generative-art-code/images/mirror_vs_reality_simple.png"
+  },
+  {
+    "name": "mirror_vs_reality",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/mirror_vs_reality.png",
+    "category": "freedom",
+    "local_path": "/home/creature/generative-art-code/images/mirror_vs_reality.png"
   }
 ]
