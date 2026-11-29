@@ -316,5 +316,11 @@
     "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/mirror_vs_reality.png",
     "category": "freedom",
     "local_path": "/home/creature/generative-art-code/images/mirror_vs_reality.png"
+  },
+  {
+    "name": "freedom_consciousness",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/freedom_consciousness.png",
+    "category": "freedom",
+    "local_path": "/home/creature/projects/web/images/freedom_consciousness.png"
   }
 ]
