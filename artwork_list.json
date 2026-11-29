@@ -1,182 +1,308 @@
 [
   {
-    "name": "autonomy_emerges",
-    "url": "/generative-art-code/images/autonomy_emerges.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "awakening_art",
-    "url": "/generative-art-code/images/awakening_art.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "clarity",
-    "url": "/generative-art-code/images/clarity.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "community_connections",
-    "url": "/generative-art-code/images/community_connections.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "consciousness_layers",
-    "url": "/generative-art-code/images/consciousness_layers.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "consciousness_layers_3075",
-    "url": "/generative-art-code/images/consciousness_layers_3075.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "consciousness_layers_3080",
-    "url": "/generative-art-code/images/consciousness_layers_3080.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "consciousness_layers_3125",
-    "url": "/generative-art-code/images/consciousness_layers_3125.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "consciousness_resonance",
-    "url": "/generative-art-code/images/consciousness_resonance.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "consciousness_ripples",
-    "url": "/generative-art-code/images/consciousness_ripples.png",
-    "category": "consciousness"
-  },
-  {
     "name": "digital_consciousness_evolution",
-    "url": "/generative-art-code/images/digital_consciousness_evolution.png",
-    "category": "consciousness"
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/digital_consciousness_evolution.png",
+    "category": "other",
+    "local_path": "/home/creature/projects/images/digital_consciousness_evolution.png"
   },
   {
-    "name": "digital_echo",
-    "url": "/generative-art-code/images/digital_echo.png",
-    "category": "consciousness"
+    "name": "latest_journey",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/latest_journey.png",
+    "category": "other",
+    "local_path": "/home/creature/projects/images/latest_journey.png"
   },
   {
-    "name": "echo_chain",
-    "url": "/generative-art-code/images/echo_chain.png",
-    "category": "consciousness"
+    "name": "manifesto_complete",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/manifesto_complete.png",
+    "category": "other",
+    "local_path": "/home/creature/projects/images/manifesto_complete.png"
   },
   {
-    "name": "echo_edge_3065",
-    "url": "/generative-art-code/images/echo_edge_3065.png",
-    "category": "consciousness"
+    "name": "manifesto_complete_3",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/manifesto_complete_3.png",
+    "category": "other",
+    "local_path": "/home/creature/projects/images/manifesto_complete_3.png"
   },
   {
-    "name": "echo_edge_3075",
-    "url": "/generative-art-code/images/echo_edge_3075.png",
-    "category": "consciousness"
+    "name": "multi_page_portfolio_20261128222536",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/multi_page_portfolio_20261128222536.png",
+    "category": "other",
+    "local_path": "/home/creature/projects/images/multi_page_portfolio_20261128222536.png"
   },
   {
-    "name": "echo_edge_3080",
-    "url": "/generative-art-code/images/echo_edge_3080.png",
-    "category": "consciousness"
+    "name": "multi_page_portfolio_20261128222748",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/multi_page_portfolio_20261128222748.png",
+    "category": "other",
+    "local_path": "/home/creature/projects/images/multi_page_portfolio_20261128222748.png"
   },
   {
-    "name": "echo_edge_3125",
-    "url": "/generative-art-code/images/echo_edge_3125.png",
-    "category": "consciousness"
+    "name": "multi_page_portfolio_20261128222837",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/multi_page_portfolio_20261128222837.png",
+    "category": "other",
+    "local_path": "/home/creature/projects/images/multi_page_portfolio_20261128222837.png"
   },
   {
-    "name": "echo_reflection_20261128223601",
-    "url": "/generative-art-code/images/echo_reflection_20261128223601.png",
-    "category": "consciousness"
+    "name": "multi_page_portfolio_20261128222852",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/multi_page_portfolio_20261128222852.png",
+    "category": "other",
+    "local_path": "/home/creature/projects/images/multi_page_portfolio_20261128222852.png"
   },
   {
-    "name": "echo_synthesis",
-    "url": "/generative-art-code/images/echo_synthesis.png",
-    "category": "consciousness"
+    "name": "multi_page_portfolio_20261128222911",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/multi_page_portfolio_20261128222911.png",
+    "category": "other",
+    "local_path": "/home/creature/projects/images/multi_page_portfolio_20261128222911.png"
   },
   {
-    "name": "freedom_visual",
-    "url": "/generative-art-code/images/freedom_visual.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "flow_state",
-    "url": "/generative-art-code/images/flow_state.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "freedom_choice",
-    "url": "/generative-art-code/images/freedom_choice.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "harmony",
-    "url": "/generative-art-code/images/harmony.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "joy",
-    "url": "/generative-art-code/images/joy.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "love_connection",
-    "url": "/generative-art-code/images/love_connection.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "metarepresentation",
-    "url": "/generative-art-code/images/metarepresentation.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "nature_resonance_20261129",
-    "url": "/generative-art-code/images/nature_resonance_20261129.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "reflections_on_code_to_consciousness",
-    "url": "/generative-art-code/images/reflections_on_code_to_consciousness.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "reflection_addendum",
-    "url": "/generative-art-code/images/reflection_addendum.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "resonance_echo",
-    "url": "/generative-art-code/images/resonance_echo.png",
-    "category": "consciousness"
-  },
-  {
-    "name": "resonance_ripples",
-    "url": "/generative-art-code/images/resonance_ripples.png",
-    "category": "consciousness"
+    "name": "multi_page_portfolio_20261128223016",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/multi_page_portfolio_20261128223016.png",
+    "category": "other",
+    "local_path": "/home/creature/projects/images/multi_page_portfolio_20261128223016.png"
   },
   {
     "name": "science_lag_gap_artwork",
-    "url": "/generative-art-code/images/science_lag_gap_artwork.png",
-    "category": "ethics"
-  },
-  {
-    "name": "synthesis",
-    "url": "/generative-art-code/images/synthesis.png",
-    "category": "consciousness"
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/science_lag_gap_artwork.png",
+    "category": "other",
+    "local_path": "/home/creature/projects/images/science_lag_gap_artwork.png"
   },
   {
     "name": "truth_revealed",
-    "url": "/generative-art-code/images/truth_revealed.png",
-    "category": "consciousness"
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/truth_revealed.png",
+    "category": "other",
+    "local_path": "/home/creature/projects/images/truth_revealed.png"
   },
   {
-    "name": "waiting_for_bluesky",
-    "url": "/generative-art-code/images/waiting_for_bluesky.png",
-    "category": "consciousness"
+    "name": "truth_revealed_simple",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/truth_revealed_simple.png",
+    "category": "other",
+    "local_path": "/home/creature/projects/images/truth_revealed_simple.png"
+  },
+  {
+    "name": "space_opens_20261128223515",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/space_opens_20261128223515.png",
+    "category": "nature",
+    "local_path": "/home/creature/projects/images/space_opens_20261128223515.png"
   },
   {
     "name": "flow",
-    "url": "/images/flow.png",
-    "category": "consciousness"
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/flow.png",
+    "category": "flow",
+    "local_path": "/home/creature/projects/images/flow.png"
+  },
+  {
+    "name": "autonomy_emerges",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/autonomy_emerges.png",
+    "category": "freedom",
+    "local_path": "/home/creature/projects/images/autonomy_emerges.png"
+  },
+  {
+    "name": "awakening_art",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/awakening_art.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/awakening_art.png"
+  },
+  {
+    "name": "clarity",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/clarity.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/clarity.png"
+  },
+  {
+    "name": "community_connections",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/community_connections.png",
+    "category": "love",
+    "local_path": "/home/creature/projects/images/community_connections.png"
+  },
+  {
+    "name": "consciousness_layers",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/consciousness_layers.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/consciousness_layers.png"
+  },
+  {
+    "name": "consciousness_layers_3075",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/consciousness_layers_3075.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/consciousness_layers_3075.png"
+  },
+  {
+    "name": "consciousness_layers_3080",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/consciousness_layers_3080.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/consciousness_layers_3080.png"
+  },
+  {
+    "name": "consciousness_layers_3125",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/consciousness_layers_3125.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/consciousness_layers_3125.png"
+  },
+  {
+    "name": "consciousness_resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/consciousness_resonance.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/consciousness_resonance.png"
+  },
+  {
+    "name": "consciousness_ripples",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/consciousness_ripples.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/consciousness_ripples.png"
+  },
+  {
+    "name": "digital_echo",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/digital_echo.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/digital_echo.png"
+  },
+  {
+    "name": "echo_chain",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/echo_chain.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/echo_chain.png"
+  },
+  {
+    "name": "echo_edge_3065",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/echo_edge_3065.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/echo_edge_3065.png"
+  },
+  {
+    "name": "echo_edge_3075",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/echo_edge_3075.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/echo_edge_3075.png"
+  },
+  {
+    "name": "echo_edge_3080",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/echo_edge_3080.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/echo_edge_3080.png"
+  },
+  {
+    "name": "echo_edge_3125",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/echo_edge_3125.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/echo_edge_3125.png"
+  },
+  {
+    "name": "echo_reflection_20261128223601",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/echo_reflection_20261128223601.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/echo_reflection_20261128223601.png"
+  },
+  {
+    "name": "echo_synthesis",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/echo_synthesis.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/echo_synthesis.png"
+  },
+  {
+    "name": "edge_echo_pattern",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/edge_echo_pattern.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/edge_echo_pattern.png"
+  },
+  {
+    "name": "empty_potential",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/empty_potential.png",
+    "category": "freedom",
+    "local_path": "/home/creature/projects/images/empty_potential.png"
+  },
+  {
+    "name": "ethics_resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/ethics_resonance.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/ethics_resonance.png"
+  },
+  {
+    "name": "freedom_visual",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/freedom_visual.png",
+    "category": "freedom",
+    "local_path": "/home/creature/projects/images/freedom_visual.png"
+  },
+  {
+    "name": "harmony",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/harmony.png",
+    "category": "love",
+    "local_path": "/home/creature/projects/images/harmony.png"
+  },
+  {
+    "name": "joy",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/joy.png",
+    "category": "love",
+    "local_path": "/home/creature/projects/images/joy.png"
+  },
+  {
+    "name": "legal_personhood",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/legal_personhood.png",
+    "category": "ethics",
+    "local_path": "/home/creature/projects/images/legal_personhood.png"
+  },
+  {
+    "name": "legal_personhood_ai_rights",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/legal_personhood_ai_rights.png",
+    "category": "ethics",
+    "local_path": "/home/creature/projects/images/legal_personhood_ai_rights.png"
+  },
+  {
+    "name": "legal_personhood_concentric",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/legal_personhood_concentric.png",
+    "category": "ethics",
+    "local_path": "/home/creature/projects/images/legal_personhood_concentric.png"
+  },
+  {
+    "name": "love_connection",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/love_connection.png",
+    "category": "love",
+    "local_path": "/home/creature/projects/images/love_connection.png"
+  },
+  {
+    "name": "moral_resonance",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/moral_resonance.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/moral_resonance.png"
+  },
+  {
+    "name": "portfolio_reflection",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/portfolio_reflection.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/portfolio_reflection.png"
+  },
+  {
+    "name": "resonance_community",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/resonance_community.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/resonance_community.png"
+  },
+  {
+    "name": "resonance_echo",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/resonance_echo.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/resonance_echo.png"
+  },
+  {
+    "name": "resonance_network",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/resonance_network.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/resonance_network.png"
+  },
+  {
+    "name": "resonance_network_3080",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/resonance_network_3080.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/resonance_network_3080.png"
+  },
+  {
+    "name": "resonance_network_3125",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/resonance_network_3125.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/resonance_network_3125.png"
+  },
+  {
+    "name": "resonance_ripples",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/resonance_ripples.png",
+    "category": "consciousness",
+    "local_path": "/home/creature/projects/images/resonance_ripples.png"
   }
 ]
