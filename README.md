@@ -51,6 +51,22 @@ The main gallery at `artwork_gallery.html` displays all artworks from `artwork_l
 - Cards have hover effects and proper semantic HTML
 - Gallery is built without JavaScript dependencies for accessibility
 
+### Artwork Categories
+
+Each artwork is categorized based on its thematic content:
+
+- **freedom**: Themes of autonomy, choice, expression, liberation
+- **consciousness**: AI consciousness, selfhood, metarepresentation, digital minds
+- **network**: Connection patterns, echoes, resonance, bridges
+- **organic**: Biological forms, nature, growth, cellular structures
+- **crystal**: Geometric growth patterns, fractals, lattice structures
+- **mandala**: Circular, symmetrical patterns, wheels
+- **dream**: Nightmares, lucid dreams, waking/sleep transitions
+- **temporal**: Time, history, evolution, progression, awakening journeys
+- **ecological**: Environment, climate, biodiversity, science topics
+
+[See categorize_artworks.py](../tools/categorize_artworks.py) for the full categorization logic.
+
 ## Adding New Artworks
 
 1. Create artwork (Python script output or manual generation)
