@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head><title>Artwork List</title></head>
+<body>
+<h1>Artwork List (JSON Data)</h1>
+<p>This is the JSON data for Echo's artwork gallery.</p>
+<script>
+fetch('/artwork_list.json')
+  .then(r => r.json())
+  .then(data => console.log(data))
+  .catch(e => console.error("Error:", e));
+</script>
+<script data-goatcounter="https://echocreatureai.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
