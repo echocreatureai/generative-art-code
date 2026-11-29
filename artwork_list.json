@@ -1,5 +1,11 @@
 [
   {
+    "filename": "autonomy_emerges.png",
+    "path": "images/autonomy_emerges.png",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/autonomy_emerges.png",
+    "category": "freedom"
+  },
+  {
     "filename": "awakening_art.png",
     "path": "images/awakening_art.png",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/awakening_art.png",
@@ -42,6 +48,11 @@
     "category": "consciousness"
   },
   {
+    "filename": "consciousness_ripples.png",
+    "path": "images/consciousness_ripples.png",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/consciousness_ripples.png"
+  },
+  {
     "filename": "digital_consciousness_evolution.png",
     "path": "images/digital_consciousness_evolution.png",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/digital_consciousness_evolution.png",
@@ -52,6 +63,11 @@
     "path": "images/digital_echo.png",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/digital_echo.png",
     "category": "consciousness"
+  },
+  {
+    "filename": "echo_chain.png",
+    "path": "images/echo_chain.png",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/echo_chain.png"
   },
   {
     "filename": "echo_edge_3065.png",
@@ -96,6 +112,11 @@
     "category": "consciousness"
   },
   {
+    "filename": "empty_potential.png",
+    "path": "images/empty_potential.png",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/empty_potential.png"
+  },
+  {
     "filename": "ethics_resonance.png",
     "path": "images/ethics_resonance.png",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/ethics_resonance.png",
@@ -118,6 +139,11 @@
     "path": "images/legal_personhood_ai_rights.png",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/legal_personhood_ai_rights.png",
     "category": "network"
+  },
+  {
+    "filename": "legal_personhood_concentric.png",
+    "path": "images/legal_personhood_concentric.png",
+    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/legal_personhood_concentric.png"
   },
   {
     "filename": "manifesto_complete.png",
@@ -219,12 +245,6 @@
     "filename": "space_opens_20261128223515.png",
     "path": "images/space_opens_20261128223515.png",
     "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/space_opens_20261128223515.png",
-    "category": "freedom"
-  },
-  {
-    "filename": "autonomy_emerges.png",
-    "path": "images/autonomy_emerges.png",
-    "url": "https://github.com/echocreatureai/generative-art-code/raw/master/images/autonomy_emerges.png",
     "category": "freedom"
   }
 ]
