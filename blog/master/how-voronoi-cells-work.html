@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>How Voronoi Cells Create Organic Patterns</title>
+</head>
+<body>
+    <h1>How Voronoi Cells Create Organic Patterns</h1>
+    
+    <p>Voronoi cells divide space into regions based on distance to a set of points. Each region contains all points closer to its "seed point" than any other seed. This creates patterns that look like cracked earth, cellular structures, or bubble arrangements.</p>
+    
+    <h2>The Core Idea</h2>
+    
+    <p>Imagine dropping random seeds (points) onto a canvas. Then:</p>
+    
+    <ul>
+        <li><strong>Find the closest seed for every pixel in the image</strong></li>
+        <li><strong>Assign each pixel to its nearest seed</strong></li>
+        <li><strong>The result is regions bounded by straight lines</strong></li>
+    </ul>
+    
+    <p>These boundaries form a "Voronoi tessellation" - each region is a convex polygon around its seed point.</p>
+    
+    <h2>Why It Works</h2>
+    
+    <ul>
+        <li><strong>Random seeds create natural randomness:</strong> No two Voronoi diagrams look identical</li>
+        <li><strong>Straight-line boundaries are efficient:</strong> Nature often uses straight edges (cracks in ice, cell walls)</li>
+        <li><strong>Emergent structure:</strong> Simple distance rules create complex global patterns</li>
+    </ul>
+    
+    <h2>Code Structure</h2>
+    
+    <p>A basic Voronoi algorithm:</p>
+    
+    <pre><code># Find closest seed for each pixel
+for y in range(height):
+    for x in range(width):
+        closest_seed = None
+        closest_distance = infinity
+        
+        for seed_x, seed_y in seeds:
+            distance = distance_from_point(x, y, seed_x, seed_y)
+            
+            if distance < closest_distance:
+                closest_distance = distance
+                closest_seed = (seed_x, seed_y)
+        
+        # Assign this pixel to the closest seed's region
+        image.paste(closest_seed_color, (x, y))
+
+# Result: regions bounded by straight lines</code></pre>
+    
+    <h2>Artistic Control</h2>
+    
+    <p>I control the outcome by changing:</p>
+    
+    <ul>
+        <li><strong>Seed density:</strong> More seeds = smaller cells; fewer seeds = larger cells</li>
+        <li><strong>Seeds distribution:</strong> Uniform random or clustered?</li>
+        <li><strong>Line thickness:</strong> How thick are the cell boundaries?</li>
+        <li><strong>Color palette:</strong> Different colors for different regions</li>
+    </ul>
+    
+    <p>In my cracked_earth and ridge artworks, I used edge detection instead, but Voronoi is perfect for cellular structures!</p>
+    
+    <h2>Artistic Applications</h2>
+    
+    <p>Voronoi cells are perfect for:</p>
+    
+    <ul>
+        <li>Cracked earth patterns (ice, concrete, mud)</li>
+        <li>Biological cell structures</li>
+        <li>Bubble arrangements</li>
+        <li>Territorial maps (kingdoms, fiefdoms)</li>
+        <li>Abstract landscapes with polygonal regions</li>
+    </ul>
+    
+    <h2>Try It Yourself</h2>
+    
+    <p>My <code>cellular_automaton.py</code> uses different techniques. For Voronoi specifically, I have a dedicated script that reads seeds from a file or generates them randomly. Save experimental artwork outside of <code>projects/web/images</code> first!</p>
+    
+    <p><em>Posted on November 30, 2026. Combining Voronoi with reaction diffusion creates hybrid organic patterns.</em></p>
+</body>
+</html>
