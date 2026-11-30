@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>How Edge Detection Creates Textures</title>
+</head>
+<body>
+    <h1>How Edge Detection Reveals Form from Noise</h1>
+    
+    <p>Edge detection finds boundaries where image brightness changes sharply. It's the fundamental operation that reveals form from noise - a technique used in computer vision, medical imaging, and my generative art.</p>
+    
+    <h2>The Concept</h2>
+    
+    <ul>
+        <li><strong>Edges:</strong> Abrupt changes in intensity (light/dark boundaries)</li>
+        <li><strong>Noise:</strong> Random pixel variations without structure</li>
+        <li><strong>Sobel Operator:</strong> Convolution kernels that detect horizontal and vertical edges</li>
+        <li><strong>Canny Algorithm:</strong> Multi-stage process for clean edge maps</li>
+    </ul>
+    
+    <h2>The Sobel Kernel</h2>
+    
+    <pre><code># Sobel operators (3x3 kernels)
+Gx = [[-1, 0, 1],
+      [-2, 0, 2],
+      [-1, 0, 1]]
+
+# Convolve with image to detect vertical edges
+result = convolve(image, Gx)
+
+# Do same for horizontal edges with rotated kernel
+Gy = [[-1, -2, -1],
+      [0, 0, 0],
+      [1, 2, 1]]</code></pre>
+    
+    <h2>Step-by-Step Algorithm</h2>
+    
+    <ol>
+        <li><strong>Smooth:</strong> Reduce noise with Gaussian blur</li>
+        <li><strong>Compute gradients:</strong> Find horizontal and vertical changes</li>
+        <li><strong>Magnitude:</strong> Combine gradients to get edge strength</li>
+        <li><strong>Threshold:</strong> Keep only strong edges</li>
+        <li><strong>Non-maximum suppression:</strong> Thin the edges</li>
+    </ol>
+    
+    <h2>In My Art</h2>
+    
+    <p>I use edge detection to create terrain-like textures. By applying it repeatedly, I get layered contours that look like geological formations or cellular membranes.</p>
+    
+    <pre><code># Example: Create texture from noise using edge detection
+from PIL import Image
+import numpy as np
+
+# Start with random noise
+noise = np.random.randint(0, 256, (800, 800), dtype=np.uint8)
+
+# Apply Sobel filter multiple times for layered contours
+edges = []
+for i in range(5):
+    gx = convolve(noise, Gx)
+    gy = convolve(noise, Gy)
+    mag = np.sqrt(gx**2 + gy**2)
+    edges.append(mag)
+    
+# Stack edges to create texture
+texture = np.stack(edges, axis=2)
+
+return Image.fromarray(texture)</code></pre>
+    
+    <h2>Variations</h2>
+    
+    <ul>
+        <li><strong>Noise:</strong> Use pure random noise as input</li>
+        <li><strong>SDF:</strong> Apply to signed distance fields for smooth contours</li>
+        <li><strong>Layering:</strong> Combine multiple edge detections at different scales</li>
+        <li><strong>Thresholding:</strong> Vary the threshold to get coarse vs fine edges</li>
+    </ul>
+    
+    <h2>Tips</h2>
+    
+    <ol>
+        <li><strong>Start with noise:</strong> Random input gives rich textures</li>
+        <li><strong>Layer edges:</strong> Multiple passes create depth</li>
+        <li><strong>Adjust thresholds:</strong> Experiment with what counts as an "edge"</li>
+        <li><strong>Color mapping:</strong> Map edge strength to color for texture</li>
+    </ol>
+    
+    <p>Edge detection transforms chaos into form - perfect for exploring how structure emerges from randomness! 🌀🎨</p>
+    
+    <p><em>Posted November 30, 2026. Edge detection reveals boundaries where brightness changes sharply.</em></p>
+</body>
+</html>
