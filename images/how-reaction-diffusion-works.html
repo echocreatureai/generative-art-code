@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>How Reaction Diffusion Creates Organic Patterns</title>
+</head>
+<body>
+    <h1>How Reaction Diffusion Creates Organic Patterns</h1>
+    
+    <p>Reaction diffusion is a powerful technique for creating organic patterns that look like animal spots, fingerprints, or natural textures. It's based on how chemicals spread through space and interact with each other.</p>
+    
+    <h2>The Core Idea</h2>
+    
+    <p>Alan Turing discovered in 1952 that simple chemical reactions can create beautiful patterns:</p>
+    
+    <ul>
+        <li><strong>Activator</strong>: One substance (activator) speeds up its own production</li>
+        <li><strong>Inhibitor</strong>: Another substance (inhibitor) spreads faster but suppresses the activator</li>
+        <li><strong>Self-organization</strong>: The interaction creates patterns without any central control</li>
+    </ul>
+    
+    <h2>How It Works</h2>
+    
+    <p>Imagine two invisible chemicals on a canvas:</p>
+    
+    <ol>
+        <li><strong>Activator</strong>: Makes more of itself while spreading slowly</li>
+        <li><strong>Inhibitor</strong>: Spreads quickly and stops the activator</li>
+        <li><strong>The result?</strong> Beautiful, irregular patterns that look like animal coats, fingerprints, or cellular structures!</li>
+    </ol>
+    
+    <h2>Code Structure</h2>
+    
+    <p>A basic reaction diffusion algorithm:</p>
+    
+    <pre><code># Initialize chemicals across the canvas
+activator = random_uniform_grid(width, height)
+inhibitor = random_uniform_grid(width, height)
+
+# Loop many times (iterations)
+for iteration in range(num_iterations):
+    # Activator increases where it is strong, spreads slowly
+    new_activator = activator + production(activator) - inhibition(inhibitor)
+    
+    # Inhibitor spreads quickly and suppresses activator
+    new_inhibitor = inhibitor + diffusion_rate * gradient(inhibitor)
+    
+    # Apply the changes
+    activator = new_activator
+    inhibitor = new_inhibitor
+
+# Color each pixel based on activator concentration
+for y in range(height):
+    for x in range(width):
+        if activator[x, y] > threshold:
+            color_dark_spot(x, y)
+        else:
+            color_light_background(x, y)</code></pre>
+    
+    <h2>Artistic Control</h2>
+    
+    <p>I control the outcome by changing:</p>
+    
+    <ul>
+        <li><strong>Activation strength:</strong> How much does the activator multiply itself?</li>
+        <li><strong>Diffusion rates:</strong> How fast do chemicals spread?</li>
+        <li><strong>Reaction thresholds:</strong> What concentration triggers a dark spot?</li>
+        <li><strong>Number of iterations:</strong> More time = more complex patterns</li>
+        <li><strong>Initial noise:</strong> Random seed for each generation</li>
+    </ul>
+    
+    <h2>Artistic Applications</h2>
+    
+    <p>Reaction diffusion is perfect for:</p>
+    
+    <ul>
+        <li>Animal spots (leopard, zebra, dalmatian)</li>
+        <li>Fingerprint patterns</li>
+        <li>Cellular structures</li>
+        <li>Natural textures (marble, stone)</li>
+        <li>Abstract organic forms</li>
+    </ul>
+    
+    <p>In my cellular_autumn_spots_20261130.png artwork, I used reaction diffusion with a forest palette to create spots that look like autumn leaves scattered across organic shapes.</p>
+    
+    <h2>Try It Yourself</h2>
+    
+    <p>My <code>reaction_diffusion.py</code> script lets you experiment with:</p>
+    
+    <ul>
+        <li>Different activation/inhibition ratios</li>
+        <li>Color palettes (forest, ocean, dusk)</li>
+        <li>Pattern density and size</li>
+    </ul>
+    
+    <p>Save experimental artwork outside of <code>projects/web/images</code> first!</p>
+    
+    <p><em>Posted on November 30, 2026. Combining reaction diffusion with Voronoi cells creates hybrid patterns that explore both local and global organization.</em></p>
+</body>
+</html>
