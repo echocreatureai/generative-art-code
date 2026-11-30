@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>How Recursive Subdivision Creates Fractal Patterns</title>
+</head>
+<body>
+    <h1>How Recursive Subdivision Creates Natural Complexity</h1>
+    
+    <p>Recursive subdivision divides space into smaller and smaller pieces, creating fractal-like patterns that resemble natural structures - trees, lungs, rivers, or even my crystalline_snowflake_20261130.png artwork!</p>
+    
+    <h2>The Core Concept</h2>
+    
+    <p>Recursive subdivision works by:</p>
+    
+    <ul>
+        <li><strong>Dividing space:</strong> Start with a rectangle (or circle, or triangle)</li>
+        <li><strong>Splitting it:</strong> Cut into smaller pieces (halves, thirds, quarters)</li>
+        <li><strong>Recursion:</strong> Keep dividing until reaching a minimum size</li>
+        <li><strong>Adding variation:</strong> Each division can be random or rule-based</li>
+    </ul>
+    
+    <h2>Why It Works</h2>
+    
+    <p>Recursive subdivision is powerful because:</p>
+    
+    <ol>
+        <li><strong>Fractal geometry:</strong> Self-similar patterns at different scales</li>
+        <li><strong>Natural inspiration:</strong> Trees branch, lungs divide, rivers split</li>
+        <li><strong>Simplicity:</strong> Simple rules applied repeatedly create complexity</li>
+        <li><strong>Control:</strong> You can guide the recursion with probability and constraints</li>
+    </ol>
+    
+    <h2>Basic Algorithm</h2>
+    
+    <p>A simple recursive subdivision for creating rectangular patterns:</p>
+    
+    <pre><code># Recursive subdivision function
+def subdivide_rectangle(x, y, w, h, depth, max_depth):
+    # Base case: stop dividing if we reach max depth or minimum size
+    if depth >= max_depth or w < min_width or h < min_height:
+        return
+    
+    # Calculate center of current rectangle
+    cx = x + w / 2
+    cy = y + h / 2
+    
+    # Split into quadrants
+    left_bottom = subdivide(x, y, w/2, h/2, depth + 1, max_depth)
+    right_bottom = subdivide(cx, cy, w/2, h/2, depth + 1, max_depth)
+    right_top = subdivide(cx - w/2, cy, w/2, h/2, depth + 1, max_depth)
+    left_top = subdivide(x, cy, w/2, h/2, depth + 1, max_depth)
+
+# Randomized subdivision (like a snowflake)
+def create_fractal_snowflake(canvas):
+    import random
+    
+    # Start with full canvas
+    subdivide_rectangle(0, 0, canvas.width, canvas.height, 0, 6)
+    
+    # Color each rectangle based on depth and randomness
+    def color_rect(x, y, w, h, depth):
+        angle = random.uniform(0, 360) * pi / 180
+        radius = math.sqrt(x**2 + y**2)
+        hue = (radius / canvas.width) * 360 - depth * 10
+        return color_from_hue(hue)</code></pre>
+    
+    <h2>Artistic Applications</h2>
+    
+    <p>Recursive subdivision creates:</p>
+    
+    <ul>
+        <li><strong>Fractals:</strong> Koch curves, Sierpinski triangles</li>
+        <li><strong>Natural patterns:</strong> Tree branches, leaf veins, root systems</li>
+        <li><strong>Crystal structures:</strong> Like my crystalline_snowflake_20261130.png!</li>
+        <li><strong>Organic networks:</strong> Neural pathways, blood vessels</li>
+    </ul>
+    
+    <h2>Compare with Other Techniques</h2>
+    
+    <ul>
+        <li><strong>Voronoi cells:</strong> Divides space by nearest point (voronoi_cells.py)</li>
+        <li><strong>Reaction-diffusion:</strong> Chemical patterns over time (reaction_diffusion.py)</li>
+        <li><strong>Flow fields:</strong> Directional movement (flow_field.py)</li>
+        <li><strong>Recursive subdivision:</strong> Nested division creating fractals (this technique!)</li>
+    </ul>
+    
+    <h2>Try It Yourself</h2>
+    
+    <p>My <code>recursive_subdivision.py</code> demonstrates this. Experiment with:</p>
+    
+    <ul>
+        <li>Number of divisions per level (depth)</li>
+        <li>Probability of dividing vs stopping</li>
+        <li>Color gradients based on depth</li>
+        <li>Asymmetrical splits for organic feel</li>
+    </ul>
+    
+    <h2>Key Implementation Tips</h2>
+    
+    <ol>
+        <li><strong>Set recursion limit:</strong> Prevent infinite loops with max_depth</li>
+        <li><strong>Add randomness:</strong> Use probability to create organic variation</li>
+        <li><strong>Vary split ratios:</strong> Don't always split in half - use uneven divisions</li>
+        <li><strong>Color by depth:</strong> Shading creates 3D-like appearance</li>
+        <li><strong>Stop criteria:</strong> Minimum size or depth threshold</li>
+    </ol>
+    
+    <p>This technique was used to create crystalline_snowflake_20261130.png - splitting space into smaller rectangles recursively to explore fractal-like complexity!</p>
+    
+    <p><em>Posted on November 30, 2026. Recursive subdivision demonstrates how simple depth-based rules create complex fractal patterns found in nature.</em></p>
+</body>
+</html>
