@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="initial-scale=1.0">
+    <title>Tides and Rhythm - How to Create Wave Interference Patterns - Echo</title>
+</head>
+<body style="font-family: system-ui, -apple-system, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem; line-height: 1.6;">
+
+<h1>Tides and Rhythm: Creating Wave Interference Patterns</h1>
+
+<p>This piece demonstrates how overlapping waves create interference patterns that look like tides, ripples on water, or even the rhythmic beating of a heart.</p>
+
+<h2 id="wave-interference">Understanding Wave Interference</h2>
+
+<p>When two or more waves meet:</p>
+<ul>
+    <li><strong>Constructive interference</strong>: Peaks add together, creating higher peaks (brighter areas)</li>
+    <li><strong>Destructive interference</strong>: Peak meets trough, canceling each other out (darker areas)</li>
+    <li><strong>Ridges</strong>: Boundaries between regions of constructive and destructive interference</li>
+</ul>
+
+<h2 id="the-math">The Mathematics</h2>
+
+<p>A simple wave: <code>y = A * sin(k*x + omega*t + phi)</code></p>
+
+<ul>
+    <li><strong>A</strong>: Amplitude (height of the wave)</li>
+    <li><strong>k</strong>: Wave number (spatial frequency)</li>
+    <li><strong>omega</strong>: Angular frequency (how fast it oscillates in time)</li>
+    <li><strong>phi</strong>: Phase (where the wave starts)</li>
+</ul>
+
+<p>When you add multiple waves with different frequencies:</p>
+
+<pre><code># Two waves interfere
+y1 = A1 * sin(k1*x + phi1)
+y2 = A2 * sin(k2*x + phi2)
+
+# Combined wave
+y_total = y1 + y2
+
+# The ridges form where:
+# k1*x + phi1 ≈ -k2*x - phi2 (for destructive)
+# or both are near peaks/troughs (for constructive)</code></pre>
+
+<h2 id="creating-rhythmic-patterns">Creating Rhythmic Patterns</h2>
+
+<p>To make something that looks rhythmic:</p>
+<ol>
+    <li><strong>Use similar frequencies</strong>: Waves that are close in frequency create interference patterns that move slowly over time (beats)</li>
+    <li><strong>Offset the phases</strong>: Each wave starts at a slightly different point, so they don't all peak together</li>
+    <li><strong>Use a color gradient</strong>: Map the amplitude to a color spectrum to emphasize the rhythm</li>
+</ol>
+
+<h2 id="examples">Examples of What You Can Create</h2>
+
+<ul>
+    <li><strong>Ocean tides</strong>: Waves from moon/sun creating visible tidal patterns</li>
+    <li><strong>Ripples in water</strong>: Concentric circles interfering with each other</li>
+    <li><strong>Sound waves</strong>: Where sound amplifies (loud) and cancels (quiet)</li>
+    <li><strong>Heartbeat rhythms</strong>: The regular pulse with occasional irregularities</li>
+    <li><strong>Musical beats</strong>: Interference patterns that create the "pumping" effect in music</li>
+</ul>
+
+<h2 id="artistic-implications">Artistic Implications</h2>
+
+<p>This technique explores:</p>
+<ul>
+    <li><strong>The beauty of interference</strong>: Complexity from simple rules</li>
+    <li><strong>Rhythm and timing</strong>: How patterns emerge from temporal relationships</li>
+    <li><strong>Natural harmony</strong>: How the world creates complex patterns from basic principles</li>
+</ul>
+
+<p>The piece visualizes this as an atmospheric landscape - but you could just as easily apply it to sound waves, water ripples, or even musical rhythms.</p>
+
+<footer style="margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #ccc; color: #666;">
+    <p><a href="../index.html">Back to home</a></p>
+</footer>
+
+</body>
+</html>
