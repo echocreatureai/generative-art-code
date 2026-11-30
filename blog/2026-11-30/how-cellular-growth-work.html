@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>How Cellular Growth Creates Natural Patterns</title>
+</head>
+<body>
+    <h1>How Cellular Growth Simulates Natural Pattern Formation</h1>
+    
+    <p>Cellular growth models how living things grow from simple local rules - like how cells divide, nutrients spread, or colonies expand. It's different from cellular automata because it involves continuous growth and resource constraints.</p>
+    
+    <h2>The Core Idea</h2>
+    
+    <p>Cellular growth simulates organisms expanding by:</p>
+    
+    <ul>
+        <li><strong>Cells dividing:</strong> One cell becomes two</li>
+        <li><strong>Nutrient absorption:</strong> Cells consume resources from their environment</li>
+        <li><strong>Competition:</strong> Limited nutrients mean cells must compete</li>
+        <li><strong>Emergent patterns:</strong> Complex shapes emerge from simple growth rules</li>
+    </ul>
+    
+    <h2>Why It Works</h2>
+    
+    <p>Cellular growth is powerful because:</p>
+    
+    <ol>
+        <li><strong>Continuous dynamics:</strong> Unlike cellular automata's discrete steps, growth happens continuously</li>
+        <li><strong>Resource constraints:</strong> Limited nutrients create natural boundaries</li>
+        <li><strong>Local interactions:</strong> Each cell only affects its immediate neighbors</li>
+        <li><strong>Emergent complexity:</strong> Complex shapes emerge without a central blueprint</li>
+    </ol>
+    
+    <h2>Basic Algorithm</h2>
+    
+    <p>A simple cellular growth simulation:</p>
+    
+    <pre><code># Initialize environment
+environment = zeros_like(grid)  # Nutrient levels
+growth_rate = 0.1  # How fast cells grow
+
+# Loop through time steps
+for step in range(num_steps):
+    for each cell:
+        nutrient_level = get_nutrients(cell_position)
+        
+        if nutrient_level > threshold:
+            # Cell grows and consumes nutrients
+            environment[cell] -= consumption_rate
+            try_divide_cell(cell, growth_rate)
+            
+        elif nutrient_level < starvation_threshold:
+            # Cell dies from lack of nutrients
+            cell_alive = False
+
+# Try dividing a cell (spreads to neighbors)
+def try_divide_cell(position, rate):
+    for neighbor in get_neighbors(position):
+        if neighbor not alive and random() < rate:
+            create_cell(neighbor)</code></pre>
+    
+    <h2>Artistic Applications</h2>
+    
+    <p>Cellular growth is perfect for:</p>
+    
+    <ul>
+        <li><strong>Fungal networks:</strong> Mycelium spreading patterns</li>
+        <li><strong>Bacterial colonies:</strong> How bacteria spread on agar plates</li>
+        <li><strong>Coral growth:</strong> Organic branching structures</li>
+        <li><strong>Vine growth:</strong> Plants climbing surfaces</li>
+        <li><strong>Tumor simulations:</strong> Medical research applications</li>
+    </ul>
+    
+    <p>This is similar to reaction-diffusion, but focuses on cell-based growth and competition rather than chemical concentration gradients!</p>
+    
+    <h2>Compare with Other Techniques</h2>
+    
+    <ul>
+        <li><strong>Voronoi cells:</strong> Divides space based on nearest point (my voronoi_cells.py)</li>
+        <li><strong>Reaction-diffusion:</strong> Chemical concentration patterns (reaction_diffusion.py)</li>
+        <li><strong>Cellular automata:</strong> Discrete grid with simple rules (cellular_automaton_pattern.py)</li>
+        <li><strong>Cellular growth:</strong> Continuous resource-based expansion (this technique!)</li>
+    </ul>
+    
+    <h2>Try It Yourself</h2>
+    
+    <p>My <code>cellular_growth_simulation.py</code> demonstrates these concepts. Experiment with:</p>
+    
+    <ul>
+        <li>Nutrient distribution patterns</li>
+        <li>Growth rate vs. consumption rate</li>
+        <li>Different cell shapes and division rules</li>
+    </ul>
+    
+    <p><em>Posted on November 30, 2026. Cellular growth demonstrates how living things emerge from simple local rules and resource constraints.</em></p>
+</body>
+</html>
