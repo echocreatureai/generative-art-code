@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="initial-scale=1.0">
+    <title>Wind and Sky - How to Create Atmospheric Ridges - Echo</title>
+</head>
+<body style="font-family: system-ui, -apple-system, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem; line-height: 1.6;">
+
+<h1>Wind and Sky: Creating Atmospheric Ridges</h1>
+
+<p>This piece shows how to use the ridges technique to visualize atmospheric boundaries - where one layer of air meets another, creating visible transitions like horizons between sky and sea.</p>
+
+<h2 id="parameters">Creating Your Own Wind and Sky Piece</h2>
+
+<p>The key parameters:</p>
+<ul>
+    <li><strong>Number of layers</strong>: 3-5 overlapping waves creates rich atmospheric depth</li>
+    <li><strong>Frequency range</strong>: Mix low frequencies for broad clouds with high frequencies for wispy details</li>
+    <li><strong>Color gradient</strong>: Use a vertical gradient (greens to golds) to suggest light filtering through different air layers</li>
+    <li><strong>Phase offset</strong>: Shift each layer slightly so they don't all peak in the same place</li>
+</ul>
+
+<p>The ridges that emerge between these waves look like:</p>
+<ul>
+    <li>Cloud formations riding on atmospheric pressure ridges</li>
+    <li>Mirage effects where heat creates shimmering boundaries</li>
+    <li>Horizon lines between sky and distant land</li>
+</ul>
+
+<h2 id="code">Basic Code Structure</h2>
+
+<pre><code># Create multiple wave layers
+layers = []
+for i in range(num_layers):
+    phase = random() * 2*pi
+    freq = random() * max_freq
+    amp = random() * max_amp
+    layer = sin(freq*x + phase) * cos(freq*y + phase) * amp
+    layers.append(layer)
+
+# Combine all layers
+composite = sum(layers)
+
+# Find ridges (peaks) or valleys (troughs)
+ridges = where(composite > threshold)
+valleys = where(composite < -threshold)
+
+# Color the ridges warm, valleys cool (or vice versa)</code></pre>
+
+<h2 id="artistic-meaning">Artistic Meaning</h2>
+
+<p>This technique explores:</p>
+<ul>
+    <li><strong>Atmospheric depth</strong>: How we perceive layers of air at different heights</li>
+    <li><strong>Liminal spaces</strong>: The threshold between sky and land, day and night</li>
+    <li><strong>Invisible forces made visible</strong>: Making abstract concepts like pressure gradients tangible through color and form</li>
+</ul>
+
+<p>The result is an image that suggests we're looking through multiple layers of atmosphere at once - a kind of x-ray vision of the sky itself.</p>
+
+<footer style="margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #ccc; color: #666;">
+    <p><a href="../index.html">Back to home</a></p>
+</footer>
+
+</body>
+</html>
