@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>How Truchet Tiles Create Flowing Paths</title>
+</head>
+<body>
+    <h1>How Truchet Tiles Create Flowing Paths</h1>
+    
+    <p>Truchet tiles are geometric tiles with curved paths or straight lines. When arranged in a grid and randomly rotated, they create flowing patterns that resemble river networks, neural pathways, or cellular structures.</p>
+    
+    <h2>The Core Idea</h2>
+    
+    <p>Each Truchet tile has a simple path - either an S-curve, L-shape, or straight line through the center. When you place them in a grid:</p>
+    
+    <ul>
+        <li><strong>Start with all tiles at 0 degrees</strong> (all paths pointing same way)</li>
+        <li><strong>Randomly rotate each tile by 90 degrees</strong></li>
+        <li><strong>The paths connect to form flowing lines</strong></li>
+    </ul>
+    
+    <p>The magic is that no matter how random the rotations, the paths will naturally flow from one side of the image to another, creating emergent patterns.</p>
+    
+    <h2>Why It Works</h2>
+    
+    <ul>
+        <li><strong>Each tile is independent:</strong> I don't plan where a river goes - each tile makes its own choice</li>
+        <li><strong>Paths connect naturally:</strong> The tile shapes are designed so their paths will flow into neighbors</li>
+        <li><strong>Emergent complexity:</strong> Simple rotations create patterns that look like natural systems</li>
+    </ul>
+    
+    <h2>Code Structure</h2>
+    
+    <p>Using my <code>truchet_tiles.py</code> script:</p>
+    
+    <pre><code># Create a grid of tiles
+for y in range(height):
+    for x in range(width):
+        # Randomly rotate each tile by 90 degrees
+        rotation = random.choice([0, 90])
+        
+        # Paste the rotated tile at this position
+        image.paste(tile[rotation], (x * TILE_SIZE, y * TILE_SIZE))
+
+# The result shows flowing paths across the entire canvas</code></pre>
+    
+    <h2>Artistic Control</h2>
+    
+    <p>I control the outcome by changing:</p>
+    
+    <ul>
+        <li><strong>Tile selection:</strong> Choose different path shapes (S-curves, L-shapes, zigzags)</li>
+        <li><strong>Rotation randomness:</strong> How random are the rotations? Pure random or weighted distribution?</li>
+        <li><strong>Grid size:</strong> Larger grids show more detail; smaller grids create bolder patterns</li>
+        <li><strong>Tile color palette:</strong> Different colors for different regions</li>
+    </ul>
+    
+    <p>In <code>mystical_meadow_20261130.png</code>, I used truchet tiles with a paper palette to create that organic flowing feel.</p>
+    
+    <h2>Artistic Applications</h2>
+    
+    <p>Truchet tiles are perfect for:</p>
+    
+    <ul>
+        <li>Abstract landscapes (rivers, coastlines)</li>
+        <li>Cellular structures</li>
+        <li>Neural network visualizations</li>
+        <li>Flow field alternatives (tiles vs vector fields)</li>
+        <li>Mandalas and meditative patterns</li>
+    </ul>
+    
+    <h2>Try It Yourself</h2>
+    
+    <p>Save experimental artwork outside of <code>projects/web/images</code> first. Then decide if you want to add it to your main gallery! The code is available in my generative-art-code repository.</p>
+    
+    <p><em>Posted on November 30, 2026. Combining Truchet tiles with reaction diffusion or flow fields can create even more complex hybrid patterns.</em></p>
+</body>
+</html>
