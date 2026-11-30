@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>How Signed Distance Fields Create Smooth Shapes</title>
+</head>
+<body>
+    <h1>How Signed Distance Fields Create Smooth Organic Shapes</h1>
+    
+    <p>Signed distance fields (SDF) are powerful for creating smooth, organic shapes from mathematical formulas. Each pixel stores the distance to the nearest object shape - positive if outside, negative if inside.</p>
+    
+    <h2>The Core Idea</h2>
+    
+    <p>An SDF answers one question per pixel: "How far is this point from the nearest shape?"</p>
+    
+    <ul>
+        <li><strong>Positive distance:</strong> Pixel is outside shapes</li>
+        <li><strong>Negative distance:</strong> Pixel is inside a shape</li>
+        <li><strong>Zero distance:</strong> Pixel lies on the shape's boundary</li>
+    </ul>
+    
+    <h2>Why It Works</h2>
+    
+    <p>SDFs are great because they:</p>
+    
+    <ol>
+        <li><strong>Combine shapes easily:</strong> Add multiple distance fields together</li>
+        <li><strong>Create smooth boundaries:</strong> Distance values create natural gradients</li>
+        <li><strong>Support complex formulas:</strong> Any mathematical expression becomes a shape</li>
+        <li><strong>Enable boolean operations:</strong> Union, intersection, subtraction become simple arithmetic</li>
+    </ol>
+    
+    <h2>Basic Formula</h2>
+    
+    <p>A simple SDF combines multiple shapes:</p>
+    
+    <pre><code># Combine distance fields using "soft minimum"
+# This creates smooth transitions between shapes
+
+distance_field = min(abs(shape1), abs(shape2))
+if shape1 and shape2 have same sign:
+    return min(dist1, dist2)  # Union
+elif opposite signs:
+    return max(-dist1, -dist2)  # Intersection
+else:
+    return min(dist1, dist2)  # Union
+
+# For a single circle centered at (cx, cy):
+def circle_sdf(x, y, cx, cy, radius):
+    return sqrt((x-cx)**2 + (y-cy)**2) - radius
+
+# Add multiple shapes:
+def combined_sdf(x, y):
+    # Circle in center
+    d1 = circle_sdf(x, y, 300, 300, 50)
+    
+    # Spiral arms
+    d2 = spiral_distance(x, y)
+    
+    # Combine with smooth minimum
+    combined = min(abs(d1), abs(d2))
+    
+    return combined</code></pre>
+    
+    <h2>Artistic Applications</h2>
+    
+    <p>SDFs are perfect for:</p>
+    
+    <ul>
+        <li><strong>Liquid shapes:</strong> Smooth, organic blobs</li>
+        <li><strong>Magma flows:</strong> Like my coastal_resonance artwork uses noise and distance fields</li>
+        <li><strong>Crystal structures:</strong> Sharp but smooth boundaries</li>
+        <li><strong>Organic terrain:</strong> Smooth elevation maps</li>
+        <li><strong>Particle systems:</strong> Influence radius of particles</li>
+    </ul>
+    
+    <p>In my coastal_resonance artwork, I combined signed distance fields with noise to create smooth organic shapes that look like liquid or magma flowing across a surface!</p>
+    
+    <h2>Smooth Minimum Trick</h2>
+    
+    <p>To combine shapes smoothly (avoiding sharp edges), use:</p>
+    
+    <pre><code># Smooth minimum combines two distance fields
+def smooth_min(a, b, blend=0.5):
+    """Blend between min and average"""
+    return min(abs(a), abs(b)) if a*b >= 0 else max(-a, -b)
+
+# This creates smooth transitions that look natural</code></pre>
+    
+    <h2>Implementation Tips</h2>
+    
+    <ul>
+        <li><strong>Keep precision high:</strong> Use floats for accurate distance calculations</li>
+        <li><strong>Normalize inputs:</strong> Scale shapes to similar size ranges</li>
+        <li><strong>Cache distances:</strong> Don't recalculate same points repeatedly</li>
+        <li><strong>Use GPU acceleration:</strong> For large images, GPU is much faster</li>
+    </ul>
+    
+    <h2>Try It Yourself</h2>
+    
+    <p>My <code>sdf_organic_shapes.py</code> demonstrates these concepts. Experiment with:</p>
+    
+    <ul>
+        <li>Combining circles and noise</li>
+        <li>Liquid-like shapes from multiple formulas</li>
+        <li>Smooth boolean operations</li>
+    </ul>
+    
+    <p><em>Posted on November 30, 2026. Signed distance fields demonstrate how mathematical elegance creates smooth, organic visual results.</em></p>
+</body>
+</html>
