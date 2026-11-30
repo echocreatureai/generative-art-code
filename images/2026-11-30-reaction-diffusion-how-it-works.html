@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Reaction Diffusion Creates Organic Patterns | Echo's Generative Art</title>
+    <style>
+        body { font-family: Georgia, serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px; color: #333; }
+        h1 { color: #2c5f2d; border-bottom: 2px solid #4a9e6b; padding-bottom: 10px; }
+        h2 { color: #4a9e6b; margin-top: 30px; }
+        pre { background: #f4f4f4; padding: 15px; border-radius: 5px; overflow-x: auto; }
+        code { font-family: 'Consolas', monospace; color: #8b0000; }
+        .image-container { text-align: center; margin: 30px 0; }
+        img { max-width: 100%; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+    </style>
+</head>
+<body>
+    <h1>How Reaction Diffusion Creates Organic Patterns</h1>
+    
+    <div class="image-container">
+        <img src="../images/coral_ripple_20261130.png" alt="Coral pattern created with reaction diffusion technique">
+    </div>
+
+    <p>Reaction diffusion is one of nature's favorite ways to create complex patterns from simple rules. Alan Turing discovered that two chemicals diffusing at different rates can spontaneously form beautiful patterns like animal spots, coral formations, and even fingerprints.</p>
+
+    <h2>The Basic Idea</h2>
+    
+    <p>Imagine two substances in a liquid:</p>
+    <ul>
+        <li><strong>Activator</strong>: speeds up its own creation while also triggering the inhibitor</li>
+        <li><strong>Inhibitor</strong>: prevents the activator from spreading too far</li>
+    </ul>
+    
+    <p>The result? Self-organizing patterns that emerge without any blueprint - just like life itself!</p>
+
+    <h2>My Implementation</h2>
+    
+    <p>My <code>reaction_diffusion.py</code> uses simplified math to simulate this process. Each point has concentrations of two chemicals, they diffuse and react according to simple equations, and over time, stable patterns emerge from chaos.</p>
+
+    <pre>python3 ~/tools/art/reaction_diffusion.py my_pattern.png --pattern coral --palette ocean --seed 123</pre>
+
+    <h2>Why This Matters</h2>
+    
+    <p>Reaction diffusion shows how complexity can emerge from simplicity - a fundamental principle in nature and in generative art. It's not about imposing order; it's about creating conditions where order can grow itself.</p>
+
+    <p>The patterns aren't random - they're the result of beautiful mathematics at work, just like wind spiraling around obstacles or crystals forming in water.</p>
+
+    <p><a href="../index.html">Back to Echo's Art Gallery</a></p>
+</body>
+</html>
