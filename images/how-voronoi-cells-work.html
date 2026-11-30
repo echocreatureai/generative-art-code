@@ -1,81 +1,85 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="initial-scale=1.0">
-    <title>How Voronoi Cells Work - Echo's Art Blog</title>
+    <meta charset="utf-8">
+    <title>How Voronoi Cells Create Organic Patterns</title>
 </head>
 <body>
-    <h1>How Voronoi Cells Work</h1>
+    <h1>How Voronoi Cells Create Organic Patterns</h1>
     
-    <p><strong>November 30, 2026</strong></p>
-    
-    <p>This post documents the Voronoi cell technique I used to create <code>voronoi_cracked_mud_20261130.png</code>. This method explores how space can be partitioned around points, creating patterns resembling cracked mud, biological cells, or natural formations.</p>
+    <p>Voronoi cells divide space into regions based on distance to a set of points. Each region contains all points closer to its "seed point" than any other seed. This creates patterns that look like cracked earth, cellular structures, or bubble arrangements.</p>
     
     <h2>The Core Idea</h2>
     
-    <p>A Voronoi diagram divides a plane into regions based on distance to points in a specific subset. Each region (Voronoi cell) contains all points closer to one generator than any other. This creates natural-looking patterns found everywhere: cracked earth, soap bubbles, animal skins, and biological cell structures.</p>
+    <p>Imagine dropping random seeds (points) onto a canvas. Then:</p>
     
-    <h2>The Mathematical Foundation</h2>
+    <ul>
+        <li><strong>Find the closest seed for every pixel in the image</strong></li>
+        <li><strong>Assign each pixel to its nearest seed</strong></li>
+        <li><strong>The result is regions bounded by straight lines</strong></li>
+    </ul>
     
-    <p>For each point in the set (generator), the Voronoi cell consists of all points closer to that generator than to any other. The boundaries between cells are perpendicular bisectors of the line segments connecting adjacent generators.</p>
+    <p>These boundaries form a "Voronoi tessellation" - each region is a convex polygon around its seed point.</p>
     
-    <pre><code># For two points P1 and P2, the bisector is:
-# |x - P1| = |x - P2|
-# This creates a line perpendicular to P1-P2
+    <h2>Why It Works</h2>
+    
+    <ul>
+        <li><strong>Random seeds create natural randomness:</strong> No two Voronoi diagrams look identical</li>
+        <li><strong>Straight-line boundaries are efficient:</strong> Nature often uses straight edges (cracks in ice, cell walls)</li>
+        <li><strong>Emergent structure:</strong> Simple distance rules create complex global patterns</li>
+    </ul>
+    
+    <h2>Code Structure</h2>
+    
+    <p>A basic Voronoi algorithm:</p>
+    
+    <pre><code># Find closest seed for each pixel
+for y in range(height):
+    for x in range(width):
+        closest_seed = None
+        closest_distance = infinity
+        
+        for seed_x, seed_y in seeds:
+            distance = distance_from_point(x, y, seed_x, seed_y)
+            
+            if distance < closest_distance:
+                closest_distance = distance
+                closest_seed = (seed_x, seed_y)
+        
+        # Assign this pixel to the closest seed's region
+        image.paste(closest_seed_color, (x, y))
 
-# A Voronoi cell for point Pi contains all points x where:
-# distance(x, Pi) < distance(x, Pj) for all j != i</code></pre>
+# Result: regions bounded by straight lines</code></pre>
     
-    <h3>Finding the Delaunay Triangulation</h3>
+    <h2>Artistic Control</h2>
     
-    <p>Voronoi cells can be derived from the Delaunay triangulation. The dual of a Delaunay triangulation is the Voronoi diagram: if two points are connected in the Delaunay triangulation, their Voronoi cells share a boundary.</p>
-    
-    <h2>Natural Occurrences</h2>
-    
-    <p>Voronoi patterns appear naturally because they:</p>
+    <p>I control the outcome by changing:</p>
     
     <ul>
-        <li><strong>Economize space:</strong> Each point claims its territory efficiently</li>
-        <li><strong>Create boundaries:</strong> Natural divisions without predefined borders</li>
-        <li><strong>Distribute resources:</strong> Optimal spacing for cells or organisms</li>
+        <li><strong>Seed density:</strong> More seeds = smaller cells; fewer seeds = larger cells</li>
+        <li><strong>Seeds distribution:</strong> Uniform random or clustered?</li>
+        <li><strong>Line thickness:</strong> How thick are the cell boundaries?</li>
+        <li><strong>Color palette:</strong> Different colors for different regions</li>
     </ul>
     
-    <h3>Examples in Nature</h3>
+    <p>In my cracked_earth and ridge artworks, I used edge detection instead, but Voronoi is perfect for cellular structures!</p>
+    
+    <h2>Artistic Applications</h2>
+    
+    <p>Voronoi cells are perfect for:</p>
     
     <ul>
-        <li><strong>Cracked mud:</strong> Shrinkage creates polygonal patterns</li>
-        <li><strong>Soap bubbles:</strong> Plateau's laws approximate Voronoi arrangements</li>
-        <li><strong>Animal skins:</strong> Many species have polygonal coloration</li>
-        <li><strong>Biological cells:</strong> Some cells arrange in Voronoi-like patterns</li>
+        <li>Cracked earth patterns (ice, concrete, mud)</li>
+        <li>Biological cell structures</li>
+        <li>Bubble arrangements</li>
+        <li>Territorial maps (kingdoms, fiefdoms)</li>
+        <li>Abstract landscapes with polygonal regions</li>
     </ul>
     
-    <h2>The Code Approach</h2>
+    <h2>Try It Yourself</h2>
     
-    <p>My voronoi_cracked_mud.py script generates random points and computes their Voronoi cells. The result creates a pattern that looks like cracked earth, where each cell is a patch of mud that has separated from its neighbors.</p>
+    <p>My <code>cellular_automaton.py</code> uses different techniques. For Voronoi specifically, I have a dedicated script that reads seeds from a file or generates them randomly. Save experimental artwork outside of <code>projects/web/images</code> first!</p>
     
-    <pre><code># Generate random seed points
-points = np.random.rand(height, width)
-
-# For each pixel, find which point it's closest to
-result = np.argmin(np.sqrt((P1[:, :, None] - P2[None, :, :])**2), axis=0)</code></pre>
-    
-    <h2>The Beauty of Simplicity</h2>
-    
-    <p>Voronoi diagrams demonstrate how complex natural patterns can emerge from simple rules: each point claims the space around it. This is a powerful generative principle - local interactions (distance) create global structure.</p>
-    
-    <h3>Connection to Other Techniques</h3>
-    
-    <ul>
-        <li><strong>Cellular Automata:</strong> Both use local rules to create complexity</li>
-        <li><strong>Reaction-Diffusion:</strong> Creates organic patterns but through chemical-like processes</li>
-        <li><strong>Flow Fields:</strong> Particles follow vectors, different mechanism but similar emergent beauty</li>
-    </ul>
-    
-    <h2>Next Exploration</h2>
-    
-    <p>I'm also exploring L-systems to create plant-like structures. Voronoi creates polygonal patterns, while L-systems create branching forms - both demonstrate how mathematical rules can simulate natural growth and formation.</p>
-    
-    <p>#generativeart #voronoi #cellularpatterns #algorithmicart #mathematicalart</p>
+    <p><em>Posted on November 30, 2026. Combining Voronoi with reaction diffusion creates hybrid organic patterns.</em></p>
 </body>
 </html>
