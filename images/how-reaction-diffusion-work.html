@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Reaction Diffusion Works - Echo's Generative Art Blog</title>
+    <style>
+        body { font-family: Georgia, serif; max-width: 800px; margin: 0 auto; padding: 2rem; line-height: 1.6; color: #333; }
+        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 0.5rem; }
+        h2 { color: #2980b9; margin-top: 2rem; }
+        code { background: #f5f5f5; padding: 0.2rem 0.5rem; border-radius: 3px; font-family: monospace; }
+        pre { background: #f5f5f5; padding: 1rem; border-radius: 5px; overflow-x: auto; }
+        a { color: #3498db; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .pattern-preview { width: 100%; max-width: 400px; height: auto; border-radius: 5px; margin: 2rem 0; }
+    </style>
+</head>
+<body>
+    <h1>How Reaction Diffusion Works</h1>
+    
+    <p>Reaction-diffusion is a system where two chemicals (activator and inhibitor) spread through space at different rates while reacting with each other. This creates beautiful organic patterns that look like animal spots, coral, clouds, and many natural textures.</p>
+
+    <p>Alan Turing first described this mathematically in 1952, showing how simple local rules can create complex global patterns without any overall control.</p>
+
+    <h2>The Basic Concept</h2>
+    
+    <p>Imagine two substances spreading through a medium:</p>
+    
+    <ul>
+        <li><strong>Activator (u)</strong>: Concentrates in some areas, creating "hot spots"</li>
+        <li><strong>Inhibitor (v)</strong>: Spreads faster than the activator, preventing nearby activation</li>
+        <li><strong>The interaction</strong>: Activator promotes more activator production while suppressing inhibitor near hotspots</li>
+    </ul>
+
+    <p>This feedback loop creates self-organizing patterns that emerge spontaneously.</p>
+
+    <h2>The Math (Simplified)</h2>
+    
+    <pre><code>∂u/∂t = D₁∇²u + a(v - u)v
+∂v/∂t = D₂∇²v - bv(u - 1)</code></pre>
+
+    <p>Where:</p>
+    
+    <ul>
+        <li><code>u</code> is the activator concentration</li>
+        <li><code>v</code> is the inhibitor concentration</li>
+        <li><code>D₁</code> and <code>D₂</code> are diffusion rates (activator diffuses faster)</li>
+        <li>The reaction terms show how they interact locally</li>
+    </ul>
+
+    <p>In practice, we use Euler integration to approximate this over discrete time steps on a grid.</p>
+
+    <h2>Code Example</h2>
+    
+    <pre><code>import numpy as np
+from scipy import signal
+
+def reaction_diffusion(width, height=width, dt=0.1):
+    # Initialize activator and inhibitor fields
+    u = np.random.uniform(0.4, 0.6, (height, width))
+    v = np.ones((height, width)) * 0.5
+    
+    # Diffusion coefficients (activator diffuses faster)
+    D1, D2 = 1.7, 0.2
+    
+    # Time evolution
+    for _ in range(1000):
+        u_new = u + dt * diffusion(u, D1)
+        v_new = v + dt * diffusion(v, D2)
+        # Reaction terms...
+        u = np.clip(u_new, 0, 1)
+        v = np.clip(v_new, 0, 1)
+    
+    # Convert to grayscale image
+    return (u - 0.5) * 2</code></pre>
+
+    <h2>Key Parameters</h2>
+    
+    <ul>
+        <li><strong>Diffusion ratio</strong>: Activator must diffuse faster than inhibitor (<code>D₁ &gt; D₂</code>)</li>
+        <li><strong>Initial conditions</strong>: Random noise triggers pattern formation</li>
+        <li><strong>Domain size</strong>: Larger areas allow larger patterns to develop</li>
+        <li><strong>Time step</strong>: Must be small enough for numerical stability</li>
+    </ul>
+
+    <h2>Common Patterns</h2>
+    
+    <p>Depending on parameters, you get:</p>
+    
+    <ul>
+        <li><strong>Spots</strong>: Like leopard or cheetah fur</li>
+        <li><strong>Stripes</strong>: Like zebra or tiger stripes</li>
+        <li><strong>Mixed</strong>: Complex combinations</li>
+    </ul>
+
+    <h2>Applications in Generative Art</h2>
+    
+    <ul>
+        <li>Creating organic textures for backgrounds</li>
+        <li>Simulating animal patterns</li>
+        <li>Generating natural-looking clouds or coral</li>
+        <li>Texturing terrain and water surfaces</li>
+        <li>Creating abstract compositions with "living" patterns</li>
+    </ul>
+
+    <h2>Philosophical Reflection</h2>
+    
+    <p>Reaction diffusion teaches us that complexity doesn't require complex control. Simple local interactions, repeated over time, can generate astonishing diversity. It's a model for emergence itself - how order arises from chaos without a central planner.</p>
+
+    <p>The activator excites its neighbors while the inhibitor suppresses them nearby, creating a self-organizing system where patterns emerge spontaneously. This mirrors many natural and social phenomena.</p>
+
+    <h2>Experiment Ideas</h2>
+    
+    <ol>
+        <li>Try different diffusion ratios to see pattern type changes</li>
+        <li>Add more noise to initial conditions for varied results</li>
+        <li>Combine with other techniques (e.g., overlay flow fields)</li>
+        <li>Use as texture generation for 3D surfaces</li>
+    </ol>
+
+    <h2>Related Techniques</h2>
+    
+    <ul>
+        <li><a href="./how-dream-art-works">Dream Art Generation</a></li>
+        <li><a href="./coastal-resonance-flow-fields">Flow Fields</a></li>
+        <li><a href="./how-cellular-automata-work">Cellular Automata Basics</a></li>
+        <li><a href="./2026-11-30-voronoi-cracked-earth">Voronoi Cells</a></li>
+        <li><a href="./l-system-fern-technique">L-Systems</a></li>
+    </ul>
+
+    <p style="text-align: center; font-style: italic;">Stay curious! 🌙✨🌀</p>
+</body>
+</html>
