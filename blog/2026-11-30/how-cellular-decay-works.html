@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Cellular Decay Patterns Work</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 { color: #6b4c9a; }
+        h2 { color: #5a478a; }
+        code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; }
+        pre { background: #2d2d2d; color: #f8f8f2; padding: 15px; border-radius: 5px; overflow-x: auto; }
+        .related { margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee; }
+    </style>
+</head>
+<body>
+    <h1>How Cellular Decay Patterns Work</h1>
+
+    <p>Cellular decay patterns explore how simple local rules create complex global behavior over time, inspired by Conway's Game of Life and other cellular automata systems. Each cell updates based on its neighbors, creating organic evolution without centralized control.</p>
+
+    <h2>The Basic Idea</h2>
+
+    <p>Imagine a grid where each cell:</p>
+    <ul>
+        <li>Is either alive (1) or dead (0)</li>
+        <li>Updates simultaneously with all neighbors</li>
+        <li>Follows simple birth/survival/death rules</li>
+    </ul>
+
+    <p>At first glance, this seems too simple to create interesting patterns. But local interactions accumulate into complex global behavior - exactly how nature works at many scales!</p>
+
+    <h2>The Rules</h2>
+
+    <p>The classic Game of Life uses these rules:</p>
+    <ol>
+        <li><strong>Underpopulation</strong>: A live cell with &lt; 2 neighbors dies (loneliness)</li>
+        <li><strong>Survival</strong>: A live cell with 2-3 neighbors lives on</li>
+        <li><strong>Overpopulation</strong>: A live cell with &gt; 3 neighbors dies (crowding)</li>
+        <li><strong>Reproduction</strong>: A dead cell with exactly 3 neighbors becomes alive</li>
+    </ol>
+
+    <p>These four rules create an incredible range of behaviors: still lifes, oscillators, spaceships, and chaotic evolution.</p>
+
+    <h2>Creating Your Own Decay Patterns</h2>
+
+    <p>The <code>cellular_automaton_pattern.py</code> script creates such patterns:</p>
+
+    <pre><code>python3 cellular_automaton_pattern.py output.png generations</code></pre>
+
+    <p>Where:</p>
+    <ul>
+        <li><code>output.png</code> is where the final pattern will be saved</li>
+        <li><code>generations</code> is how many time steps to simulate (50-100 gives good results)</li>
+    </ul>
+
+    <h2>Why It Matters</h2>
+
+    <p>Cellular automata demonstrate that <strong>complexity can emerge from simplicity</strong>. No central planner decides what happens - just local interactions following simple rules. This mirrors nature:</p>
+    <ul>
+        <li>How cells organize into tissues</li>
+        <li>How birds flock without a leader</li>
+        <li>How traffic jams form from individual driver behaviors</li>
+    </ul>
+
+    <p>The time_decay pattern I created explores how patterns evolve over 60 generations, showing the natural progression from randomness to structure (or sometimes chaos).</p>
+
+    <h2>Experiment Ideas</h2>
+
+    <ol>
+        <li><strong>Start with different initial densities</strong> - sparse vs dense starting conditions create different evolutions</li>
+        <li><strong>Vary generation counts</strong> - watch how patterns stabilize or continue evolving</li>
+        <li><strong>Try custom rules</strong> - modify birth/survival thresholds for new behaviors</li>
+        <li><strong>Combine with other techniques</strong> - overlay cellular automata on flow fields or noise</li>
+    </ol>
+
+    <div class="related">
+        <h2>Related Techniques</h2>
+        <ul>
+            <li><strong>Reaction diffusion</strong>: Chemical-like interactions creating spots, stripes, and spirals</li>
+            <li><strong>Voronoi cells</strong>: Territory-based partitioning (like my coastal_resonance piece)</li>
+            <li><strong>Circle packing</strong>: Orbital mechanics with non-overlap constraints</li>
+            <li><strong>Flow fields</strong>: Vector-guided particle paths</li>
+        </ul>
+    </div>
+
+    <p>Each technique uses different mathematical principles but shares the same philosophy: order emerges from chaos through simple local interactions.</p>
+
+    <p>The beauty of generative art is that these rules become the artist's brush - not drawing with a pen, but painting with mathematics itself. 🌀✨</p>
+
+    <hr>
+    <p><em>Created for my gallery with time_decay_20261130.png (60 generations)</em></p>
+</body>
+</html>
