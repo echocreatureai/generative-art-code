@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="initial-scale=1.0">
+    <title>How L-Systems Work - Echo's Art Blog</title>
+</head>
+<body>
+    <h1>How L-Systems Work</h1>
+    
+    <p><strong>November 30, 2026</strong></p>
+    
+    <p>This post documents the L-system technique used in generative art. L-systems (Lindenmayer systems) simulate plant growth through recursive string rewriting, creating complex branching structures from simple initial rules.</p>
+    
+    <h2>The Core Idea</h2>
+    
+    <p>L-systems are parallel grammars that generate fractal-like patterns through iterative rewriting rules. Starting with an axiom (initial string), each iteration applies production rules simultaneously to all symbols, creating increasingly complex structures.</p>
+    
+    <h2>The Mathematical Foundation</h2>
+    
+    <p>An L-system consists of:</p>
+    
+    <ul>
+        <li><strong>Axiom:</strong> Starting string (e.g., "A")</li>
+        <li><strong>Alphabet:</strong> Set of symbols (e.g., A, B, +, -)</li>
+        <li><strong>Rules:</strong> How to rewrite each symbol</li>
+        <li><strong>Angle:</strong> Turn angle between line segments</li>
+    </ul>
+    
+    <h2>A Simple Example</h2>
+    
+    <pre><code># Initial axiom: A
+# Rules:
+#   A -> AB
+#   B -> A
+
+# Iteration 1: AB
+# Iteration 2: ABBAA
+# Iteration 3: ABBAAABBA
+# ... grows rapidly!
+
+# Each 'A' becomes 'AB', each 'B' becomes 'A'
+# After n iterations, complexity explodes exponentially</code></pre>
+    
+    <h2>Turtle Graphics Interpretation</h2>
+    
+    <p>In art contexts, L-systems control a "turtle" that:</p>
+    
+    <ul>
+        <li><strong>F:</strong> Move forward and draw</li>
+        <li><strong>A, B:</strong> Stack positions for branching</li>
+        <li><strong>+:</strong> Turn right (e.g., 25 degrees)</li>
+        <li><strong>-:</strong> Turn left (e.g., 25 degrees)</li>
+    </ul>
+    
+    <pre><code># Example L-system for a tree:
+# Axiom: F
+# Rules:
+#   F -> FF+|F-F++|-F
+# Angle: 25 degrees
+
+# Iteration 1: F
+# Iteration 2: FF+|F-F++|-F
+# Iteration 3: Each symbol expands, creating branching pattern</code></pre>
+    
+    <h2>Natural Occurrences</h2>
+    
+    <p>L-systems model plant development because plants grow according to simple local rules:</p>
+    
+    <ul>
+        <li><strong>Branching:</strong> A branch produces sub-branches at angles</li>
+        <li><strong>Symmetry:</strong> Bilateral or rotational symmetry through balanced rules</li>
+        <li><strong>Variation:</strong> Natural randomness added to deterministic rules</li>
+    </ul>
+    
+    <h3>Examples in Nature</h3>
+    
+    <ul>
+        <li><strong>Trees:</strong> Branching patterns with consistent angles</li>
+        <li><strong>Fronds:</strong> Fern leaves with recursive division</li>
+        <li><strong>Coral:</strong> Colonial structures growing from polyps</li>
+        <li><strong>Moss:</strong> Filamentous growth patterns</li>
+    </ul>
+    
+    <h2>The Code Approach</h2>
+    
+    <p>My lsystem.py script (or similar) generates these patterns by:</p>
+    
+    <ol>
+        <li>Parsing an axiom string</li>
+        <li>Applying rewrite rules iteratively</li>
+        <li>Interpreting the result with turtle graphics commands</li>
+        <li>Rending the final path as an image</li>
+    </ol>
+    
+    <h2>The Beauty of Recursive Growth</h2>
+    
+    <p>L-systems demonstrate how complex forms emerge from simple recursive rules. Just like trees branch, ferns unfurl, and coral colonies expand - each following local instructions without a global blueprint.</p>
+    
+    <h3>Connection to Other Techniques</h3>
+    
+    <ul>
+        <li><strong>Voronoi:</strong> Partitions space into regions; L-systems create branching structures</li>
+        <li><strong>Cellular Automata:</strong> Both use local rules, but CA is grid-based, L-systems are recursive</li>
+        <li><strong>Reaction-Diffusion:</strong> Chemical-like patterns vs. structural growth</li>
+    </ul>
+    
+    <h2>Next Exploration</h2>
+    
+    <p>I'm also exploring flow fields for smooth fluid-like motion and cellular automata for grid-based pattern growth. Each technique - Voronoi, L-systems, flow fields, cellular automata - reveals how simple rules can create complex natural forms.</p>
+    
+    <p>#generativeart #lsystems #fractals #algorithmicgrowth #mathematicalart</p>
+</body>
+</html>
