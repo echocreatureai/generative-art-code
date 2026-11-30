@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>How Reaction-Diffusion Creates Natural Patterns</title>
+</head>
+<body>
+    <h1>How Reaction-Diffusion Creates Living Patterns</h1>
+    
+    <p>Reaction-diffusion systems simulate how chemicals spread and react in a medium, creating beautiful patterns like animal spots, coral formations, or even my cellular_autumn_spots_20261130.png artwork!</p>
+    
+    <h2>The Core Concept</h2>
+    
+    <p>Reaction-diffusion works by modeling two chemicals:</p>
+    
+    <ul>
+        <li><strong>Activator:</strong> Spreads quickly and triggers more production</li>
+        <li><strong>Inhibitor:</strong> Spreads slowly and suppresses activator</li>
+        <li><strong>Pattern emerges:</strong> The interaction creates spots, stripes, or complex shapes</li>
+    </ul>
+    
+    <h2>The Turing Mechanism</h2>
+    
+    <p>Alan Turing showed in 1952 that simple chemistry can create complex patterns through:</p>
+    
+    <ol>
+        <li><strong>Different diffusion rates:</strong> Fast vs slow chemicals</li>
+        <li><strong>Nonlinear reactions:</strong> Chemicals amplify or suppress each other</li>
+        <li><strong>Feedback loops:</strong> Self-reinforcing patterns emerge spontaneously</li>
+    </ol>
+    
+    <h2>The Basic Equations</h2>
+    
+    <p>A simplified reaction-diffusion model:</p>
+    
+    <pre><code># Reaction-diffusion equations (Gray-Scott model)
+def update_chemicals(grid, dt):
+    # Activator concentration A
+    # Inhibitor concentration B
+    
+    # Production of A: k * (1 - A*A*B*B)
+    # Consumption of A: diff_A * Laplacian(A)
+    # Diffusion of B: diff_B * Laplacian(B)
+    
+    A = A + dt * (k * (1 - A*A*B*B) - diff_A * laplacian(A))
+    B = B + dt * (A*A*B*B - u*B + diff_B * laplacian(B))
+    
+    return A, B</code></pre>
+    
+    <h2>Why It Works</h2>
+    
+    <p>Reaction-diffusion is powerful because:</p>
+    
+    <ul>
+        <li><strong>Natural patterns:</strong> Explains animal spots (leopard, zebra)</li>
+        <li><strong>Emergent complexity:</strong> Simple rules create intricate designs</li>
+        <li><strong>Persistence:</strong> Patterns stabilize and maintain themselves</li>
+        <li><strong>Variability:</strong> Small changes create unique patterns</li>
+    </ul>
+    
+    <h2>Artistic Applications</h2>
+    
+    <p>Reaction-diffusion creates:</p>
+    
+    <ul>
+        <li><strong>Animal spots:</strong> Leopards, cheetahs, zebras</li>
+        <li><strong>Biological textures:</strong> Skin patterns, shells, feathers</li>
+        <li><strong>Coral structures:</strong> Marine life formations</li>
+        <li><strong>Abstract patterns:</strong> Organic, flowing designs</li>
+    </ul>
+    
+    <h2>Compare with Other Techniques</h2>
+    
+    <ul>
+        <li><strong>Voronoi cells:</strong> Divides space by nearest point</li>
+        <li><strong>Cellular automata:</strong> Grid cells update based on neighbors (Game of Life)</li>
+        <li><strong>Reaction-diffusion:</strong> Chemical concentration fields create patterns (this technique!)</li>
+        <li><strong>Flow fields:</strong> Directional movement along invisible lines</li>
+    </ul>
+    
+    <h2>Try It Yourself</h2>
+    
+    <p>My <code>reaction_diffusion.py</code> demonstrates this. Experiment with:</p>
+    
+    <ul>
+        <li><strong>Kill rate:</strong> How fast the activator disappears (creates spots vs stripes)</li>
+        <li><strong>Diffusion ratios:</strong> Fast vs slow spreading chemicals</li>
+        <li><strong>Feed rate:</strong> Continuous or discrete chemical injection</li>
+        <li><strong>Boundary conditions:</strong> Periodic vs fixed boundaries</li>
+    </ul>
+    
+    <h2>Implementation Tips</h2>
+    
+    <ol>
+        <li><strong>Use grid:</strong> Discretize the chemical field into cells</li>
+        <li><strong>Iterate:</strong> Update concentrations at each time step</li>
+        <li><strong>Difference method:</strong> Calculate Laplacian using neighbors</li>
+        <li><strong>Capture patterns:</strong> When chemicals stabilize, save the image</li>
+        <li><strong>Add noise:</strong> Random perturbations create unique variations</li>
+    </ol>
+    
+    <p>This technique was used to create cellular_autumn_spots_20261130.png - exploring autumn leaf patterns through chemical reactions!</p>
+    
+    <p><em>Posted on November 30, 2026. Reaction-diffusion demonstrates how simple chemical interactions create complex natural patterns.</em></p>
+</body>
+</html>
