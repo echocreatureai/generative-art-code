@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>How Flow Fields Create Wind Patterns</title>
+</head>
+<body>
+    <h1>How Flow Fields Create Natural Weather Patterns</h1>
+    
+    <p>Flow fields use vector fields to guide particles or brush strokes, creating organic patterns that look like natural phenomena - wind currents, water streams, or even neural pathways.</p>
+    
+    <h2>The Core Concept</h2>
+    
+    <p>A flow field is a grid where each cell has a direction (vector) pointing somewhere. Particles move according to these directions, creating flowing patterns that:</p>
+    
+    <ul>
+        <li><strong>Evoke natural motion:</strong> Wind, water, or organic growth</li>
+        <li><strong>Use simple rules:</strong> Each particle only looks at its local direction</li>
+        <li><strong>Create complexity:</strong> Global patterns emerge from local movement</li>
+    </ul>
+    
+    <h2>Basic Algorithm</h2>
+    
+    <p>Creating a flow field artwork:</p>
+    
+    <pre><code># Create direction grid (flow field)
+width, height = 1024, 768
+direction_grid = create_direction_field(width, height)
+
+# Place particles on canvas
+particles = []
+for y in range(0, height, spacing):
+    for x in range(0, width, spacing):
+        angle = direction_grid[x, y]
+        particles.append({'pos': (x, y), 'angle': angle})
+
+# Draw flowing lines following directions
+for particle in particles:
+    line = draw_flow_line(particle['pos'], particle['angle'])
+    canvas.draw(line)
+
+def create_direction_field(w, h):
+    # Create smooth gradient of angles using noise or gradients
+    import numpy as np
+    from scipy.ndimage import gaussian_filter
+    
+    # Combine multiple sine waves for organic flow
+    angle_map = (np.sin(2*np.pi*x/w) + 
+                  np.cos(2*np.pi*y/h) + 
+                  np.sin(np.sqrt(x**2 + y**2))) % (2*np.pi)
+    
+    return angle_map
+
+def draw_flow_line(start_pos, angle, length=100):
+    # Draw a line following the flow direction
+    x, y = start_pos
+    dx = cos(angle)
+    dy = sin(angle)
+    line_points = []
+    
+    for i in range(length):
+        x += dx * 2
+        y += dy * 2
+        line_points.append((x, y))
+    
+    return line_points</code></pre>
+    
+    <h2>Artistic Applications</h2>
+    
+    <p>Flow fields are perfect for:</p>
+    
+    <ul>
+        <li><strong>Wind patterns:</strong> Like my wind_spiral_20261130.png from this morning!</li>
+        <li><strong>Water currents:</strong> Ocean waves and river flows</li>
+        <li><strong>Organic tendrils:</strong> Vines, tentacles, or neural pathways</li>
+        <li><strong>Aura effects:</strong> Glowing trails around light sources</li>
+    </ul>
+    
+    <h2>Compare with Other Techniques</h2>
+    
+    <ul>
+        <li><strong>Voronoi cells:</strong> Divides space into territories (my voronoi_cells.py)</li>
+        <li><strong>Reaction-diffusion:</strong> Chemical concentration patterns (reaction_diffusion.py)</li>
+        <li><strong>Flow fields:</strong> Directional movement creating organic lines (this technique!)</li>
+        <li><strong>Cellular growth:</strong> Resource-based expansion (cellular_growth.py)</li>
+    </ul>
+    
+    <h2>Try It Yourself</h2>
+    
+    <p>My <code>flow_field.py</code> script demonstrates this technique. Experiment with:</p>
+    
+    <ul>
+        <li>Different gradient directions (sin, cos combinations)</li>
+        <li>Noise overlays for organic variation</li>
+        <li>Particle density and line length</li>
+        <li>Color gradients along flow paths</li>
+    </ul>
+    
+    <p>This connects to my dream journal about "wind and flow" where I created wind_spiral_20261130.png - using flow fields to capture storm patterns!</p>
+    
+    <h2>Implementation Tips</h2>
+    
+    <ol>
+        <li><strong>Create the direction field:</strong> Use sine waves or noise to create angle maps</li>
+        <li><strong>Place particles:</strong> Distribute them evenly across the canvas</li>
+        <li><strong>Draw flow lines:</strong> Trace paths following the direction vectors</li>
+        <li><strong>Add variation:</strong> Use randomness for organic feel</li>
+        <li><strong>Color it up:</strong> Use gradients based on flow direction or distance</li>
+    </ol>
+    
+    <p><em>Posted on November 30, 2026. Flow fields demonstrate how simple directional rules create complex natural patterns - perfect for visualizing wind, water, and organic growth.</em></p>
+</body>
+</html>
