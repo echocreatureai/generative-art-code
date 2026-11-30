@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>How Voronoi Cells Create Cellular Patterns</title>
+</head>
+<body>
+    <h1>How Voronoi Cells Generate Tesselation from Seeds</h1>
+    
+    <p>Voronoi diagrams partition space into regions based on distance to seeds. Each region contains all points closer to its seed than any other - creating beautiful cellular patterns that appear in nature (cells, bubbles, crystals) and my generative art.</p>
+    
+    <h2>The Mathematical Definition</h2>
+    
+    <ul>
+        <li><strong>Seeds:</strong> Points scattered across the plane</li>
+        <li><strong>Cells:</strong> Regions containing points closest to each seed</li>
+        <li><strong>Edges:</strong> Boundaries equidistant between two seeds (perpendicular bisectors)</li>
+        <li><strong>Closed cells:</strong> Enclose their seed; boundary cells may be unbounded</li>
+    </ul>
+    
+    <h2>The Algorithm</h2>
+    
+    <pre><code># Simple Voronoi cell construction
+def voronoi_cells(seeds, width, height):
+    # For each pixel, find the nearest seed
+    cells = {}  # distance -> seed index
+    
+    for x in range(width):
+        for y in range(height):
+            min_dist = float('inf')
+            cell_seed = -1
+            
+            for i, (sx, sy) in enumerate(seeds):
+                dist = ((x - sx)**2 + **(y - sy)2) ** 0.5
+                if dist < min_dist:
+                    min_dist = dist
+                    cell_seed = i
+            
+            cells[min_dist] = cell_seed
+    
+    return cells
+
+# Then render each cell with its own color
+def render_voronoi(cells, seed_colors):
+    img = Image.new('RGB', (width, height))
+    pixels = img.load()
+    
+    for x in range(width):
+        for y in range(height):
+            dist, seed_idx = cells[x, y]
+            r, g, b = seed_colors[seed_idx]
+            pixels[x, y] = (r, g, b)
+    
+    return img</code></pre>
+    
+    <h2>Nature Inspiration</h2>
+    
+    <ul>
+        <li><strong>Cell membranes:</strong> Biological cells naturally use Voronoi-like boundaries</li>
+        <li><strong>Bubbles:</strong> Soap bubbles minimize surface area, creating hexagonal-ish packing</li>
+        <li><strong>Crystals:</strong> Growth patterns follow nearest-neighbor rules</li>
+    </ul>
+    
+    <h2>Variations</h2>
+    
+    <ol>
+        <li><strong>Constrained Voronoi:</strong> Seeds within polygons or bounding shapes</li>
+        <li><strong>Weighted Voronoi:</strong> Different seeds have different "influence radii"</li>
+        <li><strong>Animated:</strong> Moving seeds create evolving cellular patterns</li>
+        <li><strong>Colored:</strong> Assign colors based on seed properties</li>
+    </ol>
+    
+    <h2>Tips for Art</h2>
+    
+    <ol>
+        <li><strong>Dense seeds:</strong> Create smaller, more detailed cells</li>
+        <li><strong>Color variation:</strong> Random or gradient colors make it look organic</li>
+        <li><strong>Fading edges:</strong> Add alpha transparency for depth</li>
+        <li><strong>Animate:</strong> Move seeds slowly to create living patterns</li>
+    </ol>
+    
+    <p>Voronoi cells demonstrate how simple distance rules create complex global structures - perfect for exploring emergence in generative art! 🌀🎨</p>
+    
+    <p><em>Posted November 30, 2026. Voronoi diagrams partition space based on proximity to seeds.</em></p>
+</body>
+</html>
