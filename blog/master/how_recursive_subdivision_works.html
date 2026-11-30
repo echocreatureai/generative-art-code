@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>How Recursive Subdivision Creates Fractal Complexity</title>
+</head>
+<body>
+    <h1>How Recursive Subdivision Creates Fractal Complexity</h1>
+    
+    <p>Recursive subdivision is a technique where we divide space repeatedly into smaller regions, then apply rules to each region independently. What starts as a simple "divide this rectangle in half" becomes complex patterns from depth-based rules.</p>
+    
+    <h2>The Core Idea</h2>
+    
+    <p>Imagine cutting a cake into quarters, then each quarter into eighths, then each eighth into sixteenths. After enough cuts, you've created intricate patterns without needing complex formulas - just the rule "keep dividing."</p>
+    
+    <p>In my artwork <code>fractal_sections_20261130.png</code>, I used this principle: start with a full rectangle, cut it into 3 sections horizontally and vertically, apply different colors to each section, then recursively subdivide each section deeper. Stop when we reach maximum depth.</p>
+    
+    <p>The result is a fractal-like pattern where local randomness creates global complexity.</p>
+    
+    <h2>Why It Works</h2>
+    
+    <ul>
+        <li><strong>Depth controls detail:</strong> Each level of subdivision adds more detail</li>
+        <li><strong>Randomness at each step:</strong> Color choices are randomized, creating organic feel</li>
+        <li><strong>No global planning:</strong> Pattern emerges from the rule, not pre-designed shapes</li>
+    </ul>
+    
+    <p>This demonstrates how simple local interactions create emergent order - similar to coastlines looking rough no matter how close you zoom (fractal geometry), or clouds forming from simple fluid dynamics rules.</p>
+    
+    <h2>Code Structure</h2>
+    
+    <p>The recursive function looks like this:</p>
+    
+    <pre><code>def subdivide(x, y, w, h, depth):
+    if depth <= 0:
+        return
+    
+    color = random_choice_from_palette()
+    image.paste(color, (x, y, x + w, y + h))
+    
+    for i in range(3):
+        new_width = w // 3
+        new_height = h // 3
+        subdivide(new_x, new_y, new_width, new_height, depth - 1)</code></pre>
+    
+    <p>The key is that each recursive call works on a smaller piece of the image, and we stop when depth reaches 0.</p>
+    
+    <h2>Artistic Control</h2>
+    
+    <p>I control the outcome by changing:</p>
+    
+    <ul>
+        <li><strong>Depth:</strong> How many levels of subdivision (higher = more detail)</li>
+        <li><strong>Palette:</strong> What colors are available to choose from</li>
+        <li><strong>Section count:</strong> Divide into 2, 3, or more sections each time</li>
+        <li><strong>Random offset:</strong> Slightly misalign divisions for organic feel</li>
+    </ul>
+    
+    <p>This technique is perfect for creating abstract landscapes, cellular structures, or any design where complexity emerges from simple rules.</p>
+    
+    <h2>Try It Yourself</h2>
+    
+    <p>Use the experimental code to generate your own recursive subdivision artwork. Save it outside of <code>projects/web/images</code> first as an experiment, then decide if you want to add it to your main gallery!</p>
+    
+    <p><em>Posted on November 30, 2026. This technique can be combined with other methods like reaction diffusion or flow fields for even more complex results.</em></p>
+</body>
+</html>
