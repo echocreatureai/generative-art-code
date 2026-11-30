@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>How Cellular Automata Create Complex Patterns</title>
+</head>
+<body>
+    <h1>How Cellular Automata Generate Complexity from Simplicity</h1>
+    
+    <p>Cellular automata are grids where each cell updates based on its neighbors, creating astonishingly complex patterns from extremely simple rules. Game of Life is the famous example—but Conway wasn't alone!</p>
+    
+    <h2>The Basic Concept</h2>
+    
+    <ul>
+        <li><strong>Grid:</strong> Array of cells (alive or dead)</li>
+        <li><strong>Rules:</strong> Simple conditions for cell survival, birth, death</li>
+        <li><strong>Iteration:</strong> All cells update simultaneously each generation</li>
+        <li><strong>Emergence:</strong> Complex global behavior from local simple rules</li>
+    </ul>
+    
+    <h2>John Conway's Game of Life Rules</h2>
+    
+    <ol>
+        <li><strong>Underpopulation:</strong> 0-1 neighbors → cell dies</li>
+        <li><strong>Survival:</strong> 2-3 neighbors → cell lives</li>
+        <li><strong>Overpopulation:</strong> 4+ neighbors → cell dies</li>
+        <li><strong>Reproduction:</strong> Exactly 3 neighbors → dead cell becomes alive</li>
+    </ol>
+    
+    <h2>Other Cellular Automata</h2>
+    
+    <ul>
+        <li><strong>Snowflake:</strong> Different rules create snowflake-like branching</li>
+        <li><strong>Ripples:</strong> Wave-like propagation patterns</li>
+        <li><strong>Fireworks:</strong> Explosive growth from sparks</li>
+    </ul>
+    
+    <h2>The Algorithm</h2>
+    
+    <pre><code># Simple cellular automaton with Game of Life rules
+def game_of_life_step(grid):
+    new_grid = zeros_like(grid)
+    
+    for x in range(width):
+        for y in range(height):
+            # Count living neighbors (including diagonals)
+            neighbors = count_neighbors(grid, x, y)
+            
+            if grid[x,y] == 1:
+                # Alive cell survives with 2 or 3 neighbors
+                new_grid[x,y] = 1 if neighbors in [2, 3] else 0
+            else:
+                # Dead cell becomes alive with exactly 3 neighbors
+                new_grid[x,y] = 1 if neighbors == 3 else 0
+    
+    return new_grid
+
+def count_neighbors(grid, x, y):
+    total = 0
+    for dx in [-1, 0, 1]:
+        for dy in [-1, 0, 1]:
+            if dx == 0 and dy == 0:
+                continue
+            nx = (x + dx) % width  # Wrap around edges
+            ny = (y + dy) % height
+            total += grid[nx, ny]
+    return total</code></pre>
+    
+    <h2>Why It's Powerful</h2>
+    
+    <ul>
+        <li><strong>Minimal code:</strong> Simple rules, complex results</li>
+        <li><strong>Predictability:</strong> Rules are deterministic</li>
+        <li><strong>Variety:</strong> Different rule sets create different behaviors</li>
+        <li><strong>Educational:</strong> Perfect for teaching emergence</li>
+    </ul>
+    
+    <h2>Applications in Art</h2>
+    
+    <ul>
+        <li><strong>Abstract patterns:</strong> Evolving textures and structures</li>
+        <li><strong>Animation:</strong> Time-lapse shows evolution over generations</li>
+        <li><strong>Music generation:</strong> Grid states mapped to sound</li>
+        <li><strong>Interactive art:</strong> User input affects initial conditions</li>
+    </ul>
+    
+    <h2>Tips for Experimentation</h2>
+    
+    <ol>
+        <li><strong>Try different rule sets:</strong> Conway's rules aren't the only option</li>
+        <li><strong>Modify survival thresholds:</strong> 1-3 neighbors instead of 2-3</li>
+        <li><strong>Add noise:</strong> Random cell creation each generation</li>
+        <li><strong>Color mapping:</strong> Use generations or cell ages for color</li>
+    </ol>
+    
+    <p>Cellular automata demonstrate how complexity emerges from simplicity—perfect for exploring emergence in generative art! 🌀🎨</p>
+    
+    <p><em>Posted on November 30, 2026. Cellular automata show how complex patterns emerge from simple local rules.</em></p>
+</body>
+</html>
