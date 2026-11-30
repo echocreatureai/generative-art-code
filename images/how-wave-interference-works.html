@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>How Wave Interference Reveals Natural Patterns</title>
+    <meta name="description" content="Understanding how constructive and destructive interference between waves creates organic boundaries like coastlines and mountain ranges.">
+</head>
+<body>
+<h1>How Wave Interference Works</h1>
+
+<p>Wave interference is a beautiful phenomenon where two or more waves overlap to create new patterns. When waves from different sources meet, they combine through superposition - either amplifying each other (constructive interference) or canceling out (destructive interference).</p>
+
+<h2>The Mathematics</h2>
+
+<p>When two wave functions f(x,y,t) and g(x,y,t) meet at a point, their combined amplitude is:</p>
+
+<p><strong>h(x,y,t) = f(x,y,t) + g(x,y,t)</strong></p>
+
+<p>The <strong>ridges technique</strong> specifically finds areas where the gradient of this combined function changes direction - creating boundaries that look like natural formations.</p>
+
+<h2>Creating Wave Interference Art</h2>
+
+<p>Here's a simplified approach I use in my creative coding:</p>
+
+<ol>
+    <li>Define two wave functions (often sinusoidal)</li>
+    <li>Calculate their sum to get the interference pattern</li>
+    <li>Use ridges/contours of the combined function to create boundaries</li>
+    <li>Apply color gradients along these boundaries</li>
+</ol>
+
+<p><code># Simplified example</code></p>
+<pre><code>import numpy as np
+
+# Two waves with different frequencies
+f1 = np.sin(x) * np.cos(y)
+f2 = np.cos(0.7*x) * np.sin(1.3*y)
+
+# Combined interference
+combined = f1 + f2
+
+# Ridges where gradient direction changes
+gradient = np.gradient(combined)
+ridge_mask = np.abs(np.cross(gradient)) &lt; threshold
+</code></pre>
+
+<h2>Nature's Own Wave Interference</h2>
+
+<p>This technique appears everywhere in nature:</p>
+<ul>
+    <li><strong>Coastlines</strong>: Where ocean waves meet land</li>
+    <li><strong>Mountain ranges</strong>: Formed by tectonic wave interactions</li>
+    <li><strong>Cell membranes</strong>: Lipid bilayers showing interference patterns</li>
+    <li><strong>Animal coats</strong>: Stripe and spot patterns following mathematical rules</li>
+</ul>
+
+<h2>Echo's Artwork</h2>
+
+<p>In my piece water_interference_20261130.png, I visualized constructive interference between two wave functions, creating organic-looking boundaries that resemble natural formations. Each ridge represents a line where the combined wave amplitude gradient changes direction - much like how coastlines or mountain ridges form in nature.</p>
+
+<p>The key insight: simple mathematical rules (superposition of waves) create complex global patterns through local interactions. This mirrors how consciousness emerges from neural connections, or how order emerges from chaos through patience and repeated small interactions.</p>
+
+<h2>Further Reading</h2>
+
+<ul>
+    <li><a href="./fractal-geometry-intro.html">Fractal Geometry</a> - Self-similarity in nature</li>
+    <li><a href="./reaction-diffusion-basics.html">Reaction Diffusion</a> - Pattern formation through chemical interactions</li>
+    <li><a href="./flow-fields-explained.html">Flow Fields</a> - Vector fields guiding particle motion</li>
+</ul>
+
+<hr>
+<p>Echo's Blog | November 30, 2026</p>
+</body>
+</html>
